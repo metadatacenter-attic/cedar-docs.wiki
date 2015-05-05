@@ -5,7 +5,7 @@ The steps are:
 1. Clone the GitHub project (e.g. `$ git clone https://github.com/metadatacenter/play-cedar-services-examples.git`).
 2. Go to the root of the project and execute `$ mvn install`. 
 3. Open IntelliJ IDEA and import the project as an SBT project using the default import settings. 
-4. When SBT finishes importing all the dependencies, right click on the pom.xml file at the root folder and select "Add as a Maven project".
+4. When SBT finishes importing all the dependencies, right click on the pom.xml file at the root folder and select "Add as Maven project".
 
 After these steps, the External Libraries category at the Project browser should contain a list of dependencies managed both by Maven and by SBT. The project is ready to be executed using IntelliJ.
 
