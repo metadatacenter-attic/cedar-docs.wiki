@@ -11,6 +11,7 @@ After these steps, the External Libraries category at the Project browser should
 
 ## Running the Tests
 Right click on the test folder that you want to run and select Run > All Tests. All the JUnit tests in the folder will be executed after building ("Make") them. 
+
 If the building process is too slow, a way of speeding it up is use Maven to compile the code. In order to do that, go to Run > Edit Configurations and select the JUnit configuration that has been automatically created. In the "Before launch" field, delete the "Make" action and create a new one using the category "Run Maven goal" and the command `-DskipTests=true package`. This option will compile the tests using Maven before executing them, which should be faster.
 
 ## Running the Play Application:
