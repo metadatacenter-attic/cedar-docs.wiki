@@ -1,6 +1,6 @@
-Setting up CEDAR VM
+Currently we have cedar-dev1.stanford.edu and cedar-dev2.stanford.edu.
 
-Ports 80,443,8888 and 8890 are open to the world
+Ports 80, 443, 8888, and 8890 are open to the world.
 
 (1) Copy Java JDK RPM to machine:
 
