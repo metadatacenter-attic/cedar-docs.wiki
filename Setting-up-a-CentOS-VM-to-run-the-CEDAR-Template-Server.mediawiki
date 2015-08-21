@@ -46,7 +46,6 @@ Add JAVA_HOME to .bashrc:
 (7) Clone the server:
 
   cd ~/workspace/cedar
-
   git clone https://<GitHubUsername>@github.com/metadatacenter/cedar-template-server.git
 
 (8) Install MongoDB:
