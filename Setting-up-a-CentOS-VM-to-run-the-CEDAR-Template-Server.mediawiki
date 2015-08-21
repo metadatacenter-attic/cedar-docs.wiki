@@ -10,7 +10,7 @@ Ports 80, 443, 8888, and 8890 are open to the world.
 
   sudo rpm -Uvh jdk-8u60-linux-x64.rpm
 
-This will install it in /usr/java/jdk1.8.0_60
+This will install it in <tt>/usr/java/jdk1.8.0_60</tt>.
 
 (3) Configure it with <tt>alternatives</tt>:
 
@@ -50,7 +50,7 @@ Add <tt>JAVA_HOME</tt> to <tt>.bashrc</tt>:
 
 (8) Install MongoDB:
 
-Create /etc/yum.repos.d/mongodb.repo and add following:
+Create <tt>/etc/yum.repos.d/mongodb.repo</tt> and add following:
 
   [mongodb]
   name=MongoDB Repository
