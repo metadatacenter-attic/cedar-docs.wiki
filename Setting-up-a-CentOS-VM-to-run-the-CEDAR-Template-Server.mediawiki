@@ -4,15 +4,15 @@ Ports 80, 443, 8888, and 8890 are open to the world.
 
 (1) Copy Java JDK RPM to machine:
 
-  rsync -ave ssh  ~/Downloads/jdk-8u60-linux-x64.rpm sunid@cedar-dev1.stanford.edu:~
+  rsync -ave ssh  jdk-8u60-linux-x64.rpm <SUNetID>@cedar-dev1.stanford.edu:~
 
-(2) Install Java with RPM:
+(2) Install Java with <tt>rpm</tt>:
 
   sudo rpm -Uvh jdk-8u60-linux-x64.rpm
 
 This will install it in /usr/java/jdk1.8.0_60
 
-(3) Configure it with alternatives:
+(3) Configure it with <tt>alternatives</tt>:
 
   sudo alternatives --install /usr/bin/java java /usr/java/jdk1.8.0_60/jre/bin/java 1
 
@@ -26,7 +26,7 @@ To test that Java installed correctly:
 
   java -version
 
-Add JAVA_HOME to .bashrc:
+Add <tt>JAVA_HOME</tt> to <tt>.bashrc</tt>:
 
   export JAVA_HOME=/usr/java/jdk1.8.0_60/
 
@@ -76,7 +76,7 @@ Edit configuration file to use small journaling files:
 
 Start the server:
 
-  sudo service  mongod start
+  sudo service mongod start
 
 Command line to interact with server:
 
