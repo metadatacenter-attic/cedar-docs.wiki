@@ -22,3 +22,8 @@
 * [Immport](https://immport.niaid.nih.gov)
 * [ISA Tools](http://isatab.sourceforge.net)
 * [Stanford University Libraries](http://library.stanford.edu/)
+
+## JSON Schema and JSON-LD
+* [Understanding JSON Schema (book)](https://stanfordmedicine.box.com/s/60qwarvlr34wj5o1lhhzk1hzqghgqu01)
+* [JSON Schema online validator](http://jsonschemalint.com/draft4/)
+* [JSON-LD Playground](http://json-ld.org/playground/index.html)
