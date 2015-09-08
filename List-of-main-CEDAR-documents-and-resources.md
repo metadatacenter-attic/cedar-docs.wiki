@@ -16,14 +16,18 @@
 * [BioPortal API documentation](http://data.bioontology.org/documentation)
 * [Relevant papers](https://stanfordmedicine.box.com/s/zp6dhoxidegay1wubmbfkrlfs644kfo2)
 
+## JSON Schema and JSON-LD
+* [Understanding JSON Schema (book)](https://stanfordmedicine.box.com/s/60qwarvlr34wj5o1lhhzk1hzqghgqu01)
+* [JSON Schema online validator](http://jsonschemalint.com/draft4/)
+* [JSON-LD Playground](http://json-ld.org/playground/index.html)
+
+## Software
+* [IntelliJ](https://www.jetbrains.com/idea/)
+* [OmniGraffle](https://www.omnigroup.com/omnigraffle)
+
 ## Websites
 * [CEDAR](http://www.metadatacenter.org)
 * [BioPortal](http://bioportal.bioontology.org)
 * [Immport](https://immport.niaid.nih.gov)
 * [ISA Tools](http://isatab.sourceforge.net)
 * [Stanford University Libraries](http://library.stanford.edu/)
-
-## JSON Schema and JSON-LD
-* [Understanding JSON Schema (book)](https://stanfordmedicine.box.com/s/60qwarvlr34wj5o1lhhzk1hzqghgqu01)
-* [JSON Schema online validator](http://jsonschemalint.com/draft4/)
-* [JSON-LD Playground](http://json-ld.org/playground/index.html)
