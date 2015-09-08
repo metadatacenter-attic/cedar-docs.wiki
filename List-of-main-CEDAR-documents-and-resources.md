@@ -11,7 +11,7 @@
 
 ## Documents
 * CEDAR Project Proposal: 
-* [CEDAR Repository Model](https://bmir-confluence.stanford.edu/download/attachments/884785/CEDAR%20Repository%20Model.pdf?api=v2)
+* [CEDAR Repository Model](https://bmir-confluence.stanford.edu/download/attachments/884785/CEDAR%20Repository%20Model.pdf?api=v2). Model designed to represent Metadata Templates and their Elements.
 * [CEDAR Investigation (Immport-ISA) model](https://github.com/metadatacenter/cedar-docs/tree/master/repository/isa_immport)
 * [BioPortal API documentation](http://data.bioontology.org/documentation)
 * [Relevant papers](https://stanfordmedicine.box.com/s/zp6dhoxidegay1wubmbfkrlfs644kfo2)
