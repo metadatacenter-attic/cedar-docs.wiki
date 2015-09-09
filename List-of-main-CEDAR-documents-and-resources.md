@@ -10,7 +10,7 @@
 * [cedar-conf](https://github.com/metadatacenter/cedar-conf): Private configuration files for CEDAR projects.
 
 ## Documents
-* CEDAR Project Proposal: 
+* [CEDAR Project Proposal (most relevant sections)](https://stanfordmedicine.box.com/s/8d8y0gi3cxzxr3un6h2tr15hm5hmuttp)
 * [CEDAR Repository Model](https://bmir-confluence.stanford.edu/download/attachments/884785/CEDAR%20Repository%20Model.pdf?api=v2). Model designed to represent Metadata Templates and their Elements.
 * [CEDAR Investigation (Immport-ISA) model](https://github.com/metadatacenter/cedar-docs/tree/master/repository/isa_immport)
 * [BioPortal API documentation](http://data.bioontology.org/documentation)
