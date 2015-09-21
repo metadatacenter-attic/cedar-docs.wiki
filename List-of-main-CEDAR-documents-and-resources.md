@@ -20,6 +20,12 @@
 * [Understanding JSON Schema (book)](https://stanfordmedicine.box.com/s/60qwarvlr34wj5o1lhhzk1hzqghgqu01)
 * [JSON Schema online validator](http://jsonschemalint.com/draft4/)
 * [JSON-LD Playground](http://json-ld.org/playground/index.html)
+* Validators 
+ * Online JSON validator: http://jsonlint.com
+ * Online JSON Schema validator: http://jsonschemalint.com/draft4
+ * JSON Schema Python validator: http://python-jsonschema.readthedocs.org/en/latest/validate
+* Viewers
+ * Online JSON viewer: http://jsonviewer.stack.hu
 
 ## Software
 * [IntelliJ](https://www.jetbrains.com/idea/)
