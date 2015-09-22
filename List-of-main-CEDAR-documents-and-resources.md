@@ -39,3 +39,6 @@
 * [Immport](https://immport.niaid.nih.gov)
 * [ISA Tools](http://isatab.sourceforge.net)
 * [Stanford University Libraries](http://library.stanford.edu/)
+
+## Books
+* [Stanford University Libraries online search tool](http://searchworks.stanford.edu/). It provides free online access to lots of books about Computer Science and Biomedical informatics relevant for CEDAR.
