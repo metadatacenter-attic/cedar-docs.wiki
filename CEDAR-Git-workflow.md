@@ -1,4 +1,4 @@
-At CEDAR we have adopted the [Git-Flow branching model] (http://nvie.com/posts/a-successful-git-branching-model/), proposed by Vincent Driessen in 2010. This workflow is very well suited to collaboration and scaling the development team, and has gained success over the years, at the point that many other developers, teams and companies started to use it. 
+We have adopted the [Git-Flow branching model] (http://nvie.com/posts/a-successful-git-branching-model/), proposed by Vincent Driessen in 2010. This workflow is very well suited to collaboration and scaling the development team, and has gained success over the years, at the point that many other developers, teams and companies started to use it. 
 
 ## Key benefits 
 (adapted from: [DataSift](https://datasift.github.io/gitflow/IntroducingGitFlow.html))
