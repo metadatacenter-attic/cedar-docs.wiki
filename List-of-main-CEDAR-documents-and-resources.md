@@ -3,11 +3,13 @@
 * [Box](https://stanfordmedicine.app.box.com/files). An alternative to Confluence to easily share CEDAR-related files.
 * [Basecamp](https://basecamp.com/1771528/projects/9018044). Used for communication with MJD Interactive.
 
-## Github repositories
-* [cedar-docs](https://github.com/metadatacenter/cedar-docs): Configuration and development-related documents.
-* [cedar-template-editor](https://github.com/metadatacenter/cedar-template-editor): A Web application for creating and filling in Metadata Templates.
-* [cedar-template-server](https://github.com/metadatacenter/cedar-template-server): CEDAR server to manage Metadata Templates, Metadata Template Elements, and Metadata Template Instances.
-* [cedar-conf](https://github.com/metadatacenter/cedar-conf): Private configuration files for CEDAR projects.
+## Git
+* [CEDAR Git workflow](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-Git-workflow)
+* GitHub repositories
+ * [cedar-docs](https://github.com/metadatacenter/cedar-docs): Configuration and development-related documents.
+ * [cedar-template-editor](https://github.com/metadatacenter/cedar-template-editor): A Web application for creating and filling in Metadata Templates.
+ * [cedar-template-server](https://github.com/metadatacenter/cedar-template-server): CEDAR server to manage Metadata Templates, Metadata Template Elements, and Metadata Template Instances.
+ * [cedar-conf](https://github.com/metadatacenter/cedar-conf): Private configuration files for CEDAR projects.
 
 ## Documents
 * [CEDAR Project Proposal](https://stanfordmedicine.box.com/s/8d8y0gi3cxzxr3un6h2tr15hm5hmuttp) (only the most relevant sections)
