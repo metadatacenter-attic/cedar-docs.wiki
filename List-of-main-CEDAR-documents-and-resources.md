@@ -23,9 +23,10 @@
 * [JSON Schema online validator](http://jsonschemalint.com/draft4/)
 * [JSON-LD Playground](http://json-ld.org/playground/index.html)
 * Validators 
- * Online JSON validator: http://jsonlint.com
- * Online JSON Schema validator: http://jsonschemalint.com/draft4
- * JSON Schema Python validator: http://python-jsonschema.readthedocs.org/en/latest/validate
+ * JSON validator (online): http://jsonlint.com
+ * JSON validator (Python, command line): http://deron.meranda.us/python/demjson/
+ * JSON Schema validator (online): http://jsonschemalint.com/draft4
+ * JSON Schema validator (Python, command line): http://python-jsonschema.readthedocs.org/en/latest/validate
 * Viewers
  * Online JSON viewer: http://jsonviewer.stack.hu
 
