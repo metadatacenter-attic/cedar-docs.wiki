@@ -30,7 +30,7 @@
  * Online JSON viewer: http://jsonviewer.stack.hu
 
 ## RDF
-* [RDF Online Converter](http://www.easyrdf.org/converter)
+* [EasyRDF Online Converter](http://www.easyrdf.org/converter)
 
 ## Software
 * [IntelliJ](https://www.jetbrains.com/idea/)
