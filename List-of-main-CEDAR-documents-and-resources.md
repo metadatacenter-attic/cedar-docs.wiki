@@ -31,6 +31,7 @@
 
 ## RDF
 * [EasyRDF Online Converter](http://www.easyrdf.org/converter)
+* [RDF to graph representation](http://rhizomik.net/html/redefer/rdf2svg-form/)
 
 ## Software
 * [IntelliJ](https://www.jetbrains.com/idea/)
