@@ -2,11 +2,11 @@ Currently we have cedar-dev1.stanford.edu and cedar-dev2.stanford.edu.
 
 Ports 80, 443, 8888, and 8890 are open to the world.
 
-(1) Copy Java JDK RPM to machine:
+(1) Remotely copy Java JDK RPM to machine:
 
   rsync -ave ssh  jdk-8u60-linux-x64.rpm <SUNetID>@cedar-dev1.stanford.edu:~
 
-(2) Install Java with <tt>rpm</tt>:
+(2) Log on an install Java with <tt>rpm</tt>:
 
   sudo rpm -Uvh jdk-8u60-linux-x64.rpm
 
