@@ -4,8 +4,8 @@
 * [Basecamp](https://basecamp.com/1771528/projects/9018044). Used for communication with MJD Interactive
 
 ## Git
+* [CEDAR Git Workflow](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-Git-workflow) The CEDAR development team uses the Git-Flow model 
 * [Metadatacenter Developer Documentation](http://metadatacenter.github.io/) Main GitHub entry point for developer documentation
-* [CEDAR Git workflow](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-Git-workflow)
 * GitHub repositories
  * [cedar-docs](https://github.com/metadatacenter/cedar-docs): Configuration and development-related documents.
  * [cedar-template-editor](https://github.com/metadatacenter/cedar-template-editor): A Web application for creating and filling in Metadata Templates
