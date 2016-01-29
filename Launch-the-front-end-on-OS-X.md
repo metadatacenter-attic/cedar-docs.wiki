@@ -1,9 +1,28 @@
-##Launch the front end
+###Go to UI project
 
     cd $CEDAR_HOME/cedar-template-editor
+
+###Install dependencies
+Install all the project dependencies (you only need to do this once):
+
+    npm install
+
+###Generate ontology cache
+Generating Ontology and Value Set caches (you only need to do this when something changes in the source of the cache)
+
+    gulp cache-ontologies
+    gulp cache-value-sets
+
+###Start the server
+Interactively
+    
     gulp
 
-##Verify it
-Open the page in a browser
+Or as a background task
+
+    gulp > stdout.txt 2> stderr.txt &
+
+###Verify
+Verify the application from the browser
 
 http://cedar.metadatacenter.orgx/
