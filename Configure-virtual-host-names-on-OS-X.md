@@ -1,0 +1,10 @@
+###Modify local hosts file
+
+    vi /etc/hosts
+
+Paste the following lines to the end of this file:
+
+    127.0.0.1   cedar.metadatacenter.orgx
+    127.0.0.1   template.metadatacenter.orgx
+    127.0.0.1   repo.metadatacenter.orgx
+    127.0.0.1   schema.metadatacenter.orgx
