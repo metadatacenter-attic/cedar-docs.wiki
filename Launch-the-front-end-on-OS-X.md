@@ -1,6 +1,10 @@
-###Go to UI project
+###Go to front end home directory
 
     cd $CEDAR_HOME/cedar-template-editor
+
+or
+
+    gocedareditor
 
 ###Install dependencies
 Install all the project dependencies (you only need to do this once):
