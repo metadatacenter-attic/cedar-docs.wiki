@@ -4,4 +4,9 @@ Below we present the projects and the modules that are needed to run the CEDAR s
        ^   
        |
     [cedar-template-operations]
+       ^   
+       |
+    [ cedar-template-server]
+      (cedar-template-server-core)
+      (cedar-template-server-play)
 
