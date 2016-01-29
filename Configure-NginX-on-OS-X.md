@@ -4,7 +4,7 @@ The location of the config file can depend on the method you installed it. For o
 
     vi /usr/local/etc/nginx/nginx.conf
 
-Add the below content, keep the original content also (unless you _know_ what you are doing):
+Interleave the below content with the original content:
 
     http {
       proxy_buffering    off;
