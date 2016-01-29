@@ -1,0 +1,25 @@
+###Configure CEDAR_HOME environment variable
+This is not a mandatory step, but we use this variable throughout this guide, so it is recommended to do so:
+
+    vi ~/.bash_profile
+
+Add the following line
+
+    export CEDAR_HOME=~/Development/git_repos/CEDAR/
+
+The directory can be of course any of your choice, but make sure you create the given directory and that you have full access to it.
+
+If you want to have this variable in the current session, load the file
+
+    source ~/.bash_profile
+
+###Configure aliases to server directories
+This is again, optional. It lets you easily change to the directories where the different components can be launched
+
+Add the following lines to your .bash_profile
+
+    alias gocedar='cd $CEDAR_HOME'
+    alias gocedartemplate='cd $CEDAR_HOME/cedar-template-server/cedar-template-server-play'
+    alias gocedarrepo='cd $CEDAR_HOME/cedar-repo-server/cedar-repo-server-play'
+    alias gocedarschema='cd $CEDAR_HOME/cedar-schema-server/cedar-schema-server-play'
+    alias gocedareditor='cd $CEDAR_HOME/cedar-template-editor'
