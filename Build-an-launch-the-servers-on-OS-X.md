@@ -20,6 +20,3 @@
 	mvn clean install -DskipTests=true
 	cd cedar-template-server-play
 	mvn play2:run
-
-	cd $CEDAR_HOME/cedar-template-editor
-	gulp
