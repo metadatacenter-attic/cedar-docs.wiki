@@ -14,4 +14,5 @@ The steps are:
 1. [[Install NodeJS on OS X|Install NodeJS on OS X]]
 1. [[Clone the projects from Github on OS X|Clone the projects from Github on OS X]]
 1. [[Build an launch the servers on OS X|Build an launch the servers on OS X]]
-1. [[Launch the front end on OS X|Launch the front end on OS X]]
+1. [[Build and launch the front end on OS X|Build and launch the front end on OS X]]
+1. [[Launch every component on OS X|Launch every component on OS X]]
