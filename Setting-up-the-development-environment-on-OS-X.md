@@ -1,7 +1,20 @@
 The following guide presents the way to set up the development environment on OS X.
-The project can be set up on different operating systems with the required modifications
+The project can be set up on different operating systems with the required modifications.
 
-The steps are:
+###Versions
+The components should build and run with the latest versions of the corresponding softwares.
+We include our versions just as a reference:
+
+* MongoDB version: _3.2.0_
+* NginX version: _1.8.0_
+* Java version: _1.8.0.65_
+* Maven version: _3.3.3_
+* Git version: _1.7.1_
+* NodeJS version: _5.1.0_
+* NPM version: _3.4.0_
+* Brew version: _0.9.5_
+
+###The steps:
 
 1. [[Install JDK on OS X|Install JDK on OS X]]
 1. [[Install Homebrew on OS X|Install Homebrew on OS X]]
