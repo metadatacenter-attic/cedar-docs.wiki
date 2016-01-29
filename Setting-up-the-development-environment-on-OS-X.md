@@ -7,4 +7,4 @@ The steps are:
 2. [[Install Homebrew on OS X|Install Homebrew on OS X]]
 3. [[Install MongoDB on OS X|Install MongoDB on OS X]]
 3. [[Install NginX on OS X|Install NginX on OS X]]
-4. [[Install NPM on OS X|Install NPM on OS X]]
+4. [[Install NodeJS on OS X|Install NodeJS on OS X]]
