@@ -4,7 +4,10 @@ The project can be set up on different operating systems with the required modif
 The steps are:
 
 1. [[Install JDK on OS X|Install JDK on OS X]]
-2. [[Install Homebrew on OS X|Install Homebrew on OS X]]
-3. [[Install MongoDB on OS X|Install MongoDB on OS X]]
-3. [[Install NginX on OS X|Install NginX on OS X]]
-4. [[Install NodeJS on OS X|Install NodeJS on OS X]]
+1. [[Install Homebrew on OS X|Install Homebrew on OS X]]
+1. [[Install MongoDB on OS X|Install MongoDB on OS X]]
+1. [[Install NginX on OS X|Install NginX on OS X]]
+1. [[Configure virtual host names on OS X|Configure virtual host names on OS X]]
+1. [[Configure NginX on OS X|Configure NginX on OS X]]
+1. [[Install NodeJS on OS X|Install NodeJS on OS X]]
+1. [[Clone the projects from Github on OS X|Clone the projects from Github on OS X]]
