@@ -11,3 +11,5 @@ The steps are:
 1. [[Configure NginX on OS X|Configure NginX on OS X]]
 1. [[Install NodeJS on OS X|Install NodeJS on OS X]]
 1. [[Clone the projects from Github on OS X|Clone the projects from Github on OS X]]
+1. [[Build an launch the servers on OS X|Build an launch the servers on OS X]]
+1. [[Launch the front end on OS X|Launch the front end on OS X]]
