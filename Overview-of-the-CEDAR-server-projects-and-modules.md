@@ -5,7 +5,7 @@ Below we present the projects and the modules that are needed to run the CEDAR s
     [project]
       (module)
        ^
-       | depen on
+       | depends on
 
 ###Overview
 
