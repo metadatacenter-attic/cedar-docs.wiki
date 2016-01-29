@@ -1,13 +1,13 @@
 Below we present the projects and the modules that are needed to run the CEDAR server on a developer machine
 
-Legend:
+###Legend
 
     [project]
       (module)
        ^
        | depen on
 
-Overview
+###Overview
 
     [cedar-server-utils]
        ^   
