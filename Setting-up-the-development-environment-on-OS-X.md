@@ -4,6 +4,7 @@ The project can be set up on different operating systems with the required modif
 The steps are:
 
 1. [[Install JDK on OS X|Install JDK on OS X]]
+1. [[Install Maven on OS X|Install Maven on OS X]]
 1. [[Install Homebrew on OS X|Install Homebrew on OS X]]
 1. [[Install MongoDB on OS X|Install MongoDB on OS X]]
 1. [[Install NginX on OS X|Install NginX on OS X]]
