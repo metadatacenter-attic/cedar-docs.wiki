@@ -1,0 +1,27 @@
+###Build and launch components one by one:
+
+	cd $CEDAR_HOME/cedar-server-utils
+	mvn clean install
+
+
+	cd $CEDAR_HOME/cedar-template-operations
+	mvn clean install
+
+
+	cd $CEDAR_HOME/cedar-schema-server
+	mvn clean install
+	cd cedar-schema-server-play
+	mvn play2:run
+
+	cd $CEDAR_HOME/cedar-repo-server
+	mvn clean install
+	cd cedar-repo-server-play
+	mvn play2:run
+
+	cd $CEDAR_HOME/cedar-template-server
+	mvn clean install -DskipTests=true
+	cd cedar-template-server-play
+	mvn play2:run
+
+	cd $CEDAR_HOME/cedar-template-editor
+	gulp
