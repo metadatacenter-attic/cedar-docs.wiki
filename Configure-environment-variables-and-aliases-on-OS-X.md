@@ -16,7 +16,7 @@ If you want to have this variable in the current session, load the file:
 ###Configure aliases to server directories
 This is again, optional. It lets you easily change to the directories to locations where the different components can be launched from.
 
-Add the following lines to your .bash_profile:
+Add the following lines to your _.bash_profile_:
 
     alias gocedar='cd $CEDAR_HOME'
     alias gocedartemplate='cd $CEDAR_HOME/cedar-template-server/cedar-template-server-play'
