@@ -25,5 +25,7 @@
 From the browser, open these pages:
 
 http://template.metadatacenter.orgx
+
 http://repo.metadatacenter.orgx
+
 http://schema.metadatacenter.orgx
