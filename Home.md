@@ -7,6 +7,7 @@ This wiki is the main source of documentation for **developers** contributing to
   * [Maven Play project configuration in IntelliJ IDEA 14](https://github.com/metadatacenter/cedar-docs/wiki/Maven-Play-project-configuration-in-IntelliJ-IDEA-14)
 3. [[Overview of the CEDAR server projects and modules|Overview of the CEDAR server projects and modules]]
 4. [[Overview of the CEDAR microservice architecture|Overview of the CEDAR microservice architecture]]
+5. [[Setting up the development environment on OS X|Setting up the development environment on OS X]]
 
 
 
