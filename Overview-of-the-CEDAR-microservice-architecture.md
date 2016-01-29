@@ -2,13 +2,13 @@ Below is a diagram of the components that make up the CEDAR server ecosystem, an
 
              Virtual Host                    Entry point            Proxied to
     
-       cedar.metadatacenter.org -------------> nginx:80 ----------> localhost:4200
+       cedar.metadatacenter.org ------------> nginx:80 ----------> localhost:4200
     
-    template.metadatacenter.orgx -------|                   |-----> localhost:9000 ---
-                                        |                   |                        |
-        repo.metadatacenter.orgx -------|----> nginx:80 --> |-----> localhost:9001 --|
-                                        |                   |           |            |
-      schema.metadatacenter.orgx -------|                   |-----> localhost:9002 --|
-                                                                                     |
-                                                                                     |
-                                                                                  MongoDB
+    template.metadatacenter.org -------|                   |-----> localhost:9000 ---
+                                       |                   |                        |
+        repo.metadatacenter.org -------|----> nginx:80 --> |-----> localhost:9001 --|
+                                       |                   |           |            |
+      schema.metadatacenter.org -------|                   |-----> localhost:9002 --|
+                                                                                    |
+                                                                                    |
+                                                                                 MongoDB
