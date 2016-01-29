@@ -3,10 +3,8 @@
 	cd $CEDAR_HOME/cedar-server-utils
 	mvn clean install
 
-
 	cd $CEDAR_HOME/cedar-template-operations
 	mvn clean install
-
 
 	cd $CEDAR_HOME/cedar-schema-server
 	mvn clean install
