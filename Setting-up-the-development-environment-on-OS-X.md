@@ -1,7 +1,8 @@
 The following guide presents the way to set up the development environment on OS X.
-The project can be set up on different operating systems with the proper modifications
+The project can be set up on different operating systems with the required modifications
 
 The steps are:
+
 1. [[Install JDK on OS X|Install JDK on OS X]]
 2. [[Install Homebrew on OS X|Install Homebrew on OS X]]
 3. [[Install MongoDB on OS X|Install MongoDB on OS X]]
