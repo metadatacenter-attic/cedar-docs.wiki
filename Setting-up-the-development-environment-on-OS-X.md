@@ -14,7 +14,7 @@ We include our versions just as a reference:
 * NPM version: _3.4.0_
 * Brew version: _0.9.5_
 
-###The steps:
+###The steps
 
 1. [[Install JDK on OS X|Install JDK on OS X]]
 1. [[Install Homebrew on OS X|Install Homebrew on OS X]]
