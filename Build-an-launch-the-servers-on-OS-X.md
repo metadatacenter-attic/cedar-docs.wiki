@@ -20,3 +20,10 @@
 	mvn clean install -DskipTests=true
 	cd cedar-template-server-play
 	mvn play2:run
+
+###Verify each component
+From the browser, open these pages:
+
+http://template.metadatacenter.orgx
+http://repo.metadatacenter.orgx
+http://schema.metadatacenter.orgx
