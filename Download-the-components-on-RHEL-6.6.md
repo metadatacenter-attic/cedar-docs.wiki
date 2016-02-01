@@ -29,6 +29,11 @@ Install subversion:
 
 Export the repos:
 
-    cd /srv/cedar
-    svn export https://github.com/metadatacenter/cedar-template-editor/trunk cedar-template-editor
-    svn export https://github.com/metadatacenter/cedar-template-server/trunk cedar-template-server
+    cd $CEDAR_HOME
+    svn export https://github.com/metadatacenter/cedar-server-utils
+    svn export https://github.com/metadatacenter/cedar-template-operations
+    svn export https://github.com/metadatacenter/cedar-repo-server
+    svn export https://github.com/metadatacenter/cedar-schema-server
+    svn export https://github.com/metadatacenter/cedar-template-server
+    svn export https://github.com/metadatacenter/cedar-template-editor
+
