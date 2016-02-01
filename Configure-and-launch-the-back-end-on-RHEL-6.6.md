@@ -9,53 +9,23 @@
 	cd $CEDAR_HOME/cedar-schema-server
 	mvn clean install
 	cd cedar-schema-server-play
-	mvn play2:run
+	mvn play2:run &
 
 	cd $CEDAR_HOME/cedar-repo-server
 	mvn clean install
 	cd cedar-repo-server-play
-	mvn play2:run
+	mvn play2:run &
 
 	cd $CEDAR_HOME/cedar-template-server
 	mvn clean install -DskipTests=true
 	cd cedar-template-server-play
-	mvn play2:run
+	mvn play2:run &
 
-###Launch template server
-Change to template server directory
+###Verify each component
+From the browser, open these pages:
 
-    cd /srv/cedar/cedar-template-server/cedar-template-server-play/
+http://template.metadatacenter.net
 
-Launch the template server
+http://repo.metadatacenter.net
 
-    mvn play2:run &
-
-Verify if it is accessible from a browser
-
-http://data.metadatacenter.net/
-
-###Launch repo server
-Change to repo server directory
-
-    cd /srv/cedar/cedar-template-server/cedar-repo-server-play/
-
-Launch the repo server
-
-    mvn play2:run &
-
-Verify if it is accessible from a browser
-
-http://repo.metadatacenter.net/
-
-###Launch schema server
-Change to schema server directory
-
-    cd /srv/cedar/cedar-template-server/cedar-schema-server-play/
-
-Launch the schema server
-
-    mvn play2:run &
-
-Verify if it is accessible from a browser
-
-http://schema.metadatacenter.net/
+http://schema.metadatacenter.net
