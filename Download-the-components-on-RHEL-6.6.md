@@ -6,8 +6,13 @@ Create a directory that will hold the components, and switch there:
 ###Needed repos
 The following repos are needed to run the application:
 
-* https://github.com/metadatacenter/cedar-template-editor.git
+* https://github.com/metadatacenter/cedar-server-utils.git
+* https://github.com/metadatacenter/cedar-template-operations.git
+* https://github.com/metadatacenter/cedar-repo-server.git
+* https://github.com/metadatacenter/cedar-schema-server.git
 * https://github.com/metadatacenter/cedar-template-server.git
+* https://github.com/metadatacenter/cedar-template-editor.git
+
 
 There are several ways to download it:
 
