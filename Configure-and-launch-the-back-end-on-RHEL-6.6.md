@@ -1,11 +1,25 @@
-###Build the code
-Change to the back end directory
+###Build and launch components one by one:
 
-    cd /srv/cedar/cedar-template-server/
+	cd $CEDAR_HOME/cedar-server-utils
+	mvn clean install
 
-Build the code
+	cd $CEDAR_HOME/cedar-template-operations
+	mvn clean install
 
-    mvn clean install -DskipTests=true
+	cd $CEDAR_HOME/cedar-schema-server
+	mvn clean install
+	cd cedar-schema-server-play
+	mvn play2:run
+
+	cd $CEDAR_HOME/cedar-repo-server
+	mvn clean install
+	cd cedar-repo-server-play
+	mvn play2:run
+
+	cd $CEDAR_HOME/cedar-template-server
+	mvn clean install -DskipTests=true
+	cd cedar-template-server-play
+	mvn play2:run
 
 ###Launch template server
 Change to template server directory
