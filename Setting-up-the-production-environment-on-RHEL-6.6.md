@@ -18,6 +18,7 @@ For the versions of the different components, please check out the below page:
 1. [[Configure NginX on RHEL 6.6|Configure NginX on RHEL 6.6]]
 1. [[Install Maven on RHEL 6.6|Install Maven on RHEL 6.6]]
 1. [[Install Java on RHEL 6.6|Install Java on RHEL 6.6]]
+1. [[Configure environment variables and aliases on RHEL 6.6|Configure environment variables and aliases on RHEL 6.6]]
 1. [[Download the components on RHEL 6.6|Download the components on RHEL 6.6]]
 1. [[Setup NodeJS, NPM, Gulp on RHEL 6.6|Setup NodeJS, NPM, Gulp on RHEL 6.6]]
 1. [[Configure and launch the front end on RHEL 6.6|Configure and launch the front end on RHEL 6.6]]
