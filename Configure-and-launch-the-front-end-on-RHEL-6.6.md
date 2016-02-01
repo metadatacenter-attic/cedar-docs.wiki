@@ -1,6 +1,6 @@
 Change to UI project:
     
-    cd /srv/cedar/cedar-template-editor/
+    cd $CEDAR_HOME/cedar-template-editor/
 
 ###Configure
 Edit the REST API Endpoint URL:
@@ -9,7 +9,7 @@ Edit the REST API Endpoint URL:
 
 Change the _cedarRestAPI_ value:
 
-    var cedarRestAPI = 'http://data.metadatacenter.net';
+    var cedarRestAPI = 'http://template.metadatacenter.net';
 
 Edit the gulpfile:
 
