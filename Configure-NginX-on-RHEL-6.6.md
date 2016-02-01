@@ -1,0 +1,69 @@
+Backup the existing nginx configuration:
+
+    sudo cp /etc/nginx/conf.d/default.conf /etc/nginx/conf.d/default.conf.backup
+
+Edit the configuration file:
+
+    sudo vi /etc/nginx/conf.d/default.conf
+
+Add the below content before the existing _server_ block:
+
+_Note: The below content is included in the **http** block if the main configuration file._
+
+    proxy_buffering    off;
+    proxy_set_header   X-Real-IP $remote_addr;
+    proxy_set_header   X-Scheme $scheme;
+    proxy_set_header   X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header   Host $http_host;
+
+    upstream cedar-frontend {
+      server 127.0.0.1:4200;
+    }
+
+    upstream cedar-backend-template {
+      server 127.0.0.1:9000;
+    }
+
+    upstream cedar-backend-repo {
+      server 127.0.0.1:9001;
+    }
+
+    upstream cedar-backend-schema {
+      server 127.0.0.1:9002;
+    }
+
+    server {
+      listen              80;
+      server_name         cedar.metadatacenter.net;
+      location / {
+          proxy_pass http://cedar-frontend;
+      }
+    }
+
+    server {
+      listen              80;
+      server_name         template.metadatacenter.net;
+      location / {
+          proxy_pass http://cedar-backend-template;
+      }
+    }
+
+    server {
+      listen              80;
+      server_name         repo.metadatacenter.net;
+      location / {
+          proxy_pass http://cedar-backend-repo;
+      }
+    }
+
+    server {
+      listen              80;
+      server_name         schema.metadatacenter.net;
+      location / {
+          proxy_pass http://cedar-backend-schema;
+      }
+    }
+
+Restart nginx
+
+    sudo service nginx restart
