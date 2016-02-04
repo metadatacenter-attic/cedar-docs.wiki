@@ -1,4 +1,4 @@
-Below we present the projects and the modules that are needed to run the CEDAR server on a developer machine
+Below we present the projects and the modules that are needed to run the CEDAR server on a developer machine. The arrows represent the dependencies between the modules.
 
 ###Overview
 
