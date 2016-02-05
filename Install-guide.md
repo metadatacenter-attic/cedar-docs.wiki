@@ -28,7 +28,7 @@ For the versions of the different components, please check out the below page:
 1. Configure environment variables and aliases ( [[OS X|Configure environment variables and aliases on OS X]] | [[RHEL 6.6|Configure environment variables and aliases on RHEL 6.6]] )
 1. Configure host names ( [[OS X|Configure virtual host names on OS X]] | [[RHEL 6.6|Set up hostnames on RHEL 6.6]] )
 1. Configure NginX ( [[OS X|Configure NginX on OS X]] | [[RHEL 6.6|Configure NginX on RHEL 6.6]] )
-1. Install NodeJS, NPM, Gulp ( [[OS X|Install NodeJS on OS X]] | [[Setup NodeJS, NPM, Gulp on RHEL 6.6|Setup NodeJS, NPM, Gulp on RHEL 6.6]] )
+1. Install NodeJS, NPM, Gulp ( [[OS X|Install NodeJS on OS X]] | [[RHEL 6.6|Setup NodeJS, NPM, Gulp on RHEL 6.6]] )
 1. Get the code
   1. Clone the projects from Github ( [[OS X|Clone the projects from Github on OS X]] )
   1. Download the components ( [[RHEL 6.6|Download the components on RHEL 6.6]] )
