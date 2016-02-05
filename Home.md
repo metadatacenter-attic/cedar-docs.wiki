@@ -8,9 +8,3 @@ This wiki is the main source of documentation for **developers** contributing to
 1. [[Overview of the CEDAR server projects and modules|Overview of the CEDAR server projects and modules]]
 1. [[Overview of the CEDAR microservice architecture|Overview of the CEDAR microservice architecture]]
 1. [[Install guide|Install guide]]
-1. [[Setting up the development environment on OS X|Setting up the development environment on OS X]]
-1. [[Setting up the production environment on RHEL 6.6]]
-
-
-
-
