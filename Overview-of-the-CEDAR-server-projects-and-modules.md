@@ -2,4 +2,4 @@ Below we present the projects and the modules that are needed to run the CEDAR s
 
 ###Overview
 
-[![Projects and Modules](https://github.com/metadatacenter/cedar-docs/blob/develop/diagrams/projects-and-modules/CEDAR-Projects-and-Modules.png](https://raw.githubusercontent.com/metadatacenter/cedar-docs/develop/diagrams/projects-and-modules/CEDAR-Projects-and-Modules.png)
+[![Projects and Modules](https://github.com/metadatacenter/cedar-docs/blob/develop/diagrams/projects-and-modules/CEDAR-Projects-and-Modules.png)](https://raw.githubusercontent.com/metadatacenter/cedar-docs/develop/diagrams/projects-and-modules/CEDAR-Projects-and-Modules.png)
