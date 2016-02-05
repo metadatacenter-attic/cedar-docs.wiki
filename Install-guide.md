@@ -1,10 +1,10 @@
 ###Introduction
 
-The application is composed from several small services, all of them need to be installed, configured, and ran separately.
+The application is composed from several small services, all of them need to be installed, configured, and run separately.
 
-The process is similar for all the operating systems, with small differences. In this guide we will present the steps for Mac OS X an for Red Hat Enterprise Linux 6.6 . In case of other systems, the steps are the same, with some small alterations.
+The process is similar for all the operating systems, with small differences. In this guide we will present the steps for Mac OS X and for Red Hat Enterprise Linux 6.6 . In case of other Unix-based systems, the steps should be similar.
 
-We present how to set up the development environment on Os X, and the production environment on Red Hat.
+We present how to set up the development environment on OS X, and the production environment on Red Hat.
 
 ###Versions
 For the versions of the different components, please check out the below page:
