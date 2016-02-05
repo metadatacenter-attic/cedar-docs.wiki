@@ -13,7 +13,7 @@ For the versions of the different components, please check out the below page:
 
 ###The steps
 
-1. Install JDK [[Install JDK on OS X|Install JDK on OS X]]
+1. Install JDK [[OS X|Install JDK on OS X]]
 1. [[Install Homebrew on OS X|Install Homebrew on OS X]]
 1. [[Install Maven on OS X|Install Maven on OS X]]
 1. [[Install MongoDB on OS X|Install MongoDB on OS X]]
