@@ -14,11 +14,11 @@ For the versions of the different components, please check out the below page:
 ###The steps
 
 1. Install JDK [[OS X|Install JDK on OS X]]
-1. [[Install Homebrew on OS X|Install Homebrew on OS X]]
-1. [[Install Maven on OS X|Install Maven on OS X]]
-1. [[Install MongoDB on OS X|Install MongoDB on OS X]]
-1. [[Install NginX on OS X|Install NginX on OS X]]
-1. [[Configure environment variables and aliases on OS X|Configure environment variables and aliases on OS X]]
+1. Install Homebrew [[OS X|Install Homebrew on OS X]]
+1. Install Maven [[OS X|Install Maven on OS X]]
+1. Install MongoDB [[OS X|Install MongoDB on OS X]]
+1. Install NginX [[OS X|Install NginX on OS X]]
+1. Configure environment variables and aliases [[OS X|Configure environment variables and aliases on OS X]]
 1. [[Configure virtual host names on OS X|Configure virtual host names on OS X]]
 1. [[Configure NginX on OS X|Configure NginX on OS X]]
 1. [[Install NodeJS on OS X|Install NodeJS on OS X]]
