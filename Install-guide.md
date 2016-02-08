@@ -32,6 +32,6 @@ For the versions of the different components, please check out the below page:
 1. Get the code
   1. Clone the projects from Github ( [[OS X|Clone the projects from Github on OS X]] )
   1. Download the components ( [[RHEL 6.6|Download the components on RHEL 6.6]] )
-1. Build an launch the back end ( [[OS X|Build an launch the servers on OS X]] | [[RHEL 6.6|Configure and launch the back end on RHEL 6.6]] )
+1. Build an launch the back end ( [[OS X|Build and launch the servers on OS X]] | [[RHEL 6.6|Configure and launch the back end on RHEL 6.6]] )
 1. Build and launch the front end ( [[OS X|Build and launch the front end on OS X]] | [[RHEL 6.6|Configure and launch the front end on RHEL 6.6]] )
 1. Launch every component [[OS X|Launch every component on OS X]]
