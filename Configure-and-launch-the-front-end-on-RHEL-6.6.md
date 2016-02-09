@@ -1,6 +1,6 @@
 Change to UI project:
     
-    cd $CEDAR_HOME/cedar-template-editor/
+    gocedareditor
 
 ###Configure
 Edit the REST API Endpoint URL:
