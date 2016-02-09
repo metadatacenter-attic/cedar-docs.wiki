@@ -1,3 +1,16 @@
+Change to terminology project:
+    
+    gocedarterminology
+
+###Configure
+Edit the Swagger API URL:
+
+    vi conf/application.conf
+
+Change the _swagger.api.basepath_ value:
+
+    swagger.api.basepath="http://terminology.metadatacenter.net"
+
 ###Build and launch components one by one:
 
 	cd $CEDAR_HOME/cedar-server-utils
