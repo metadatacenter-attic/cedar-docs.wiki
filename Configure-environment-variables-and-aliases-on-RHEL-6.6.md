@@ -22,4 +22,5 @@ Add the following lines to your _.bash_profile_:
     alias gocedartemplate='cd $CEDAR_HOME/cedar-template-server/cedar-template-server-play'
     alias gocedarrepo='cd $CEDAR_HOME/cedar-repo-server/cedar-repo-server-play'
     alias gocedarschema='cd $CEDAR_HOME/cedar-schema-server/cedar-schema-server-play'
+    alias gocedarterminology='cd $CEDAR_HOME/cedar-terminology-server/cedar-terminology-server-play'
     alias gocedareditor='cd $CEDAR_HOME/cedar-template-editor'
