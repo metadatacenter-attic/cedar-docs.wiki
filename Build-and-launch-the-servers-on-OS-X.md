@@ -6,24 +6,28 @@
 	cd $CEDAR_HOME/cedar-template-operations
 	mvn clean install
 
-	cd $CEDAR_HOME/cedar-schema-server
+	gocedarschema
+        cd ..
 	mvn clean install
-	cd cedar-schema-server-play
+	gocedarschema
 	mvn play2:run
 
-	cd $CEDAR_HOME/cedar-repo-server
+	gocedarrepo
+        cd ..
 	mvn clean install
-	cd cedar-repo-server-play
+	gocedarrepo
 	mvn play2:run
 
-	cd $CEDAR_HOME/cedar-terminology-server
+	gocedarterminology
+	cd ..
 	mvn clean install
-	cd cedar-terminology-server-play
+	gocedarterminology
 	mvn play2:run
 
-	cd $CEDAR_HOME/cedar-template-server
+	gocedartemplate
+	cd ..
 	mvn clean install -DskipTests=true
-	cd cedar-template-server-play
+	gocedartemplate
 	mvn play2:run
 
 ###Verify each component
