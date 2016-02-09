@@ -10,6 +10,7 @@ Add the below content before the existing _server_ block:
 
 _Note: The below content is included in the **http** block if the main configuration file._
 
+    proxy_http_version 1.1; # this is essential for chunked responses to work
     proxy_buffering    off;
     proxy_set_header   X-Real-IP $remote_addr;
     proxy_set_header   X-Scheme $scheme;
@@ -30,6 +31,10 @@ _Note: The below content is included in the **http** block if the main configura
 
     upstream cedar-backend-schema {
       server 127.0.0.1:9002;
+    }
+
+    upstream cedar-backend-terminology {
+      server 127.0.0.1:9003;
     }
 
     server {
@@ -61,6 +66,14 @@ _Note: The below content is included in the **http** block if the main configura
       server_name         schema.metadatacenter.net;
       location / {
           proxy_pass http://cedar-backend-schema;
+      }
+    }
+
+    server {
+      listen              80;
+      server_name         terminology.metadatacenter.orgx;
+      location / {
+          proxy_pass http://cedar-backend-terminology;
       }
     }
 
