@@ -10,6 +10,9 @@ If you are working only on the front end, you can do the following steps to laun
 	gocedarrepo
 	mvn play2:run &
 
+	gocedarterminology
+	mvn play2:run &
+
 	gocedartemplate
 	mvn play2:run &
 
