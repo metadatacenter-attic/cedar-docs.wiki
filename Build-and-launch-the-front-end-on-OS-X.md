@@ -1,9 +1,5 @@
 ###Go to front end home directory
 
-    cd $CEDAR_HOME/cedar-template-editor
-
-or
-
     gocedareditor
 
 ###Install dependencies
