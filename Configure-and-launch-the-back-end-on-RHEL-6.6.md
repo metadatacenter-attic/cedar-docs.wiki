@@ -13,31 +13,36 @@ Change the _swagger.api.basepath_ value:
 
 ###Build and launch components one by one:
 
-	cd $CEDAR_HOME/cedar-server-utils
-	mvn clean install
 
-	cd $CEDAR_HOME/cedar-template-operations
-	mvn clean install
+    cd $CEDAR_HOME/cedar-server-utils
+    mvn clean install
 
-	cd $CEDAR_HOME/cedar-schema-server
-	mvn clean install
-	cd cedar-schema-server-play
-	mvn play2:run &
+    cd $CEDAR_HOME/cedar-template-operations
+    mvn clean install
 
-	cd $CEDAR_HOME/cedar-repo-server
-	mvn clean install
-	cd cedar-repo-server-play
-	mvn play2:run &
+    gocedarschema
+    cd ..
+    mvn clean install
+    gocedarschema
+    mvn play2:run &
 
-	cd $CEDAR_HOME/cedar-terminology-server
-	mvn clean install
-	cd cedar-terminology-server-play
-	mvn play2:run &
+    gocedarrepo
+    cd ..
+    mvn clean install
+    gocedarrepo
+    mvn play2:run &
 
-	cd $CEDAR_HOME/cedar-template-server
-	mvn clean install -DskipTests=true
-	cd cedar-template-server-play
-	mvn play2:run &
+    gocedarterminology
+    cd ..
+    mvn clean install
+    gocedarterminology
+    mvn play2:run &
+
+    gocedartemplate
+    cd ..
+    mvn clean install -DskipTests=true
+    gocedartemplate
+    mvn play2:run &
 
 ###Verify each component
 From the browser, open these pages:
