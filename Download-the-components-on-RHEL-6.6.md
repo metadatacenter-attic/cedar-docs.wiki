@@ -12,6 +12,7 @@ The following repos are needed to run the application:
 * https://github.com/metadatacenter/cedar-schema-server.git
 * https://github.com/metadatacenter/cedar-template-server.git
 * https://github.com/metadatacenter/cedar-template-editor.git
+* https://github.com/metadatacenter/cedar-terminology-server.git
 
 
 There are several ways to download it:
@@ -36,4 +37,4 @@ Export the repos:
     svn export https://github.com/metadatacenter/cedar-schema-server/trunk cedar-schema-server
     svn export https://github.com/metadatacenter/cedar-template-server/trunk cedar-template-server
     svn export https://github.com/metadatacenter/cedar-template-editor/trunk cedar-template-editor
-
+    svn export https://github.com/metadatacenter/cedar-terminology-server/trunk cedar-terminology-server
