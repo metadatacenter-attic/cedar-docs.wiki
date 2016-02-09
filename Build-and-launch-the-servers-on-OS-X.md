@@ -16,6 +16,11 @@
 	cd cedar-repo-server-play
 	mvn play2:run
 
+	cd $CEDAR_HOME/cedar-terminology-server
+	mvn clean install
+	cd cedar-terminology-server-play
+	mvn play2:run
+
 	cd $CEDAR_HOME/cedar-template-server
 	mvn clean install -DskipTests=true
 	cd cedar-template-server-play
@@ -29,3 +34,5 @@ http://template.metadatacenter.orgx
 http://repo.metadatacenter.orgx
 
 http://schema.metadatacenter.orgx
+
+http://terminology.metadatacenter.orgx
