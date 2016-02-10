@@ -1,6 +1,6 @@
 Welcome to the CEDAR Development Wiki!
 
-This wiki is the main source of documentation for **developers** contributing to the [CEDAR project](http://med.stanford.edu/cedar.html).
+This wiki is the main source of documentation for **developers** contributing to the [CEDAR project](http:metadatacenter.org).
 ## Index
 1. [List of main CEDAR documents and resources](https://github.com/metadatacenter/cedar-docs/wiki/List-of-main-CEDAR-documents-and-resources)
 1. [Development environment](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-Development-Environment)
