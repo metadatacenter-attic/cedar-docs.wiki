@@ -12,10 +12,12 @@ For the versions of the different components, please check out the below page:
 [[Software component versions]]
 
 ###Special remarks for Red Hat
-* the commands are executed with a dedicated user, _cedar_user_, who has sudo privileges.
+* the commands are executed with a dedicated user, _cedar_, who has sudo privileges.
 * **nothing should be installed with root unless explicitly specified so!**
 * the application will be accessed using the following domain: _cedar.metadatacenter.net_
 * the IP of the server is _71.67.213.120_
+* if you log in to the server with your own account, and want to switch to the _cedar_ service account, but you do not know its password, use the following line to switch user:
+    sudo su - cedar
 
 
 ###The steps
