@@ -17,7 +17,11 @@ For the versions of the different components, please check out the below page:
 * the application will be accessed using the following domain: _cedar.metadatacenter.net_
 * the IP of the server is _71.67.213.120_
 * if you log in to the server with your own account, and want to switch to the _cedar_ service account, but you do not know its password, use the following line to switch user:
-    sudo su - cedar
+
+
+
+
+      sudo su - cedar
 
 
 ###The steps
