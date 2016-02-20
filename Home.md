@@ -1,6 +1,7 @@
 Welcome to the CEDAR Development Wiki!
 
 This wiki is the main source of documentation for **developers** contributing to the [CEDAR project](http:metadatacenter.org).
+
 ## Index
 1. [List of main CEDAR documents and resources](https://github.com/metadatacenter/cedar-docs/wiki/List-of-main-CEDAR-documents-and-resources)
 1. [Development environment](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-Development-Environment)
@@ -8,3 +9,5 @@ This wiki is the main source of documentation for **developers** contributing to
 1. [[Overview of the CEDAR server projects and modules|Overview of the CEDAR server projects and modules]]
 1. [[Overview of the CEDAR microservice architecture|Overview of the CEDAR microservice architecture]]
 1. [[Install guide|Install guide]]
+
+Our Waffle-based issue tracking board can be found [here](https://waffle.io/metadatacenter/cedar-project).
