@@ -21,25 +21,11 @@ _Note: The below content is included in the **http** block if the main configura
       server 127.0.0.1:8080;
     }
 
-    upstream cedar-backend-auth-https {
-      server 127.0.0.1:8543;
-    }
-
     server {
       listen              80;
       server_name         auth.metadatacenter.net;
       location / {
           proxy_pass http://cedar-backend-auth-http;
-      }
-    }
-
-    server {
-      listen              443 ssl;
-      ssl_certificate     /usr/local/etc/nginx/ssl/cedar.metadatacenter.net.crt;
-      ssl_certificate_key /usr/local/etc/nginx/ssl/cedar.metadatacenter.net.key;
-      server_name         auth.metadatacenter.net;
-      location / {
-          proxy_pass      https://cedar-backend-auth-https;
       }
     }
 
