@@ -47,6 +47,7 @@ At the end, enter the same password again, or just press Enter
     vi standalone.xml
 
 Locate the _<security-realms>_ element, and add the below to that block
+**Note: make sure to replace _secret_ with the actual password!**
 
     <security-realm name="UndertowRealm">
       <server-identities>
