@@ -71,6 +71,7 @@ Modifi the nginx.conf
     sudo vi /etc/nginx/conf.d/default.conf
 
 Add the following lines
+
     upstream cedar-backend-auth-https {
       server 127.0.0.1:8543;
     }
