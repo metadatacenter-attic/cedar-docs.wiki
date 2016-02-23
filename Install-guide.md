@@ -28,7 +28,7 @@ If you log in to the server with your own account, and want to switch to the _ce
 1. Create home directory for the project ( [[OS X|Create home directory for the project on OS X]] | [[RHEL 6.6|Create home directory for the project on RHEL 6.6]] )
 1. Configure environment variables and aliases ( [[OS X|Configure environment variables and aliases on OS X]] | [[RHEL 6.6|Configure environment variables and aliases on RHEL 6.6]] )
 1. Install JDK ( [[OS X|Install JDK on OS X]] | [[RHEL 6.6|Install Java on RHEL 6.6]] )
-1. Install Homebrew [[OS X|Install Homebrew on OS X]]
+1. Install Homebrew ( [[OS X|Install Homebrew on OS X]] | - )
 1. Install Maven ( [[OS X|Install Maven on OS X]] | [[RHEL 6.6|Install Maven on RHEL 6.6]] )
 1. Install MongoDB ( [[OS X|Install MongoDB on OS X]] | [[RHEL 6.6|Install MongoDB on RHEL 6.6]] )
 1. Install Keycloak ( [[OS X|Install Keycloak on OS X]] | [[RHEL 6.6|Install Keycloak on RHEL 6.6]] )
