@@ -88,6 +88,7 @@ Add the following lines
 
 Restart nginx
 
+    sudo service nginx restart
 
 ###Verify the configuration
 Start the server
