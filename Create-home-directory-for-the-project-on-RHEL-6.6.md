@@ -1,4 +1,5 @@
 ###Create a directory
-Create a directory that will hold the components:
+Create a directory that will hold the components, set ownership:
 
-    mkdir -p /srv/cedar
+    sudo mkdir -p /srv/cedar
+    sudo chown -R cedar /srv/cedar
