@@ -48,10 +48,10 @@ At the end, enter the same password again, or just press Enter
 
 Locate the <security-realms> block, and add the below to that block
 
-            <security-realm name="UndertowRealm">
-                <server-identities>
-                    <ssl>
-                        <keystore path="keycloak.jks" relative-to="jboss.server.config.dir" keystore-password="secret" />
-                    </ssl>
-                </server-identities>
-            </security-realm>
+    <security-realm name="UndertowRealm">
+      <server-identities>
+        <ssl>
+          <keystore path="keycloak.jks" relative-to="jboss.server.config.dir" keystore-password="secret" />
+        </ssl>
+      </server-identities>
+    </security-realm>
