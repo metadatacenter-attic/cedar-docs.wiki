@@ -29,7 +29,8 @@ Install subversion:
 
 Export the repos:
 
-    cd $CEDAR_HOME
+    gocedar
+
     svn export https://github.com/metadatacenter/cedar-auth/trunk cedar-auth
     svn export https://github.com/metadatacenter/cedar-conf/trunk cedar-conf
     svn export https://github.com/metadatacenter/cedar-docs/trunk cedar-docs
