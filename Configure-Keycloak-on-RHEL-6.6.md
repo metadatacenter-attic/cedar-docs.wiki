@@ -14,7 +14,9 @@ Since we set up nginx to proxy that port to _auth.metadatacenter.net:80_, we can
 
 http://auth.metadatacenter.net/
 
-This will redirect to the initial admin user creation page
+###Set up admin user
+
+The above link will redirect to the initial admin user creation page
 
 http://auth.metadatacenter.net/auth/
 
