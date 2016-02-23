@@ -65,38 +65,13 @@ Locate the _<socket-binding-group_ element. You probably will need to modify the
 
     <socket-binding name="https" port="${jboss.https.port:8543}"/>
 
-###Configure nginx to proxy to https as well
-
-Modifi the nginx.conf
-
-    sudo vi /etc/nginx/conf.d/default.conf
-
-Add the following lines
-
-    upstream cedar-backend-auth-https {
-      server 127.0.0.1:8543;
-    }
-
-    server {
-      listen              443 ssl;
-      ssl_certificate     /usr/local/etc/nginx/ssl/cedar.metadatacenter.net.crt;
-      ssl_certificate_key /usr/local/etc/nginx/ssl/cedar.metadatacenter.net.key;
-      server_name         auth.metadatacenter.net;
-      location / {
-          proxy_pass      https://cedar-backend-auth-https;
-      }
-    }
-
-Restart nginx
-
-    sudo service nginx restart
-
 ###Verify the configuration
+
 Start the server
 
     gokk
     ./bin/standalone.sh
 
-Point your browser to the https port of nginx proxy, and check if the page is loading:
+You will not be able to test the https port of keycloak from a browser at this moment, so please test it from the command line on the server:
 
-https://auth.metadatacenter.net
+    lynx https://auth.metadatacenter.net:8543/
