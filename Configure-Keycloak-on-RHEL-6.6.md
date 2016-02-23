@@ -27,4 +27,7 @@ After this, log in to the "Administration console" using the link on the page, o
 
 http://auth.metadatacenter.net/auth/admin/
 
-You will see one existing Realm, named "Master". Familiarize yourself with the admin console, if you prefer
+You will see one existing Realm, named "Master". Familiarize yourself with the admin console, if you prefer.
+
+###Stop the application
+You can do this by pressing Ctrl+C
