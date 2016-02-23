@@ -9,4 +9,4 @@ We include our versions just as a reference:
 * NodeJS version: _5.1.0_
 * NPM version: _3.4.0_
 * Brew version: _0.9.5_
-* Keycloak version: _keycloak-1.8.1.Final_
+* Keycloak version: _1.8.1_
