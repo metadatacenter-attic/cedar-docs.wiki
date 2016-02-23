@@ -19,3 +19,7 @@ This will redirect to the initial admin user creation page
 http://auth.metadatacenter.net/auth/
 
 Please fill in the form with an admin user name and a strong password, keep these in a safe place (KeepassX for instance)
+
+After this, log in to the "Administration console" using the link on the page, or this:
+
+http://auth.metadatacenter.net/auth/admin/
