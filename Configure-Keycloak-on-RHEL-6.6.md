@@ -23,3 +23,5 @@ Please fill in the form with an admin user name and a strong password, keep thes
 After this, log in to the "Administration console" using the link on the page, or this:
 
 http://auth.metadatacenter.net/auth/admin/
+
+You will see one existing Realm, named "Master". Familiarize yourself with the admin console, if you prefer
