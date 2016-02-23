@@ -1,0 +1,40 @@
+###Generate private key for CA
+    gocedar
+    cd CEDAR_CA
+    openssl genrsa -des3 -out ca.key 4096
+
+The tool will prompt for a password, keep it in a safe place (KeePassX).
+
+The file _ca.key_ was generated.
+
+###Copy openssl configuration file
+We will use the file as a blueprint for our commands
+
+    locate openssl.cnf
+    cp /etc/pki/tls/openssl.cnf $CEDAR_HOME/CEDAR_CA/
+
+The _openssl.cnf_ file was copied to the working directory.
+
+###Modify the openssl.cnf
+We will set up some values in the file:
+
+    vi openssl.cnf
+
+Interleave the following content with the existing one:
+
+    HOME                    = .
+	RANDFILE                = $ENV::HOME/.rnd
+	CEDAR_HOME              = $ENV::CEDAR_HOME
+
+    [ CA_default ]
+	dir             = $CEDAR_HOME/CEDAR_CA
+	default_days    = 3650
+	default_md      = sha256
+
+	[ req_distinguished_name ]
+	countryName_default             = US
+	stateOrProvinceName_default     = California
+	localityName                    = Locality Name
+	localityName_default            = Stanford
+	0.organizationName_default      = BMIR
+	organizationalUnitName_default  = CEDAR    
