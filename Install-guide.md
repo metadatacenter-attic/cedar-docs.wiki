@@ -32,6 +32,7 @@ If you log in to the server with your own account, and want to switch to the _ce
 1. Install Maven ( [[OS X|Install Maven on OS X]] | [[RHEL 6.6|Install Maven on RHEL 6.6]] )
 1. Install MongoDB ( [[OS X|Install MongoDB on OS X]] | [[RHEL 6.6|Install MongoDB on RHEL 6.6]] )
 1. Install Keycloak ( [[OS X|Install Keycloak on OS X]] | [[RHEL 6.6|Install Keycloak on RHEL 6.6]] )
+1. Configure Keycloak ( [[OS X|Configure Keycloak on OS X]] | [[RHEL 6.6|Configure Keycloak on RHEL 6.6]] )
 1. Install NginX ( [[OS X|Install NginX on OS X]] | [[RHEL 6.6|Install NginX on RHEL 6.6]] )
 1. Configure host names ( [[OS X|Configure virtual host names on OS X]] | [[RHEL 6.6|Set up hostnames on RHEL 6.6]] )
 1. Configure NginX ( [[OS X|Configure NginX on OS X]] | [[RHEL 6.6|Configure NginX on RHEL 6.6]] )
