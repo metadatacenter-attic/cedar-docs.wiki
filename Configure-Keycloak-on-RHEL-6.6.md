@@ -31,3 +31,25 @@ You will see one existing Realm, named "Master". Familiarize yourself with the a
 
 ###Stop the application
 You can do this by pressing Ctrl+C
+
+###Import CEDAR Realm
+Go to the directory where the config data is located:
+
+    goconf
+    cd keycloak
+
+Import the keykloak realm:
+
+    $KEYCLOAK_HOME/bin/standalone.sh -Dkeycloak.migration.action=import -Dkeycloak.migration.provider=singleFile -Dkeycloak.migration.file=keycloak-realm.CEDAR.metadatacenter.net.json
+-Dkeycloak.migration.strategy=OVERWRITE_EXISTING
+
+Stop the server by pressing Ctrl + C
+
+Start the server in standalone mode:
+
+    $KEYCLOAK_HOME/bin/standalone.sh
+
+or
+
+    gokk
+    ./bin/standalone.sh
