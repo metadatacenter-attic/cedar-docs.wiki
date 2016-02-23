@@ -42,3 +42,5 @@ Paste the lines:
     127.0.0.1   schema.metadatacenter.net
     127.0.0.1   terminology.metadatacenter.net
     127.0.0.1   auth.metadatacenter.net
+
+_Note:_ You will need root privileges to update this file!
