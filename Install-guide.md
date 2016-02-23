@@ -40,6 +40,7 @@ If you log in to the server with your own account, and want to switch to the _ce
 1. Install Keycloak ( [[OS X|Install Keycloak on OS X]] | [[RHEL 6.6|Install Keycloak on RHEL 6.6]] )
 1. Configure Keycloak ( [[OS X|Configure Keycloak on OS X]] | [[RHEL 6.6|Configure Keycloak on RHEL 6.6]] )
 1. Configure HTTPS for Keycloak ( [[OS X|Configure HTTPS for Keycloak on OS X]] | [[RHEL 6.6|Configure HTTPS for Keycloak on RHEL 6.6]] )
+1. Generate certificate for NginX ( [[OS X|Generate certificate for NginX on OS X]] | [[RHEL 6.6|Generate certificate for NginX on RHEL 6.6]] )
 1. Configure NginX ( [[OS X|Configure NginX on OS X]] | [[RHEL 6.6|Configure NginX on RHEL 6.6]] )
 1. Install NodeJS, NPM, Gulp ( [[OS X|Install NodeJS on OS X]] | [[RHEL 6.6|Setup NodeJS, NPM, Gulp on RHEL 6.6]] )
 1. Launch the third-party back end components ( [[OS X|Launch the third-party back end components on OS X]] | - )
