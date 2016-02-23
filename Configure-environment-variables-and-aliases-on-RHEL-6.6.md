@@ -26,4 +26,5 @@ Add the following lines to your _.bash_profile_:
     alias goterminology='cd $CEDAR_HOME/cedar-terminology-server/cedar-terminology-server-play'
     alias goeditor='cd $CEDAR_HOME/cedar-template-editor'
     alias goproject='cd $CEDAR_HOME/cedar-project'
+    alias goconf='cd $CEDAR_HOME/cedar-conf'
     alias gokk='cd $CEDAR_HOME/keycloak'
