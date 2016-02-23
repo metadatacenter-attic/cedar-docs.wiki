@@ -1,6 +1,6 @@
 ###Go to CEDAR home directory
 
-    cd $CEDAR_HOME
+    gocedar
 
 ###Clone the server and front end repos
 
