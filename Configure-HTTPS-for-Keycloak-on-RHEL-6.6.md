@@ -46,7 +46,7 @@ At the end, enter the same password again, or just press Enter
     cd $KEYCLOAK_HOME/standalone/configuration/
     vi standalone.xml
 
-Locate the <security-realms> block, and add the below to that block
+Locate the _<security-realms>_ element, and add the below to that block
 
     <security-realm name="UndertowRealm">
       <server-identities>
@@ -55,3 +55,21 @@ Locate the <security-realms> block, and add the below to that block
         </ssl>
       </server-identities>
     </security-realm>
+
+Locate the _<server name="default-server">_ element, add this line below the default http listener
+
+    <https-listener name="https" socket-binding="https" security-realm="UndertowRealm"/>
+
+Locate the _<socket-binding-group_ element. You probably will need to modify the already existing https port. Change the line to the following:
+
+    <socket-binding name="https" port="${jboss.https.port:8543}"/>
+
+###Verify the configuration
+Start the server
+
+    gokk
+    ./bin/standalone.sh
+
+Point your browser to the https port of nginx proxy, and check if the page is loading:
+
+https://auth.metadatacenter.net
