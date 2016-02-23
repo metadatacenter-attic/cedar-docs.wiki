@@ -1,4 +1,4 @@
-The below documentation is based on the information from these pages:
+The documentation below is based on the information from these pages:
 
 http://docs.jboss.org/keycloak/docs/1.0-rc-1/userguide/html/server-installation.html
 
@@ -36,3 +36,22 @@ Then fill out the responses to the question as below:
     [no]:  yes
 
 At the end, enter the same password again, or just press Enter
+
+###Make keystore accessible for Keycloak
+
+    cp keycloak.jks $KEYCLOAK_HOME/standalone/configuration/
+
+###Modify Keycloak configuration
+
+    cd $KEYCLOAK_HOME/standalone/configuration/
+    vi standalone.xml
+
+Locate the <security-realms> block, and add the below to that block
+
+            <security-realm name="UndertowRealm">
+                <server-identities>
+                    <ssl>
+                        <keystore path="keycloak.jks" relative-to="jboss.server.config.dir" keystore-password="secret" />
+                    </ssl>
+                </server-identities>
+            </security-realm>
