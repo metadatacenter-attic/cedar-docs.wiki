@@ -21,6 +21,7 @@ This is again, optional. It lets you easily change to the directories to locatio
 
 Add the following lines to your _.bash_profile_:
 
+    #Cedar aliases
     alias gocedar='cd $CEDAR_HOME'
     alias gotemplate='cd $CEDAR_HOME/cedar-template-server/cedar-template-server-play'
     alias gorepo='cd $CEDAR_HOME/cedar-repo-server/cedar-repo-server-play'
