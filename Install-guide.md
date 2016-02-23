@@ -29,6 +29,7 @@ If you log in to the server with your own account, and want to switch to the _ce
 1. Install Homebrew [[OS X|Install Homebrew on OS X]]
 1. Install Maven ( [[OS X|Install Maven on OS X]] | [[RHEL 6.6|Install Maven on RHEL 6.6]] )
 1. Install MongoDB ( [[OS X|Install MongoDB on OS X]] | [[RHEL 6.6|Install MongoDB on RHEL 6.6]] )
+1. Install Keycloak ( [[OS X|Install Keycloak on OS X]] | [[RHEL 6.6|Install Keycloak on RHEL 6.6]] )
 1. Install NginX ( [[OS X|Install NginX on OS X]] | [[RHEL 6.6|Install NginX on RHEL 6.6]] )
 1. Configure environment variables and aliases ( [[OS X|Configure environment variables and aliases on OS X]] | [[RHEL 6.6|Configure environment variables and aliases on RHEL 6.6]] )
 1. Configure host names ( [[OS X|Configure virtual host names on OS X]] | [[RHEL 6.6|Set up hostnames on RHEL 6.6]] )
