@@ -27,6 +27,9 @@ If you log in to the server with your own account, and want to switch to the _ce
 
 1. Create home directory for the project ( [[OS X|Create home directory for the project on OS X]] | [[RHEL 6.6|Create home directory for the project on RHEL 6.6]] )
 1. Configure environment variables and aliases ( [[OS X|Configure environment variables and aliases on OS X]] | [[RHEL 6.6|Configure environment variables and aliases on RHEL 6.6]] )
+1. Get the code
+  1. Clone the projects from Github ( [[OS X|Clone the projects from Github on OS X]] )
+  1. Download the components ( [[RHEL 6.6|Download the components on RHEL 6.6]] )
 1. Install JDK ( [[OS X|Install JDK on OS X]] | [[RHEL 6.6|Install Java on RHEL 6.6]] )
 1. Install Homebrew ( [[OS X|Install Homebrew on OS X]] | - )
 1. Install Maven ( [[OS X|Install Maven on OS X]] | [[RHEL 6.6|Install Maven on RHEL 6.6]] )
@@ -38,9 +41,6 @@ If you log in to the server with your own account, and want to switch to the _ce
 1. Configure Keycloak ( [[OS X|Configure Keycloak on OS X]] | [[RHEL 6.6|Configure Keycloak on RHEL 6.6]] )
 1. Configure NginX ( [[OS X|Configure NginX on OS X]] | [[RHEL 6.6|Configure NginX on RHEL 6.6]] )
 1. Install NodeJS, NPM, Gulp ( [[OS X|Install NodeJS on OS X]] | [[RHEL 6.6|Setup NodeJS, NPM, Gulp on RHEL 6.6]] )
-1. Get the code
-  1. Clone the projects from Github ( [[OS X|Clone the projects from Github on OS X]] )
-  1. Download the components ( [[RHEL 6.6|Download the components on RHEL 6.6]] )
 1. Launch the third-party back end components ( [[OS X|Launch the third-party back end components on OS X]] | - )
 1. Build an launch the back end ( [[OS X|Build and launch the servers on OS X]] | [[RHEL 6.6|Configure and launch the back end on RHEL 6.6]] )
 1. Build and launch the front end ( [[OS X|Build and launch the front end on OS X]] | [[RHEL 6.6|Configure and launch the front end on RHEL 6.6]] )
