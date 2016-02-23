@@ -64,6 +64,30 @@ Locate the _<socket-binding-group_ element. You probably will need to modify the
 
     <socket-binding name="https" port="${jboss.https.port:8543}"/>
 
+###Configure nginx to proxy to https as well
+
+Modifi the nginx.conf
+
+    sudo vi /etc/nginx/conf.d/default.conf
+
+Add the following lines
+    upstream cedar-backend-auth-https {
+      server 127.0.0.1:8543;
+    }
+
+    server {
+      listen              443 ssl;
+      ssl_certificate     /usr/local/etc/nginx/ssl/cedar.metadatacenter.net.crt;
+      ssl_certificate_key /usr/local/etc/nginx/ssl/cedar.metadatacenter.net.key;
+      server_name         auth.metadatacenter.net;
+      location / {
+          proxy_pass      https://cedar-backend-auth-https;
+      }
+    }
+
+Restart nginx
+
+
 ###Verify the configuration
 Start the server
 
