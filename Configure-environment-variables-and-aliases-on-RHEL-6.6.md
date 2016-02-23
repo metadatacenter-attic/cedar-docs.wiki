@@ -5,6 +5,7 @@ This is not a mandatory step, but we use this variable throughout this guide, so
 
 Add the following line:
 
+    # Cedar home
     export CEDAR_HOME=/srv/cedar/
 
 The directory can be of course any of your choice, but make sure you create the given directory and that you have full access to it.
@@ -19,8 +20,10 @@ This is again, optional. It lets you easily change to the directories to locatio
 Add the following lines to your _.bash_profile_:
 
     alias gocedar='cd $CEDAR_HOME'
-    alias gocedartemplate='cd $CEDAR_HOME/cedar-template-server/cedar-template-server-play'
-    alias gocedarrepo='cd $CEDAR_HOME/cedar-repo-server/cedar-repo-server-play'
-    alias gocedarschema='cd $CEDAR_HOME/cedar-schema-server/cedar-schema-server-play'
-    alias gocedarterminology='cd $CEDAR_HOME/cedar-terminology-server/cedar-terminology-server-play'
-    alias gocedareditor='cd $CEDAR_HOME/cedar-template-editor'
+    alias gotemplate='cd $CEDAR_HOME/cedar-template-server/cedar-template-server-play'
+    alias gorepo='cd $CEDAR_HOME/cedar-repo-server/cedar-repo-server-play'
+    alias goschema='cd $CEDAR_HOME/cedar-schema-server/cedar-schema-server-play'
+    alias goterminology='cd $CEDAR_HOME/cedar-terminology-server/cedar-terminology-server-play'
+    alias goeditor='cd $CEDAR_HOME/cedar-template-editor'
+    alias goproject='cd $CEDAR_HOME/cedar-project'
+    alias gokk='cd $CEDAR_HOME/keycloak'
