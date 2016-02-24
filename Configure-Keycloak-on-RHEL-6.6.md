@@ -33,6 +33,12 @@ You will see one existing Realm, named "Master". Familiarize yourself with the a
 You can do this by pressing Ctrl+C
 
 ###Import CEDAR Realm
+Copy CEDAR theme:
+    
+    goconf
+    cp -a keycloak/standalone/configuration/themes/* $KEYCLOAK_HOME/standalone/configuration/themes/
+
+###Import CEDAR Realm
 Go to the directory where the config data is located:
 
     goconf
