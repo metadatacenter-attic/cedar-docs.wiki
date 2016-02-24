@@ -6,6 +6,7 @@ If you have access to your DNS, define three A records:
 * schema.metadatacenter.net
 * terminology.metadatacenter.net
 * auth.metadatacenter.net
+* cert.metadatacenter.net
 
 pointing to the same IP: 71.67.213.120
 
@@ -24,6 +25,7 @@ Paste the following lines to the end of this file:
     71.67.213.120   schema.metadatacenter.net
     71.67.213.120   terminology.metadatacenter.net
     71.67.213.120   auth.metadatacenter.net
+    71.67.213.120   cert.metadatacenter.net
 
 _Note:_ The application will be available just from those machines where the hosts file is modified!
 
@@ -42,3 +44,4 @@ Paste the lines:
     127.0.0.1   schema.metadatacenter.net
     127.0.0.1   terminology.metadatacenter.net
     127.0.0.1   auth.metadatacenter.net
+    127.0.0.1   cert.metadatacenter.net
