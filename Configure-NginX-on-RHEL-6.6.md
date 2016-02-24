@@ -37,10 +37,6 @@ _Note: The below content is included in the **http** block if the main configura
       server 127.0.0.1:9003;
     }
 
-    upstream cedar-backend-auth-http {
-      server 127.0.0.1:8080;
-    }
-
     upstream cedar-backend-auth-https {
       server 127.0.0.1:8543;
     }
@@ -128,9 +124,7 @@ _Note: The below content is included in the **http** block if the main configura
     server {
       listen              80;
       server_name         auth.metadatacenter.net;
-      location / {
-          proxy_pass      https://cedar-backend-auth-http;
-      }
+      return              301 https://$server_name$request_uri;
     }
 
     server {
