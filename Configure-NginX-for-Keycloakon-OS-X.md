@@ -23,7 +23,7 @@ _Note: The below content is included in the **http** block if the main configura
 
     server {
       listen              80;
-      server_name         auth.metadatacenter.net;
+      server_name         auth.metadatacenter.orgx;
       location / {
           proxy_pass http://cedar-backend-auth-http;
       }
