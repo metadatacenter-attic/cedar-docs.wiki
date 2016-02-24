@@ -45,3 +45,10 @@ Interleave the following content with the existing one:
 ###Create self-signed root certificate
 
     openssl req -new -x509 -key ca.key -out ca.crt -config ./openssl.cnf
+
+Accept the preset values by pressing Enter. Fill out the following values:
+
+    Common Name (e.g. server FQDN or YOUR name) []:metadatacenter.net
+    Email Address []:metadatacenter@gmail.com
+
+The file _ca.crt_ was generated.
