@@ -5,7 +5,12 @@ This is not a mandatory step, but we use this variable throughout this guide, so
 
 Add the following line:
 
+    # Cedar home
     export CEDAR_HOME=~/Development/git_repos/CEDAR/
+    #Keycloak home
+    export KEYCLOAK_HOME=$CEDAR_HOME/keycloak/
+    #NginX home
+    export NGINX_HOME=/usr/local/etc/nginx/
 
 The directory can be of course any of your choice, but make sure you create the given directory and that you have full access to it.
 
