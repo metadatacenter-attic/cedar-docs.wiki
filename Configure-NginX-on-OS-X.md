@@ -6,6 +6,12 @@ The location of the config file can depend on the method you installed it. For o
 
 Interleave the below content with the original content:
 
+**Note**: in the last server component, make sure to point to the right directory. Replace
+
+    /Users/egyedia/Development/git_repos/CEDAR/
+
+with your own user CEDAR home directory (there is no easy way at the moment of writing to use environment variables in the nginx config files)
+
     http {
       proxy_http_version 1.1; # this is essential for chunked responses to work
       proxy_buffering    off;
