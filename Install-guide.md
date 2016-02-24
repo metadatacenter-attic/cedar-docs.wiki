@@ -22,6 +22,8 @@ If you log in to the server with your own account, and want to switch to the _ce
 
     sudo su - cedar
 
+If you see commands in this guide, that should be executed using _sudo_, but you do not know the password of cedar user, you should exit from cedar session to your own user, execute the _sudo_-prefixed command there, amd switch back to _cedar_. Be careful, because working directories change when you are switching users.
+
 
 ###The steps
 
