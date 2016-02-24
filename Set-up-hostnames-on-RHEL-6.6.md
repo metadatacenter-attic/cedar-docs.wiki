@@ -32,7 +32,7 @@ _Note:_ The application will be available just from those machines where the hos
 
 On the server add the hostnames pointing to 127.0.0.1 to the hosts file by:
 
-    vi /etc/hosts
+    sudo vi /etc/hosts
 
 Paste the lines:
 
@@ -42,5 +42,3 @@ Paste the lines:
     127.0.0.1   schema.metadatacenter.net
     127.0.0.1   terminology.metadatacenter.net
     127.0.0.1   auth.metadatacenter.net
-
-_Note:_ You will need root privileges to update this file!
