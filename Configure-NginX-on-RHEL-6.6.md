@@ -48,6 +48,14 @@ _Note: The below content is included in the **http** block if the main configura
     server {
       listen              80;
       server_name         cedar.metadatacenter.net;
+      return              301 https://$server_name$request_uri;
+    }
+
+    server {
+      listen              443 ssl;
+      server_name         cedar.metadatacenter.net;
+      ssl_certificate     /etc/nginx/ssl/cedar.metadatacenter.net.crt;
+      ssl_certificate_key /etc/nginx/ssl/cedar.metadatacenter.net.key;
       location / {
           proxy_pass http://cedar-frontend;
       }
