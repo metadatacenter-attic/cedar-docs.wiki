@@ -10,7 +10,7 @@ Add the below content before the existing _server_ block:
 
 _Note: The below content is included in the **http** block if the main configuration file._
 
-    proxy_http_version 1.1; # this is essential for chunked responses to work
+     proxy_http_version 1.1; # this is essential for chunked responses to work
     proxy_buffering    off;
     proxy_set_header   X-Real-IP $remote_addr;
     proxy_set_header   X-Scheme $scheme;
@@ -57,41 +57,92 @@ _Note: The below content is included in the **http** block if the main configura
       ssl_certificate     /etc/nginx/ssl/cedar.metadatacenter.net.crt;
       ssl_certificate_key /etc/nginx/ssl/cedar.metadatacenter.net.key;
       location / {
-          proxy_pass http://cedar-frontend;
+          proxy_pass      http://cedar-frontend;
       }
     }
 
     server {
       listen              80;
       server_name         template.metadatacenter.net;
+      return              301 https://$server_name$request_uri;
+    }
+
+    server {
+      listen              443 ssl;
+      server_name         template.metadatacenter.net;
+      ssl_certificate     /etc/nginx/ssl/cedar.metadatacenter.net.crt;
+      ssl_certificate_key /etc/nginx/ssl/cedar.metadatacenter.net.key;
       location / {
-          proxy_pass http://cedar-backend-template;
+          proxy_pass      http://cedar-backend-template;
       }
     }
 
     server {
       listen              80;
       server_name         repo.metadatacenter.net;
+      return              301 https://$server_name$request_uri;
+    }
+
+    server {
+      listen              443 ssl;
+      server_name         repo.metadatacenter.net;
+      ssl_certificate     /etc/nginx/ssl/cedar.metadatacenter.net.crt;
+      ssl_certificate_key /etc/nginx/ssl/cedar.metadatacenter.net.key;
       location / {
-          proxy_pass http://cedar-backend-repo;
+          proxy_pass      http://cedar-backend-repo;
       }
     }
 
     server {
       listen              80;
       server_name         schema.metadatacenter.net;
+      return              301 https://$server_name$request_uri;
+    }
+
+    server {
+      listen              443 ssl;
+      server_name         schema.metadatacenter.net;
+      ssl_certificate     /etc/nginx/ssl/cedar.metadatacenter.net.crt;
+      ssl_certificate_key /etc/nginx/ssl/cedar.metadatacenter.net.key;
       location / {
-          proxy_pass http://cedar-backend-schema;
+          proxy_pass      http://cedar-backend-schema;
       }
     }
 
     server {
       listen              80;
-      server_name         terminology.metadatacenter.orgx;
+      server_name         terminology.metadatacenter.net;
+      return              301 https://$server_name$request_uri;
+    }
+
+    server {
+      listen              443 ssl;
+      server_name         terminology.metadatacenter.net;
+      ssl_certificate     /etc/nginx/ssl/cedar.metadatacenter.net.crt;
+      ssl_certificate_key /etc/nginx/ssl/cedar.metadatacenter.net.key;
       location / {
-          proxy_pass http://cedar-backend-terminology;
+          proxy_pass      http://cedar-backend-terminology;
       }
     }
+
+    server {
+      listen              80;
+      server_name         auth.metadatacenter.net;
+      location / {
+          proxy_pass      https://cedar-backend-auth-http;
+      }
+    }
+
+    server {
+      listen              443 ssl;
+      server_name         auth.metadatacenter.net;
+      ssl_certificate     /etc/nginx/ssl/cedar.metadatacenter.net.crt;
+      ssl_certificate_key /etc/nginx/ssl/cedar.metadatacenter.net.key;
+      location / {
+          proxy_pass      https://cedar-backend-auth-https;
+      }
+    }
+
 
 Restart nginx
 
