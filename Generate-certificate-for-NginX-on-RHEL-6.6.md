@@ -89,7 +89,5 @@ The file _cedar.metadatacenter.net.csr_ was generated.
 Provide the CA password when prompted. Sign and commit by enetering _y_.
 
 The file _cedar.metadatacenter.net.crt_ was generated.
+The following files were modified: _index.txt_, _index.txt.attr_, _serial.txt_.
 
-A line was added to the file _index.txt_.
-
-The file _serial.txt_ was changed.
