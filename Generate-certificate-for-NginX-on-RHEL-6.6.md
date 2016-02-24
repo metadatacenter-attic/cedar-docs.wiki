@@ -56,3 +56,22 @@ The file _ca.crt_ was generated.
 You can verify it:
 
     openssl x509 -in ca.crt -text
+
+###Generate key for the webserver
+
+    openssl genrsa -out cedar.metadatacenter.net.key 1024
+
+The file _cedar.metadatacenter.net.key_ was generated.
+
+###Generate the Certificate Signing request
+
+    openssl req -new -key cedar.metadatacenter.net.key -out cedar.metadatacenter.net.csr -config ./openssl.cnf
+
+Accept the preset values by pressing Enter. Fill out the following values:
+
+    Common Name (e.g. server FQDN or YOUR name) []:*.metadatacenter.net
+    Email Address []:metadatacenter@gmail.com
+    Challenge password []:leave it empty
+    An optional company name []:leave it empty
+
+The file _cedar.metadatacenter.net.csr_ was generated.
