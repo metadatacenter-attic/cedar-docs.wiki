@@ -42,7 +42,7 @@ Copy CEDAR theme:
 Go to the directory where the config data is located:
 
     goconf
-    cd keycloak
+    cd keycloak/realms
 
 Import the keykloak realm:
 
