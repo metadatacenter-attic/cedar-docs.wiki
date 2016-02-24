@@ -2,7 +2,7 @@
 
 The location of the config file can depend on the method you installed it. For our configuration:
 
-    vi /usr/local/etc/nginx/nginx.conf
+    vi $NGINX_HOME/nginx.conf
 
 Interleave the below content with the original content:
 
@@ -34,43 +34,112 @@ Interleave the below content with the original content:
         server 127.0.0.1:9003;
       }
 
+      upstream cedar-backend-auth-https {
+        server 127.0.0.1:8543;
+      }
+
       server {
         listen              80;
         server_name         cedar.metadatacenter.orgx;
+        return              301 https://$server_name$request_uri;
+      }
+
+      server {
+        listen              443 ssl;
+        server_name         cedar.metadatacenter.orgx;
+        ssl_certificate     /usr/local/etc/nginx/ssl/cedar.metadatacenter.orgx.crt;
+        ssl_certificate_key /usr/local/etc/nginx/ssl/cedar.metadatacenter.orgx.key;
         location / {
-            proxy_pass http://cedar-frontend;
+            proxy_pass      http://cedar-frontend;
         }
       }
 
       server {
         listen              80;
         server_name         template.metadatacenter.orgx;
+        return              301 https://$server_name$request_uri;
+      }
+
+      server {
+        listen              443 ssl;
+        server_name         template.metadatacenter.orgx;
+        ssl_certificate     /usr/local/etc/nginx/ssl/cedar.metadatacenter.orgx.crt;
+        ssl_certificate_key /usr/local/etc/nginx/ssl/cedar.metadatacenter.orgx.key;
         location / {
-            proxy_pass http://cedar-backend-template;
+            proxy_pass      http://cedar-backend-template;
         }
       }
 
       server {
         listen              80;
         server_name         repo.metadatacenter.orgx;
+        return              301 https://$server_name$request_uri;
+      }
+
+      server {
+        listen              443 ssl;
+        server_name         repo.metadatacenter.orgx;
+        ssl_certificate     /usr/local/etc/nginx/ssl/cedar.metadatacenter.orgx.crt;
+        ssl_certificate_key /usr/local/etc/nginx/ssl/cedar.metadatacenter.orgx.key;
         location / {
-            proxy_pass http://cedar-backend-repo;
+            proxy_pass      http://cedar-backend-repo;
         }
       }
 
       server {
         listen              80;
         server_name         schema.metadatacenter.orgx;
+        return              301 https://$server_name$request_uri;
+      }
+
+      server {
+        listen              443 ssl;
+        server_name         schema.metadatacenter.orgx;
+        ssl_certificate     /usr/local/etc/nginx/ssl/cedar.metadatacenter.orgx.crt;
+        ssl_certificate_key /usr/local/etc/nginx/ssl/cedar.metadatacenter.orgx.key;
         location / {
-            proxy_pass http://cedar-backend-schema;
+            proxy_pass      http://cedar-backend-schema;
         }
       }
 
       server {
         listen              80;
         server_name         terminology.metadatacenter.orgx;
+        return              301 https://$server_name$request_uri;
+      }
+
+      server {
+        listen              443 ssl;
+        server_name         terminology.metadatacenter.orgx;
+        ssl_certificate     /usr/local/etc/nginx/ssl/cedar.metadatacenter.orgx.crt;
+        ssl_certificate_key /usr/local/etc/nginx/ssl/cedar.metadatacenter.orgx.key;
         location / {
-            proxy_pass http://cedar-backend-terminology;
+            proxy_pass      http://cedar-backend-terminology;
+        }
+      }
+
+      server {
+        listen              80;
+        server_name         auth.metadatacenter.orgx;
+        return              301 https://$server_name$request_uri;
+      }
+
+      server {
+        listen              443 ssl;
+        server_name         auth.metadatacenter.orgx;
+        ssl_certificate     /usr/local/etc/nginx/ssl/cedar.metadatacenter.orgx.crt;
+        ssl_certificate_key /usr/local/etc/nginx/ssl/cedar.metadatacenter.orgx.key;
+        location / {
+            proxy_pass      https://cedar-backend-auth-https;
+        }
+      }
+
+      server {
+        listen              80;
+        server_name         cert.metadatacenter.orgx;
+        root                /Users/egyedia/Development/git_repos/CEDAR/cedar-conf/static-content/localhost/cert.metadatacenter.orgx;
+        location / {
+            index           index.html;
         }
       }
 
