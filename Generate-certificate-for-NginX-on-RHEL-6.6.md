@@ -91,3 +91,10 @@ Provide the CA password when prompted. Sign and commit by enetering _y_.
 The file _cedar.metadatacenter.net.crt_ was generated.
 The following files were modified: _index.txt_, _index.txt.attr_, _serial.txt_.
 
+###Make the certificate and key available to NginX
+
+    sudo mkdir $NGINX_HOME/ssl
+    sudo chown cedar $NGINX_HOME/ssl
+    cp cedar.metadatacenter.net.crt $NGINX_HOME/ssl
+    cp cedar.metadatacenter.net.key $NGINX_HOME/ssl
+
