@@ -52,3 +52,7 @@ Accept the preset values by pressing Enter. Fill out the following values:
     Email Address []:metadatacenter@gmail.com
 
 The file _ca.crt_ was generated.
+
+You can verify it:
+
+    openssl x509 -in ca.crt -text
