@@ -18,14 +18,14 @@ http://auth.metadatacenter.orgx/
 
 The above link will redirect to the initial admin user creation page
 
-http://auth.metadatacenter.net/auth/
+http://auth.metadatacenter.orgx/auth/
 
 Please fill in the form with an admin user name and a strong password, keep these in a safe place (KeepassX for instance)
 
 ###Log in to the admin console
 After this, log in to the "Administration console" using the link on the page, or this one:
 
-http://auth.metadatacenter.net/auth/admin/
+http://auth.metadatacenter.orgx/auth/admin/
 
 You will see one existing Realm, named "Master". Familiarize yourself with the admin console, if you prefer.
 
