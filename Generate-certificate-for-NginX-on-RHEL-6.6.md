@@ -38,3 +38,7 @@ Interleave the following content with the existing one:
 	localityName_default            = Stanford
 	0.organizationName_default      = BMIR
 	organizationalUnitName_default  = CEDAR    
+
+###Create self-signed root certificate
+
+    openssl req -new -x509 -key ca.key -out ca.crt -config ./openssl.cnf
