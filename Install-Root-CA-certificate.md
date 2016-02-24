@@ -12,13 +12,14 @@ A popup will be shown, displaying three checkboxes. Check all those, and click O
 
 ###Chrome or Safari on OS X
 * The file will be saved.
-* Click on the saved file.
+* Click or doubleclick the saved file to open it.
 * The application called _Keychain Access_ will be launched.
 * Locate the just added certificate (metadatacenter.net or metadatacenter.orgx). It should be either in _System_ or _login_ Keychain
-* Open it by double-clicking it
-* Expand the Trust branch on the top
-* Change the dropdown labeled _When using this certificate:_  to _Always Trust_
-* Close the popup
-* You will be prompted for your password, provide it
+* The certificate will have a white x in a red circle, meaning it is not trusted.
+* Open it by double-clicking it.
+* Expand the Trust branch on the top.
+* Change the dropdown labeled _When using this certificate:_  to _Always Trust_.
+* Close the popup.
+* You will be prompted for your password, provide it.
 * You should see the icon of the certificate having a white cross inside a blue circle.
-* You are done
+* You are done, you can visit the application
