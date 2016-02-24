@@ -46,7 +46,7 @@ Go to the directory where the config data is located:
 
 Import the keykloak realm:
 
-    $KEYCLOAK_HOME/bin/standalone.sh -Dkeycloak.migration.action=import -Dkeycloak.migration.provider=singleFile -Dkeycloak.migration.file=keycloak-realm.CEDAR.metadatacenter.net.json
+    $KEYCLOAK_HOME/bin/standalone.sh -Dkeycloak.migration.action=import -Dkeycloak.migration.provider=singleFile -Dkeycloak.migration.file=keycloak-realm.CEDAR.metadatacenter.orgx.json
 -Dkeycloak.migration.strategy=OVERWRITE_EXISTING
 
 Stop the server by pressing Ctrl + C
