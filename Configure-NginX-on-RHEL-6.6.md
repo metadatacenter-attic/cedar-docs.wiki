@@ -143,6 +143,15 @@ _Note: The below content is included in the **http** block if the main configura
       }
     }
 
+    server {
+      listen              80;
+      server_name         cert.metadatacenter.net;
+      root                /srv/cedar/cedar-conf/static-content/dev02/cert.metadatacenter.net;
+      location / {
+          index           index.html;
+      }
+    }
+
 
 Restart nginx
 
