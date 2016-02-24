@@ -8,7 +8,9 @@ Add the following line:
     # Cedar home
     export CEDAR_HOME=/srv/cedar/
     #Keycloak home
-    export KEYCLOAK_HOME=$CEDAR_HOME/keycloak
+    export KEYCLOAK_HOME=$CEDAR_HOME/keycloak/
+    #NginX home
+    export NGINX_HOME=/etc/nginx/
 
 The directory can be of course any of your choice, but make sure you create the given directory and that you have full access to it.
 
