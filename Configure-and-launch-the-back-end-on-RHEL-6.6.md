@@ -9,7 +9,7 @@ Edit the Swagger API URL:
 
 Change the _swagger.api.basepath_ value:
 
-    swagger.api.basepath="http://terminology.metadatacenter.net"
+    swagger.api.basepath="https://terminology.metadatacenter.net"
 
 ###Configure the template server
 Change to template project:
