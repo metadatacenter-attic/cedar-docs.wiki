@@ -52,3 +52,4 @@ If you see commands in this guide, that should be executed using _sudo_, but you
 1. Build an launch the back end ( [[OS X|Build and launch the servers on OS X]] | [[RHEL 6.6|Configure and launch the back end on RHEL 6.6]] )
 1. Build and launch the front end ( [[OS X|Build and launch the front end on OS X]] | [[RHEL 6.6|Configure and launch the front end on RHEL 6.6]] )
 1. Launch every component [[OS X|Launch every component on OS X]]
+1. Install Root CA certificate
