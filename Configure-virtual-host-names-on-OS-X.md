@@ -10,3 +10,4 @@ Paste the following lines to the end of this file:
     127.0.0.1   schema.metadatacenter.orgx
     127.0.0.1   terminology.metadatacenter.orgx
     127.0.0.1   auth.metadatacenter.orgx
+    127.0.0.1   cert.metadatacenter.orgx
