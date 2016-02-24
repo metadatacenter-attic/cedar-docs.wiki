@@ -75,3 +75,13 @@ Accept the preset values by pressing Enter. Fill out the following values:
     An optional company name []:leave it empty
 
 The file _cedar.metadatacenter.net.csr_ was generated.
+
+###Set up prerequisites for signing
+
+    echo 01 >serial
+    touch index.txt
+    touch index.txt.attr
+
+###Sign the request
+
+    openssl ca -cert ca.crt -keyfile ca.key -in cedar.metadatacenter.net.csr -out cedar.metadatacenter.net.crt -outdir ./ -config ./openssl.cnf -verbose
