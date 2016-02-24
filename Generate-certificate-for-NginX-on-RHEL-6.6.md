@@ -85,3 +85,11 @@ The file _cedar.metadatacenter.net.csr_ was generated.
 ###Sign the request
 
     openssl ca -cert ca.crt -keyfile ca.key -in cedar.metadatacenter.net.csr -out cedar.metadatacenter.net.crt -outdir ./ -config ./openssl.cnf -verbose
+
+Provide the CA password when prompted. Sign and commit by enetering _y_.
+
+The file _cedar.metadatacenter.net.crt_ was generated.
+
+A line was added to the file _index.txt_.
+
+The file _serial.txt_ was changed.
