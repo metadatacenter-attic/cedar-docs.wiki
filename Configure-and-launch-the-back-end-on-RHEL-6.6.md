@@ -1,8 +1,8 @@
+###Configure the terminology server
 Change to terminology project:
     
-    gocedarterminology
+    goterminology
 
-###Configure
 Edit the Swagger API URL:
 
     vi conf/application.conf
@@ -11,37 +11,34 @@ Change the _swagger.api.basepath_ value:
 
     swagger.api.basepath="http://terminology.metadatacenter.net"
 
-###Build and launch components one by one:
+###Configure the template server
+Change to template project:
 
+    gotemplate
 
-    cd $CEDAR_HOME/cedar-server-utils
-    mvn clean install
+Create the keycloak.json file:
+    
+    vi conf/keycloak.json
 
-    cd $CEDAR_HOME/cedar-template-operations
-    mvn clean install
+Paste the content exported from Keycloak Admin console
 
-    gocedarschema
-    cd ..
-    mvn clean install
-    gocedarschema
-    mvn play2:run &
+###Build the whole project in one step
 
-    gocedarrepo
-    cd ..
-    mvn clean install
-    gocedarrepo
-    mvn play2:run &
-
-    gocedarterminology
-    cd ..
-    mvn clean install
-    gocedarterminology
-    mvn play2:run &
-
-    gocedartemplate
-    cd ..
+    goproject
     mvn clean install -DskipTests=true
-    gocedartemplate
+
+###Start the components one by one
+
+    goschema
+    mvn play2:run &
+
+    gorepo
+    mvn play2:run &
+
+    goterminology
+    mvn play2:run &
+
+    gotemplate
     mvn play2:run &
 
 ###Verify each component
