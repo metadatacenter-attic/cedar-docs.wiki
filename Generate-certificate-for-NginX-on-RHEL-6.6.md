@@ -1,3 +1,6 @@
+###Verify openssl
+You will need openssl installed to the system to complete the below tasks. If it is not present, install it using yum.
+
 ###Generate private key for CA
     gocedar
     cd CEDAR_CA
