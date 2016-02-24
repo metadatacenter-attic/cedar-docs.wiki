@@ -3,7 +3,7 @@ The steps are:
 * Download from Keycloak download page: http://keycloak.jboss.org/downloads
 * Extract the archive
 * Rename the directory
-* Remove the file if you are sure you no longer need it
+* Remove the archive file if you are sure you no longer need it
 
 The commands are:
 
