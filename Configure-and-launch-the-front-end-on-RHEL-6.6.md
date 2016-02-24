@@ -1,31 +1,18 @@
-Change to UI project:
+###Configure the UI project
+Change to ui project:
+
+    goeditor
+
+Create the keycloak.json file:
     
-    gocedareditor
+    vi app/keycloak.json
 
-###Configure
-Edit the REST API Endpoint URL:
-
-    vi app/config/url-service.conf.json
-
-Change the _cedarRestAPI_ value:
-
-    var cedarRestAPI = 'http://template.metadatacenter.net';
-
-Edit the gulpfile:
-
-    vi ./gulpfile.js
-
-Change the livereload value:
-
-    gulp.task('server', function() {
-    ...
-                livereload: false,
+Paste the content exported from Keycloak Admin console
 
 ###Install dependencies
 Install all the project dependencies (you only need to do this once):
 
     npm install
-
 
 ###Generate ontology cache
 Generating Ontology and Value Set caches (you only need to do this when something changes in the source of the cache)
@@ -34,13 +21,15 @@ Generating Ontology and Value Set caches (you only need to do this when somethin
     gulp cache-value-sets
 
 ###Start the server
-Interactively
-    
-    gulp
+By passing the _dev02_ parameter, the corresponding gulp task will start, which will make the necessary modifications to the configuratiuon files.
 
-Or as a background task
+####Interactive mode
 
-    gulp > stdout.txt 2> stderr.txt &
+    gulp dev02
+
+####As a background task
+
+    gulp dev02 > stdout.txt 2> stderr.txt &
 
 ###Verify
 Verify the application from the browser
