@@ -46,10 +46,10 @@ If you see commands in this guide, that should be executed using _sudo_, but you
 1. Generate certificate for NginX ( [[OS X|Generate certificate for NginX on OS X]] | [[RHEL 6.6|Generate certificate for NginX on RHEL 6.6]] )
 1. Configure NginX ( [[OS X|Configure NginX on OS X]] | [[RHEL 6.6|Configure NginX on RHEL 6.6]] )
 1. Import ca.crt as a trusted certificate ( [[OS X|Import ca.crt as a trusted certificate on OS X]] | [[RHEL 6.6|Import ca.crt as a trusted certificate on RHEL 6.6]] )
+1. Install Root CA certificate ( [[All systems|Install Root CA certificate]] )
 1. Export keycloak.json ( [[OS X|Export keycloak.json on OS X]] | [[RHEL 6.6|Export keycloak.json on RHEL 6.6]] )
 1. Install NodeJS, NPM, Gulp ( [[OS X|Install NodeJS on OS X]] | [[RHEL 6.6|Setup NodeJS, NPM, Gulp on RHEL 6.6]] )
 1. Launch the third-party back end components ( [[OS X|Launch the third-party back end components on OS X]] | - )
 1. Build an launch the back end ( [[OS X|Build and launch the servers on OS X]] | [[RHEL 6.6|Configure and launch the back end on RHEL 6.6]] )
 1. Build and launch the front end ( [[OS X|Build and launch the front end on OS X]] | [[RHEL 6.6|Configure and launch the front end on RHEL 6.6]] )
 1. Launch every component [[OS X|Launch every component on OS X]]
-1. Install Root CA certificate ( [[All systems|Install Root CA certificate]] )
