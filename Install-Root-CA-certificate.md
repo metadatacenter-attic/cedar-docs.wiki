@@ -22,4 +22,4 @@ A popup will be shown, displaying three checkboxes. Check all those, and click O
 * Close the popup.
 * You will be prompted for your password, provide it.
 * You should see the icon of the certificate having a white cross inside a blue circle.
-* You are done, you can visit the application
+* You are done, you can continue with the guide
