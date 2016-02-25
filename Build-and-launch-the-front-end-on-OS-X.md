@@ -2,6 +2,10 @@
 
     gocedareditor
 
+Copy keycloak.json file into template editor
+
+    cp $CEDAR_HOME/keycloak.json $CEDAR_HOME/cedar-template-editor/app/.
+
 ###Install dependencies
 Install all the project dependencies (you only need to do this once):
 
