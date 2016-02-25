@@ -17,13 +17,19 @@ For the versions of the different components, please check out the below page:
 * the application will be accessed using the following domain: _cedar.metadatacenter.net_
 * the IP of the server is _71.67.213.120_
 
-####Important note 1
+####Important note for RHEL #1
 If you log in to the server with your own account, and want to switch to the _cedar_ service account, but you do not know its password, use the following line to switch user:
 
     sudo su - cedar
 
-####Important note 2
+####Important note for RHEL #2
 If you see commands in this guide, that should be executed using _sudo_, but you do not know the password of cedar user, you should exit from cedar session to your own user, execute the _sudo_-prefixed command there, amd switch back to _cedar_. Be careful, because working directories change when you are switching users.
+
+###General note for all systems
+If things are not happening as they should, please always check if all the configuration changes are applied to the services. Please stop and start the servers that you suspect are behaving strangely, probably:
+* nginx
+* keycloak
+
 
 
 ###The steps
