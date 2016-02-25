@@ -4,13 +4,29 @@ The location of the config file can depend on the method you installed it. For o
 
     vi $NGINX_HOME/nginx.conf
 
+Delete the content that was added at the previous step (Configure NginX for Keycloakon OS X).
+So delete the below content:
+
+    proxy_http_version 1.1; # this is essential for chunked responses to work
+    proxy_buffering    off;
+    proxy_set_header   X-Real-IP $remote_addr;
+    proxy_set_header   X-Scheme $scheme;
+    proxy_set_header   X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header   Host $http_host;
+
+    upstream cedar-backend-auth-http {
+      server 127.0.0.1:8080;
+    }
+
+    server {
+      listen              80;
+      server_name         auth.metadatacenter.orgx;
+      location / {
+          proxy_pass http://cedar-backend-auth-http;
+      }
+    }
+
 Interleave the below content with the original content:
-
-**Note**: in the last server component, make sure to point to the right directory. Replace
-
-    /Users/egyedia/Development/git_repos/CEDAR/
-
-with your own user CEDAR home directory (there is no easy way at the moment of writing to use environment variables in the nginx config files)
 
     http {
       proxy_http_version 1.1; # this is essential for chunked responses to work
@@ -150,3 +166,10 @@ with your own user CEDAR home directory (there is no easy way at the moment of w
       }
 
     }
+
+###Important 
+**Note**: in the last server component, make sure to point to the right directory. Replace
+
+    /Users/egyedia/Development/git_repos/CEDAR/
+
+with your own user CEDAR home directory (there is no easy way at the moment of writing to use environment variables in the nginx config files)
