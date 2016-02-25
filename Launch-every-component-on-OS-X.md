@@ -1,11 +1,11 @@
-If you are working only on the front end, you can do the following steps to launch all the components of the system:
+If you are working only on the front end, you can do the following steps to launch all the components of the system in background:
 
 	mongod &
 
 	sudo nginx
 
-        gokk
-        ./bin/standalone.sh
+	gokk
+	./bin/standalone.sh &
 
 	goschema
 	mvn play2:run &
