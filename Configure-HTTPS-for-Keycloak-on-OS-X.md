@@ -34,6 +34,6 @@ Start the server
     gokk
     ./bin/standalone.sh
 
-You will not be able to test the https port of keycloak from a browser at this moment, so please test it from the command line on the server:
+Test if it is working:
 
-    lynx https://auth.metadatacenter.orgx:8543/
+    https://auth.metadatacenter.orgx:8543/
