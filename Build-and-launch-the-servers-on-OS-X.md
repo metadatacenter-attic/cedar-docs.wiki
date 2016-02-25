@@ -4,6 +4,7 @@
     ./bin/gitstatus.sh
 
 All the repos should be up to date. If not, please pull them.
+
 **Note:** please make sure, that you are on the **develop** branch with all your repositories, this is the default branch for all the repos.
 If you want to test a specific feature, you should switch to that branch, of course.
 
