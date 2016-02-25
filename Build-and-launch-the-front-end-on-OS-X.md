@@ -1,6 +1,6 @@
 ###Go to front end home directory
 
-    gocedareditor
+    goeditor
 
 Copy keycloak.json file into template editor
 
