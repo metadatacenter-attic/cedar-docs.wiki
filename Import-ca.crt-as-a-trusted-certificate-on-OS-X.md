@@ -5,8 +5,24 @@
     
 ###Locate the cacert file
 
+Find out the currently active java version, and locate the corresponding cacert file, based on the java version.
+
     java -version
     locate cacerts
+
+You need the _locate_ index up to date for this to run. If you encounter the following error message:
+
+    WARNING: The locate database (/var/db/locate.database) does not exist.
+    To create the database, run the following command:
+
+     sudo launchctl load -w /System/Library/LaunchDaemons/com.apple.locate.plist
+
+    Please be aware that the database can take some time to generate; once
+    the database has been created, this message will no longer appear.
+
+then you should create the index, and wait until it is built (it is a background task, you won't be notified about the completion):
+    
+    sudo launchctl load -w /System/Library/LaunchDaemons/com.apple.locate.plist
 
 ###Import root cert
 
