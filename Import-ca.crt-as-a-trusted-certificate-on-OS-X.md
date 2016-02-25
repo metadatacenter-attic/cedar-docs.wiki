@@ -5,9 +5,14 @@
     
 ###Locate the cacert file
 
-Find out the currently active java version, and locate the corresponding cacert file, based on the java version.
+Find out the currently active java version:
 
     java -version
+
+####Locate cacerts file
+
+Locate the corresponding cacert file, based on the java version (pick the cacerts that has the proper java version in its path):
+
     locate cacerts
 
 You need the _locate_ index up to date for this to run. If you encounter the following error message:
@@ -23,6 +28,10 @@ You need the _locate_ index up to date for this to run. If you encounter the fol
 then you should create the index, and wait until it is built (it is a background task, you won't be notified about the completion):
     
     sudo launchctl load -w /System/Library/LaunchDaemons/com.apple.locate.plist
+
+####Alternative to locate the cacerts file
+
+    sudo find / -type f -name cacerts
 
 ###Import root cert
 
