@@ -10,4 +10,4 @@ https://auth.metadatacenter.orgx
 * Click _Installation_ tab
 * Select _Keycloak OIDC keycloak.json_ from the dropdown
 
-Copy the content of the text area, save it into a _keycloak.json_ if you prefer.
+Copy the content of the text area, save it into a file named _keycloak.json_ if you prefer. The location of the file is up to you, we suggest to put it inside _$CEDAR_HOME_ .
