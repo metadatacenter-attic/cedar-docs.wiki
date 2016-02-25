@@ -45,3 +45,5 @@ However, you can test it from _lynx_, if you have it. If not, you can install it
 And then test it:
 
     lynx https://auth.metadatacenter.orgx:8543/
+
+Lynx will alert you about the invalid SSL certificate, you can accept that, and go forward. The important thing is not to add the security exception to your real browser
