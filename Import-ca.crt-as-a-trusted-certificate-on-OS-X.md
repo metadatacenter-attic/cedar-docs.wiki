@@ -41,7 +41,12 @@ The password should be _changeit_
 
 ###Useful, if mistakes were made
 
-    keytool -list -keystore /Library/Java/JavaVirtualMachines/jdk1.8.0_60.jdk/Contents/Home/jre/lib/security/cacerts
+If you imported the wrong file, or you imported the proper file into the wrong certificate store, you can delete it using:
 
     keytool -delete -noprompt -alias alias -keystore /Library/Java/JavaVirtualMachines/jdk1.8.0_60.jdk/Contents/Home/jre/lib/security/cacerts
+
+If you wan to see the list of certificates in a store, you can use:
+
+    keytool -list -keystore /Library/Java/JavaVirtualMachines/jdk1.8.0_60.jdk/Contents/Home/jre/lib/security/cacerts
+
 
