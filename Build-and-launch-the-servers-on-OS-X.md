@@ -23,7 +23,7 @@ Change to template project:
 
     gotemplate
 
-Create or copy keycloak.json file into template server
+Copy keycloak.json file into template server
 
     cp $CEDAR_HOME/keycloak.json $CEDAR_HOME/cedar-template-server/conf/.
 
