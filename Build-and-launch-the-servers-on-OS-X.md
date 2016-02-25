@@ -1,3 +1,10 @@
+###Check the status of components
+
+    goconf
+    ./bin/gitstatus.sh
+
+All the repos should be up to date. If not, please pull them
+
 ###Configure the terminology server
 Change to terminology project:
     
