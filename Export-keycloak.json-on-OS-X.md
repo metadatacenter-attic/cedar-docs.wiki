@@ -4,7 +4,7 @@ https://auth.metadatacenter.orgx
 
 ###Export keycloak.json
 
-* In the left menu, choose CEDAR realm, if it is not active.
+* In the left menu, on the top, choose CEDAR realm, if it is not already active.
 * Click _Clients_ in the left menu
 * Click _cedar-angular-app_ from the list
 * Click _Installation_ tab
