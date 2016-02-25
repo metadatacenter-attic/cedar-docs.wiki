@@ -46,7 +46,7 @@ At the end, enter the same password again, or just press Enter
     cd $KEYCLOAK_HOME/standalone/configuration/
     vi standalone.xml
 
-Locate the _<security-realms>_ element, and add the below to that block
+Locate the _&lt;security-realms&gt;_ element, and add the below to that block
 
 **Note: make sure to replace _secret_ with the actual password!**
 
@@ -58,11 +58,11 @@ Locate the _<security-realms>_ element, and add the below to that block
       </server-identities>
     </security-realm>
 
-Locate the _<server name="default-server">_ element, add this line below the default http listener
+Locate the _&lt;server name="default-server"&gt;_ element, add this line below the default http listener
 
     <https-listener name="https" socket-binding="https" security-realm="UndertowRealm"/>
 
-Locate the _<socket-binding-group_ element. You probably will need to modify the already existing https port. Change the line to the following:
+Locate the _&lt;socket-binding-group_ element. You probably will need to modify the already existing https port. Change the line to the following:
 
     <socket-binding name="https" port="${jboss.https.port:8543}"/>
 
