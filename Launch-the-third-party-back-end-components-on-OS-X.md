@@ -1,5 +1,7 @@
-Start the following services in separate terminal windows, or as background tasks (using the & sign):
+Start the following services (if they are not already running) in separate terminal windows, or as background tasks (using the & sign):
 
-	mongod &
+    mongod
 
-	sudo nginx
+    sudo nginx
+
+    $KEYCLOAK_HOME/bin/standalone.sh
