@@ -34,6 +34,13 @@ Start the server
     gokk
     ./bin/standalone.sh
 
-Test if it is working:
+At this moment you don't have the root certificate in your trust store, so accessing from the browser should alert you about an invalid certificate. **Do not add** security exception at this moment:
 
 https://auth.metadatacenter.orgx:8543/
+
+However, you can test it from _lynx_, if you have it. If not, you can install it:
+
+    brew install lynx
+
+And then test it:
+    lynx https://auth.metadatacenter.orgx:8543/
