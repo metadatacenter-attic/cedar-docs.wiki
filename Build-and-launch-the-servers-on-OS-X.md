@@ -23,11 +23,9 @@ Change to template project:
 
     gotemplate
 
-Create the keycloak.json file:
-    
-    vi conf/keycloak.json
+Create or copy keycloak.json file into template server
 
-Paste the content exported from Keycloak Admin console
+    cp $CEDAR_HOME/keycloak.json $CEDAR_HOME/cedar-template-server/conf/.
 
 ###Build the whole project in one step
 
