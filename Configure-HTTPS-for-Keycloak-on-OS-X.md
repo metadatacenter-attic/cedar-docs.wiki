@@ -19,11 +19,11 @@ Locate the _&lt;security-realms&gt;_ element, and add the content below to that 
       </server-identities>
     </security-realm>
 
-Locate the _&lt;server name="default-server"&gt;_ element, add this line below the default http listener
+Locate the _&lt;server name="default-server"&gt;_ element, add the following line to the default HTTP listener.
 
     <https-listener name="https" socket-binding="https" security-realm="UndertowRealm"/>
 
-Locate the _<socket-binding-group_ element. You probably will need to modify the already existing https port. Change the line to the following:
+Locate the _<socket-binding-group_ element. You probably will need to modify the already existing HTTPS port. Change the line to the following:
 
     <socket-binding name="https" port="${jboss.https.port:8543}"/>
 
