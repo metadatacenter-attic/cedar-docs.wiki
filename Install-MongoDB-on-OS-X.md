@@ -1,4 +1,4 @@
-Install MongoDB database server. One way to do it is using brew:
+Install the MongoDB database server, preferably using Homebrew:
 
     sudo mkdir /usr/local/var
     sudo chown -R `whoami` /usr/local/var
