@@ -26,11 +26,9 @@ If you log in to the server with your own account, and want to switch to the _ce
 If you see commands in this guide that should be executed using _sudo_, but you do not know the password of _cedar_ user, you should log out from the _cedar_ session and log in using your own user, execute the _sudo_-prefixed command there, and switch back to the _cedar_ user. Be careful, because working directories change when switching users.
 
 ###General note for all systems
-If things are not happening as they should, please always check if all the configuration changes are applied to the services. Please stop and start the servers that you suspect are behaving strangely, probably:
+If things are not happening as they should, please always check if all the configuration changes are applied to the services. Please stop and start the servers that you suspect are behaving strangely. The two likely culprits are:
 * nginx
 * keycloak
-
-
 
 ###The steps
 
