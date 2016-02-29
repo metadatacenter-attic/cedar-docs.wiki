@@ -164,8 +164,8 @@ And add the content below to the HTTP block:
       }
 
 ###Important 
-**Note**: in the last server component make sure to point to the right directory. Replace
+**Note**: In the last server component make sure to point to the right directory. Replace
 
     /Users/egyedia/Development/git_repos/CEDAR/
 
-with your own user CEDAR home directory. (There is no easy way at the moment of writing to use environment variables in the Nginx configuration file.)
+with your own user CEDAR base installation directory directory. (There is no easy way at the moment of writing to use environment variables in the Nginx configuration file.)
