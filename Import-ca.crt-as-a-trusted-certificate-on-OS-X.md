@@ -15,7 +15,7 @@ Locate the corresponding cacert file, based on the Java version (pick the cacert
 
     locate cacerts
 
-You need the _locate_ index up to date for this to run. If you encounter the following error message:
+You will need an up-to-date _locate_ index for this to run. If you encounter the following error message:
 
     WARNING: The locate database (/var/db/locate.database) does not exist.
     To create the database, run the following command:
