@@ -13,7 +13,7 @@ To determine this, look for a line like the following in nginx's configuration f
         listen       8080;
         server_name  localhost;
 
- If so, change this port to some other non-conflicting port, eg., 8888:
+ If it is using port 8080, change it to some other non-conflicting port, eg., 8888:
 
 
     server {
