@@ -1,6 +1,6 @@
 ###Modify the default config file
 
-Edit the Nginx congfiguration file. It is located here:
+Edit the Nginx configuration file. It is located here:
 
     $NGINX_HOME/nginx.conf
 
