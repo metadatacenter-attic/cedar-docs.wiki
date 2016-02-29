@@ -20,7 +20,7 @@ If you want to have this variable in the current session, load the file:
     source ~/.bash_profile
 
 ###Configure aliases to server directories
-This is again, optional. It lets you easily change to the directories to locations where the different components can be launched from.
+Again, this step is optional. It lets you easily change to the directories to locations where the different components can be launched from.
 
 Add the following lines to your _.bash_profile_:
 
