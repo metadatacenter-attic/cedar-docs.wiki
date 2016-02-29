@@ -1,3 +1,3 @@
-Install the nginX HTTP server, preferably using Homebrew:
+Install the nginx HTTP server, preferably using Homebrew:
 
     brew install nginx
