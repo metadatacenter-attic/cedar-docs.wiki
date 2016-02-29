@@ -11,7 +11,7 @@ Find out the currently active java version:
 
 ####Locate cacerts file
 
-Locate the corresponding cacert file, based on the java version (pick the cacerts that has the proper java version in its path):
+Locate the corresponding cacert file, based on the Java version (pick the cacerts that has the proper Java version in its path):
 
     locate cacerts
 
@@ -25,11 +25,11 @@ You need the _locate_ index up to date for this to run. If you encounter the fol
     Please be aware that the database can take some time to generate; once
     the database has been created, this message will no longer appear.
 
-then you should create the index, and wait until it is built (it is a background task, you won't be notified about the completion):
+then you should create the index as follows (and wait until it is built; it is a background task, you won't be notified about its completion):
     
     sudo launchctl load -w /System/Library/LaunchDaemons/com.apple.locate.plist
 
-####Alternative to locate the cacerts file
+####Alternative way of locating the cacerts file
 
     sudo find / -type f -name cacerts
 
