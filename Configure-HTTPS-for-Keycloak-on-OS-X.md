@@ -29,7 +29,7 @@ Locate the _socket-binding-group_ element and change the HTTPS port in the _sock
 
 ###Verify the configuration
 
-Start the server
+Stop the server if it is running and restart it as follows:
 
     gokk
     ./bin/standalone.sh
