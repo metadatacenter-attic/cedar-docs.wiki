@@ -3,6 +3,22 @@
     gokk
     ./bin/standalone.sh
 
+Look at the console to verify that Keycloak started without any errors. 
+
+One possible source of error is that Keycloak default configuration uses port 8080. That is, there a line like the following in its configuration file:
+
+
+    server {
+        listen       8080;
+        server_name  localhost;
+
+ If so, change this port to some other non-conflicting port, eg., 8888:
+
+
+    server {
+        listen       8888;
+        server_name  localhost;
+
 ###Access Keycloak using the browser
 
 The console output from nginx will contain a  line like the following:
