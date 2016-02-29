@@ -34,7 +34,6 @@ Since we set up nginx to proxy that port to _auth.metadatacenter.orgx:80_, we ca
 
 http://auth.metadatacenter.orgx/
 
-
 ###Set up admin user
 
 The above link will redirect to the initial admin user creation page
@@ -48,10 +47,11 @@ After this, log in to the "Administration console" using the link on the page, o
 
 http://auth.metadatacenter.orgx/auth/admin/
 
-You will see one existing Realm, named "Master". Familiarize yourself with the admin console, if you prefer.
+You will see one existing Realm, named "Master". Familiarize yourself with the admin console, if you'd like.
 
-###Stop the application
-You can do this by pressing Ctrl+C
+###Stop Keycloak
+
+You can do this by pressing Ctrl-C in its console.
 
 ###Import CEDAR Realm
 Copy CEDAR theme:
@@ -65,16 +65,16 @@ Go to the directory where the config data is located:
     goconf
     cd keycloak/realms
 
-Import the keykloak realm:
+Import the Keycloak realm:
 
     $KEYCLOAK_HOME/bin/standalone.sh -Dkeycloak.migration.action=import \
     -Dkeycloak.migration.provider=singleFile \
     -Dkeycloak.migration.file=keycloak-realm.CEDAR.metadatacenter.orgx.json \
     -Dkeycloak.migration.strategy=OVERWRITE_EXISTING
 
-Stop the server by pressing Ctrl + C
+Stop the Keycloak server (by pressing Ctrl-C in its console).
 
-Start the server in standalone mode:
+Start the Keycloak server in standalone mode:
 
     $KEYCLOAK_HOME/bin/standalone.sh
 
