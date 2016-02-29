@@ -1,9 +1,10 @@
-###Configure _CEDAR_HOME_ environment variable
-This is not a mandatory step, but we use this variable throughout this guide, so it is recommended to do so:
+###Configure environment variables
 
-    vi ~/.bash_profile
+This is not a mandatory step, but we use this variable throughout this guide, so it is recommended to do so. Edit
 
-Add the following line:
+    ~/.bash_profile
+
+Add the following lines:
 
     # Cedar home
     export CEDAR_HOME=~/Development/git_repos/CEDAR/
@@ -12,7 +13,7 @@ Add the following line:
     #NginX home
     export NGINX_HOME=/usr/local/etc/nginx/
 
-The directory can be of course any of your choice, but make sure you create the given directory and that you have full access to it.
+The CEDAR base directory can be any of your choice, but make sure you create the given directory and that you have full access to.
 
 If you want to have this variable in the current session, load the file:
 
