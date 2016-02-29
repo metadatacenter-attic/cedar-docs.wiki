@@ -169,3 +169,11 @@ And add the content below to the HTTP block:
     /Users/egyedia/Development/git_repos/CEDAR/
 
 with your own user CEDAR base installation directory directory. (There is no easy way at the moment of writing to use environment variables in the Nginx configuration file.)
+
+If Nginx is running, stop it:
+
+    sudo nginx -s stop 
+
+Then restart it:
+
+    sudo nginx
