@@ -5,9 +5,15 @@ The steps are:
 * Rename the directory to _keycloak_
 * Remove the archive file if you are sure you no longer need it
 
+The copy the directory to the CEDAR base installation directory, e.g.,
+
+    mv keycloak $CEDAR_HOME
+
 At the end you should be able to perform the following command
 
     gokk
     pwd
-    # it should say
-    # ~/Development/git_repos/CEDAR/keycloak
+
+It should say something like:
+
+    ~/Development/git_repos/CEDAR/keycloak
