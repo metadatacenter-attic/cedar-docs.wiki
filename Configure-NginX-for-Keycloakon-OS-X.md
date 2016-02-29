@@ -29,6 +29,10 @@ _Note: The below content is included in the **http** block if the main configura
       }
     }
 
-Restart nginx
+If Nginx is running first stop it:
 
-    sudo nginx -s stop && sudo nginx
+    sudo nginx -s stop 
+
+Then restart it:
+
+    sudo nginx
