@@ -1,3 +1,3 @@
-Install Maven. One way to do it is using brew:
+Install Maven, preferably using Homebrew:
 
     brew install maven
