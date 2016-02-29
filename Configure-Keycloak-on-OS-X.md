@@ -5,14 +5,16 @@
 
 ###Access Keycloak using the browser
 
-In the output, look for a line like the following:
+The console output from nginx will contain a  line like the following:
 
     INFO  [org.wildfly.extension.undertow] (MSC service thread 1-2) WFLYUT0006: Undertow HTTP listener default listening on 127.0.0.1:8080
 
-This will tell you that Keycloak is listening on port 8080.
+This confirms that Keycloak is listening on port 8080.
+
 Since we set up nginx to proxy that port to _auth.metadatacenter.orgx:80_, we can access it from the browser:
 
 http://auth.metadatacenter.orgx/
+
 
 ###Set up admin user
 
