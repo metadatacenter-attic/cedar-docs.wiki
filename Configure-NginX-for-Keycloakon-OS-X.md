@@ -29,7 +29,7 @@ _Note: The below content is included in the **http** block if the main configura
       }
     }
 
-If Nginx is running first stop it:
+If Nginx is running, stop it:
 
     sudo nginx -s stop 
 
