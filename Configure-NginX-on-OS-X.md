@@ -1,11 +1,10 @@
 ###Modify the default config file
 
-The location of the config file can depend on the method you installed it. For our configuration:
+Edit the Nginx congfiguration file. It is located here:
 
-    vi $NGINX_HOME/nginx.conf
+    $NGINX_HOME/nginx.conf
 
-Delete the content that was added at the previous step (Configure NginX for Keycloakon OS X).
-So delete the below content:
+Delete the following content added in the previous step (Configure Nginx for Keycloak on OS X):
 
     proxy_http_version 1.1; # this is essential for chunked responses to work
     proxy_buffering    off;
@@ -26,7 +25,7 @@ So delete the below content:
       }
     }
 
-Interleave the below content with the original content:
+Interleave the content below with the original content:
 
     http {
       proxy_http_version 1.1; # this is essential for chunked responses to work
@@ -168,8 +167,8 @@ Interleave the below content with the original content:
     }
 
 ###Important 
-**Note**: in the last server component, make sure to point to the right directory. Replace
+**Note**: in the last server component make sure to point to the right directory. Replace
 
     /Users/egyedia/Development/git_repos/CEDAR/
 
-with your own user CEDAR home directory (there is no easy way at the moment of writing to use environment variables in the nginx config files)
+with your own user CEDAR home directory. (There is no easy way at the moment of writing to use environment variables in the Nginx configuration file.)
