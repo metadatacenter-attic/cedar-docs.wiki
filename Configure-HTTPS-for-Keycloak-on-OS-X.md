@@ -38,7 +38,7 @@ At this moment you don't have the root certificate in your trust store, so acces
 
 https://auth.metadatacenter.orgx:8543/
 
-However, you can test it from _lynx_, if you have it. If not, you can install it:
+However, you can test it from the _lynx_ browser, if you have it. If not, you can install it:
 
     brew install lynx
 
@@ -46,4 +46,4 @@ And then test it:
 
     lynx https://auth.metadatacenter.orgx:8543/
 
-Lynx will alert you about the invalid SSL certificate, you can accept that, and go forward. The important thing is not to add the security exception to your real browser
+Lynx will alert you about the invalid SSL certificate. You can accept that and continue. The important thing is not to add the security exception to your default browser
