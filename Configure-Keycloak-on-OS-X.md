@@ -20,7 +20,7 @@ To determine this, look for a line like the following in nginx's configuration f
         listen       8888;
         server_name  localhost;
 
-Then restart nginx.
+Then restart nginx before restarting Keycloak.
 
 ###Access Keycloak using the browser
 
