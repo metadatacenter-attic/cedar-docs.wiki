@@ -7,7 +7,7 @@ Look at the console to verify that Keycloak started without any errors.
 
 One possible source of error is that Keycloak default configuration uses port 8080, which is already in use by oiut nginx server.
 
-To determine this, look for a line like the following in Keycloak's configuration file:
+To determine this, look for a line like the following in nginx's configuration file (`$NGINX_HOME/nginx.conf`):
 
     server {
         listen       8080;
@@ -20,7 +20,8 @@ To determine this, look for a line like the following in Keycloak's configuratio
         listen       8888;
         server_name  localhost;
 
-And restart the Keycloak server.
+Then restart nginx.
+
 ###Access Keycloak using the browser
 
 The console output from nginx will contain a  line like the following:
