@@ -25,9 +25,8 @@ Delete the following content added in the previous step (Configure Nginx for Key
       }
     }
 
-Interleave the content below with the original content:
+And add the content below to the HTTP block:
 
-    http {
       proxy_http_version 1.1; # this is essential for chunked responses to work
       proxy_buffering    off;
       proxy_set_header   X-Real-IP $remote_addr;
@@ -163,8 +162,6 @@ Interleave the content below with the original content:
             index           index.html;
         }
       }
-
-    }
 
 ###Important 
 **Note**: in the last server component make sure to point to the right directory. Replace
