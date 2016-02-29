@@ -19,7 +19,7 @@ Locate the _&lt;security-realms&gt;_ element, and add the content below to that 
       </server-identities>
     </security-realm>
 
-Locate the _&lt;server name="default-server"&gt;_ element, add the following line to the default HTTP listener.
+Locate the _&lt;server name="default-server"&gt;_ element, add the following HTTPS listener to the default HTTP listener as follows:
 
     <https-listener name="https" socket-binding="https" security-realm="UndertowRealm"/>
 
