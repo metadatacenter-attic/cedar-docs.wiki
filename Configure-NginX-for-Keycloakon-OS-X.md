@@ -1,4 +1,4 @@
-Backup the existing nginx configuration:
+Backup the existing Nginx configuration:
 
     cp $NGINX_HOME/nginx.conf $NGINX_HOME/nginx.conf.backup
 
@@ -6,7 +6,7 @@ Edit the configuration file:
 
     sudo vi $NGINX_HOME/nginx.conf
 
-Add the below content before the existing _server_ block:
+Add the content below before the existing _server_ block:
 
 _Note: The below content is included in the **http** block if the main configuration file._
 
