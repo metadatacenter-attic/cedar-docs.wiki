@@ -12,7 +12,7 @@ Add the following lines:
     #NginX home
     export NGINX_HOME=/etc/nginx/
 
-The directory can be of course any of your choice, but make sure you create the given directory and that you have full access to it.
+The CEDAR base directory can be any of your choice, but make sure you create the given directory and that you have full access to.
 
 If you want to have this variable in the current session, load the file:
 
