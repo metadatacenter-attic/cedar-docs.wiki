@@ -1,6 +1,6 @@
 ###Configure environment variables
 
-This is not a mandatory step but we use these variables throughout this guide, so it is recommended to do so.
+This is not a mandatory step, but we use these variables throughout this guide, so it is recommended to do so.
 
     ~/.bash_profile
 
