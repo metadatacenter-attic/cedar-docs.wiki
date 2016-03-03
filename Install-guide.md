@@ -47,7 +47,8 @@ If things are not happening as they should, please always check if all the confi
 1. Install JDK
   1. [[Install JDK on OS X|Install JDK on OS X]]
   1. [[Install JDK on RHEL 6.6|Install JDK on RHEL 6.6]]
-1. Install Homebrew ( [[OS X|Install Homebrew on OS X]] | - )
+1. Install Homebrew
+  1. [[Install Homebrew on OS X|Install Homebrew on OS X]]
 1. Install Maven ( [[OS X|Install Maven on OS X]] | [[RHEL 6.6|Install Maven on RHEL 6.6]] )
 1. Install MongoDB ( [[OS X|Install MongoDB on OS X]] | [[RHEL 6.6|Install MongoDB on RHEL 6.6]] )
 1. Install Nginx ( [[OS X|Install Nginx on OS X]] | [[RHEL 6.6|Install NginX on RHEL 6.6]] )
