@@ -1,5 +1,5 @@
 ### Set up DNS
-If you have access to your DNS, define three A records:
+If you have access to your DNS, define the following A records:
 * cedar.metadatacenter.net
 * template.metadatacenter.net
 * repo.metadatacenter.net
