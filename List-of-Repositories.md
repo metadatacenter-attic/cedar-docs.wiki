@@ -2,7 +2,7 @@
 The following repos form the whole set of the applications. However not all of them are absolutely needed to build the application. You could download them all, or just the needed ones:
 
 * https://github.com/metadatacenter/cedar-auth.git
-* https://github.com/metadatacenter/cedar-conf.git - configuration data, not needed for build, but needed otherwise
+* https://github.com/metadatacenter/cedar-conf.git - configuration data
 * https://github.com/metadatacenter/cedar-docs.git - documentation, not needed for build
 * https://github.com/metadatacenter/cedar-parent.git
 * https://github.com/metadatacenter/cedar-project.git
