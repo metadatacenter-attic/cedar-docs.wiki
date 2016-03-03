@@ -1,4 +1,4 @@
-The application needs several subdomains in order to work properly. If we suppose the application runs on metadatacenter.org_ domain, the full list of subdomains is as follows:
+The application needs several subdomains in order to work properly. If we suppose the application runs on _metadatacenter.org_ domain, the full list of subdomains is as follows:
 
 * cedar.metadatacenter.org
 * template.metadatacenter.org
