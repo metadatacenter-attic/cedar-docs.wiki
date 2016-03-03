@@ -1,5 +1,5 @@
 
-Install NginX based on the documentation found on their site:
+Install Nginx based on the documentation found on their site:
 
 https://www.nginx.com/resources/wiki/start/topics/tutorials/install/
 
