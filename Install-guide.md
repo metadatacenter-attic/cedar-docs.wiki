@@ -32,7 +32,10 @@ If things are not happening as they should, please always check if all the confi
 
 ###The steps
 
-1. Create a home directory for the project ( [[OS X|Create home directory for the project on OS X]] | [[RHEL 6.6|Create home directory for the project on RHEL 6.6]] )
+1. Create a home directory for the project
+  1. [[Introduction|Create home directory for the project]]
+  1. [[Create home directory for the project on OS X|Create home directory for the project on OS X]]
+  1. [[Create home directory for the project on RHEL 6.6|Create home directory for the project on RHEL 6.6]]
 1. Configure environment variables and aliases ( [[OS X|Configure environment variables and aliases on OS X]] | [[RHEL 6.6|Configure environment variables and aliases on RHEL 6.6]] )
 1. Get the code
   1. Clone the projects from Github ( [[OS X|Clone the projects from Github on OS X]] )
