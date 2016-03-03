@@ -1,0 +1,1 @@
+Although the different components could be installed to different places on the filesystem, it is better to have them grouped under a given location. The install guide will rely on the fact that you install the components as described below.
