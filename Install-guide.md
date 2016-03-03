@@ -36,7 +36,10 @@ If things are not happening as they should, please always check if all the confi
   1. [[Introduction|Create home directory for the project]]
   1. [[Create home directory for the project on OS X|Create home directory for the project on OS X]]
   1. [[Create home directory for the project on RHEL 6.6|Create home directory for the project on RHEL 6.6]]
-1. Configure environment variables and aliases ( [[OS X|Configure environment variables and aliases on OS X]] | [[RHEL 6.6|Configure environment variables and aliases on RHEL 6.6]] )
+1. Configure environment variables and aliases
+  1. [[Configure environment variables on OS X|Configure environment variables on OS X]]
+  1. [[Configure environment variables on RHEL 6.6|Configure environment variables on RHEL 6.6]]
+  1. [[Configure aliases|Configure aliases]]
 1. Get the code
   1. Clone the projects from Github ( [[OS X|Clone the projects from Github on OS X]] )
   1. Download the components ( [[RHEL 6.6|Download the components on RHEL 6.6]] )
