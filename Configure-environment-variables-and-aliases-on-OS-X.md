@@ -36,3 +36,4 @@ Add the following lines to your _.bash_profile_:
     alias goparent='cd $CEDAR_HOME/cedar-parent'
     alias goconf='cd $CEDAR_HOME/cedar-conf'
     alias gokk='cd $CEDAR_HOME/keycloak'
+    alias gitstatus='$CEDAR_HOME/cedar-conf/bin/gitstatus.sh'
