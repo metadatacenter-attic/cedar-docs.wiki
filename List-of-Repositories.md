@@ -12,7 +12,7 @@ The following repos form the whole set of the applications. However not all of t
 * https://github.com/metadatacenter/cedar-template-editor.git
 * https://github.com/metadatacenter/cedar-template-server.git
 * https://github.com/metadatacenter/cedar-terminology-server.git
-* https://github.com/metadatacenter/cedar-terminology-user.git
+* https://github.com/metadatacenter/cedar-user-server.git
 
 There are several ways to download the repos:
 
