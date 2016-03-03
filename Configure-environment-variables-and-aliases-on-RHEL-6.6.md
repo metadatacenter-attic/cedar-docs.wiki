@@ -1,5 +1,5 @@
 ###Configure _CEDAR_HOME_ environment variable
-This is not a mandatory step, but we use this variable throughout this guide, so it is recommended to do so:
+This is not a mandatory step but we use these variables throughout this guide, so it is recommended to do so. Edit
 
     vi ~/.bash_profile
 
