@@ -3,7 +3,7 @@ This is not a mandatory step but we use these variables throughout this guide, s
 
     vi ~/.bash_profile
 
-Add the following line:
+Add the following lines:
 
     # Cedar home
     export CEDAR_HOME=/srv/cedar/
