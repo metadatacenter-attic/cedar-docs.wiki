@@ -44,6 +44,10 @@ Paste the content exported from Keycloak Admin console
     gotemplate
     mvn play2:run &
 
+    gouser
+    mvn play2:run &
+
+
 ###Verify each component
 From the browser, open these pages:
 
