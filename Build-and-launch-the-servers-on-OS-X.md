@@ -50,6 +50,10 @@ Copy keycloak.json file into template server
     goterminology
     mvn play2:run &
 
+    gouser
+    mvn play2:run &
+
+
 Terminology service will load ontology data in the background, and logging information to your console. If you press enter, you get your prompt back, but probably you will need a new terminal window for the following operations.
 
 ###Verify each component
