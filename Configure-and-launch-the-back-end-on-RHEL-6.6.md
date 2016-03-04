@@ -59,3 +59,5 @@ http://schema.metadatacenter.net
 
 http://terminology.metadatacenter.net
 
+http://user.metadatacenter.net
+
