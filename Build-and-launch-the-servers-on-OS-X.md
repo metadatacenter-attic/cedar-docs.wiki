@@ -67,3 +67,4 @@ http://schema.metadatacenter.orgx
 
 http://terminology.metadatacenter.orgx
 
+http://user.metadatacenter.orgx
