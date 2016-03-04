@@ -22,7 +22,10 @@ Create the keycloak.json file:
 
 Paste the content exported from Keycloak Admin console
 
-###Build the whole project in one step
+###Build the whole project
+
+    goparent
+    mvn clean install
 
     goproject
     mvn clean install -DskipTests=true
