@@ -63,7 +63,10 @@ If things are not happening as they should, please always check if all the confi
   1. [[Configure host names|Configure host names]]
   1. [[Configure host names on OS X|Configure host names on OS X]]
   1. [[Configure host names on RHEL 6.6|Configure host names on RHEL 6.6]]
-1. Configure Nginx for Keycloak ( [[OS X|Configure Nginx for Keycloak on OS X]] | [[RHEL 6.6|Configure NginX for Keycloak on RHEL 6.6]] )
+1. Configure Nginx for Keycloak
+  1. [[Configure Nginx for Keycloak|Configure Nginx for Keycloak]]
+  1. [[Configure Nginx for Keycloak on OS X|Configure Nginx for Keycloak on OS X]]
+  1. [[Configure NginX for Keycloak on RHEL 6.6|Configure NginX for Keycloak on RHEL 6.6]]
 1. Install Keycloak ( [[OS X|Install Keycloak on OS X]] | [[RHEL 6.6|Install Keycloak on RHEL 6.6]] )
 1. Configure Keycloak ( [[OS X|Configure Keycloak on OS X]] | [[RHEL 6.6|Configure Keycloak on RHEL 6.6]] )
 1. Configure HTTPS for Keycloak ( [[OS X|Configure HTTPS for Keycloak on OS X]] | [[RHEL 6.6|Configure HTTPS for Keycloak on RHEL 6.6]] )
