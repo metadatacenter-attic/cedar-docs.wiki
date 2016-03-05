@@ -31,7 +31,10 @@ Copy keycloak.json file into template server
 
     cp $CEDAR_HOME/keycloak.json $CEDAR_HOME/cedar-template-server/cedar-template-server-play/conf/.
 
-###Build the whole project in one step
+###Build the whole project
+
+    goparent
+    mvn clean install
 
     goproject
     mvn clean install -DskipTests=true
