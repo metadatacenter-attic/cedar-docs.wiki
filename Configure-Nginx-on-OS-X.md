@@ -4,28 +4,7 @@ Edit the Nginx configuration file. It is located here:
 
     $NGINX_HOME/nginx.conf
 
-Delete the following content added in the previous step (Configure Nginx for Keycloak on OS X):
-
-    proxy_http_version 1.1; # this is essential for chunked responses to work
-    proxy_buffering    off;
-    proxy_set_header   X-Real-IP $remote_addr;
-    proxy_set_header   X-Scheme $scheme;
-    proxy_set_header   X-Forwarded-For $proxy_add_x_forwarded_for;
-    proxy_set_header   Host $http_host;
-
-    upstream cedar-backend-auth-http {
-      server 127.0.0.1:8080;
-    }
-
-    server {
-      listen              80;
-      server_name         auth.metadatacenter.orgx;
-      location / {
-          proxy_pass http://cedar-backend-auth-http;
-      }
-    }
-
-And add the content below to the HTTP block:
+Add the content inside the HTTP block:
 
       proxy_http_version 1.1; # this is essential for chunked responses to work
       proxy_buffering    off;
