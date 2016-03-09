@@ -16,37 +16,3 @@ After this, log in to the "Administration console" using the link on the page, o
 http://auth.metadatacenter.net/auth/admin/
 
 You will see one existing Realm, named "Master". Familiarize yourself with the admin console, if you prefer.
-
-###Stop Keycloak
-
-You can do this by pressing Ctrl-C in its console.
-
-###Import CEDAR Theme
-Copy CEDAR theme:
-    
-    goconf
-    cp -a keycloak/standalone/configuration/themes/* $KEYCLOAK_HOME/standalone/configuration/themes/
-
-###Import CEDAR Realm
-Go to the directory where the config data is located:
-
-    goconf
-    cd keycloak/realms
-
-Import the keykloak realm:
-
-    $KEYCLOAK_HOME/bin/standalone.sh -Dkeycloak.migration.action=import \
-    -Dkeycloak.migration.provider=singleFile \
-    -Dkeycloak.migration.file=keycloak-realm.CEDAR.metadatacenter.net.json \
-    -Dkeycloak.migration.strategy=OVERWRITE_EXISTING
-
-Stop the server by pressing Ctrl + C
-
-Start the server in standalone mode:
-
-    $KEYCLOAK_HOME/bin/standalone.sh
-
-or
-
-    gokk
-    ./bin/standalone.sh
