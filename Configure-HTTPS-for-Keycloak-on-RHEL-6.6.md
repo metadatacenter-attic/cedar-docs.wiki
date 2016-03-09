@@ -1,5 +1,7 @@
 ###Make keystore accessible for Keycloak
 
+    gocedar
+    cd CEDAR_CA
     cp keycloak.jks $KEYCLOAK_HOME/standalone/configuration/
 
 ###Modify Keycloak configuration
