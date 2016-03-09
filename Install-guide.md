@@ -114,3 +114,6 @@ If things are not happening as they should, please always check if all the confi
   1. [[Launch every component on OS X|Launch every component on OS X]]
 1. Useful scripts
   1. [[Useful scripts|Useful scripts]]
+1. iTerm2 + zsh + oh-my-zsh on OS X
+  1. [[iTerm2 + zsh + oh-my-zsh on OS X|iTerm2 + zsh + oh-my-zsh on OS X]]
+
