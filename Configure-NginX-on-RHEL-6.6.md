@@ -34,6 +34,10 @@ _Note: The below content is included in the **http** block if the main configura
       server 127.0.0.1:9003;
     }
 
+    upstream cedar-backend-user {
+      server 127.0.0.1:9004;
+    }
+
     upstream cedar-backend-auth-https {
       server 127.0.0.1:8543;
     }
@@ -115,6 +119,22 @@ _Note: The below content is included in the **http** block if the main configura
       ssl_certificate_key /etc/nginx/ssl/cedar.metadatacenter.net.key;
       location / {
           proxy_pass      http://cedar-backend-terminology;
+      }
+    }
+
+    server {
+      listen              80;
+      server_name         user.metadatacenter.orgx
+      return              301 https://$server_name$request_uri;
+    }
+
+    server {
+      listen              443 ssl;
+      server_name         user.metadatacenter.orgx;
+      ssl_certificate     /usr/local/etc/nginx/ssl/cedar.metadatacenter.orgx.crt;
+      ssl_certificate_key /usr/local/etc/nginx/ssl/cedar.metadatacenter.orgx.key;
+      location / {
+          proxy_pass      http://cedar-backend-user;
       }
     }
 
