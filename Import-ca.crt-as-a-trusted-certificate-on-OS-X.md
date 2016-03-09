@@ -35,7 +35,7 @@ then you should create the index as follows (and wait until it is built; it is a
 
 ###Import root cert
 
-    keytool -import -alias metadatacenter.orgx -keystore /Library/Java/JavaVirtualMachines/jdk1.8.0_60.jdk/Contents/Home/jre/lib/security/cacerts -file ./ca-metadatacenter.orgx.crt
+    sudo keytool -import -alias metadatacenter.orgx -keystore /Library/Java/JavaVirtualMachines/jdk1.8.0_60.jdk/Contents/Home/jre/lib/security/cacerts -file ./ca-metadatacenter.orgx.crt
 
 The password should be _changeit_
 
