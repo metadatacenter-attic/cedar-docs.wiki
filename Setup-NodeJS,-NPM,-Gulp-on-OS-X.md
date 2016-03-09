@@ -9,8 +9,8 @@ https://nodejs.org/en/download/releases/
 
 #Install bower and gulp
 
-mkdir -p /usr/local/lib/node_modules
-sudo chown `whoami` /usr/local/lib/node_modules
+    mkdir -p /usr/local/lib/node_modules
+    sudo chown `whoami` /usr/local/lib/node_modules
 
-npm install -g bower
-npm install -g gulp
+    npm install -g bower
+    npm install -g gulp
