@@ -72,7 +72,9 @@ If things are not happening as they should, please always check if all the confi
   1. [[Install Keycloak on OS X|Install Keycloak on OS X]] 
   1. [[Install Keycloak on RHEL 6.6|Install Keycloak on RHEL 6.6]]
   1. [[Verify the installation|Verify Keycloak installation]]
-1. Configure Keycloak ( [[OS X|Configure Keycloak on OS X]] | [[RHEL 6.6|Configure Keycloak on RHEL 6.6]] )
+1. Configure Keycloak
+  1. [[Configure Keycloak on OS X|Configure Keycloak on OS X]]
+  1. [[Configure Keycloak on RHEL 6.6|Configure Keycloak on RHEL 6.6]] )
 1. Configure HTTPS for Keycloak ( [[OS X|Configure HTTPS for Keycloak on OS X]] | [[RHEL 6.6|Configure HTTPS for Keycloak on RHEL 6.6]] )
 1. Generate certificate for Nginx ( [[OS X|Generate certificate for NginX on OS X]] | [[RHEL 6.6|Generate certificate for NginX on RHEL 6.6]] )
 1. Configure NginX ( [[OS X|Configure NginX on OS X]] | [[RHEL 6.6|Configure NginX on RHEL 6.6]] )
