@@ -5,7 +5,7 @@
 
 Look at the console to verify that Keycloak started without any errors. 
 
-One possible source of error is that nginx's default configuration uses port 8080, which we are using as a redirect port.
+One possible source of error is that nginx's default configuration uses port 8080, which is the same port Keycloak will try to start on.
 
 To determine if this is the case, look for a line like the following in nginx's configuration file (`$NGINX_HOME/nginx.conf`):
 
@@ -24,7 +24,7 @@ Then stop and restart nginx before restarting Keycloak.
 
 ###Access Keycloak using the browser
 
-The console output from nginx will contain a  line like the following:
+The console output from Keycloak will contain a  line like the following:
 
     INFO  [org.wildfly.extension.undertow] (MSC service thread 1-2) WFLYUT0006: Undertow HTTP listener default listening on 127.0.0.1:8080
 
