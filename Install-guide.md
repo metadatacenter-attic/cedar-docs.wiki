@@ -98,8 +98,7 @@ If things are not happening as they should, please always check if all the confi
 1. Install Root CA certificate
   1. [[Install Root CA certificate|Install Root CA certificate]]
 1. Export keycloak.json
-  1. [[Export keycloak.json on OS X|Export keycloak.json on OS X]]
-  1. [[Export keycloak.json on RHEL 6.6|Export keycloak.json on RHEL 6.6]]
+  1. [[Export keycloak.json|Export keycloak.json]]
 1. Install NodeJS, NPM, Gulp
   1. [[Install NodeJS on OS X|Install NodeJS on OS X]]
   1. [[Setup NodeJS, NPM, Gulp on RHEL 6.6|Setup NodeJS, NPM, Gulp on RHEL 6.6]]
