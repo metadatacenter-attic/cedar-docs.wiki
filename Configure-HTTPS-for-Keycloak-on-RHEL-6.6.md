@@ -1,4 +1,4 @@
-###Make keystore accessible for Keycloak
+###Make the Keystore accessible for Keycloak
 
     gocedar
     cd CEDAR_CA
