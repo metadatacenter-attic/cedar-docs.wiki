@@ -100,7 +100,7 @@ If things are not happening as they should, please always check if all the confi
 1. Export keycloak.json
   1. [[Export keycloak.json|Export keycloak.json]]
 1. Install NodeJS, NPM, Gulp
-  1. [[Install NodeJS on OS X|Install NodeJS on OS X]]
+  1. [[Setup NodeJS, NPM, Gulp on OS X|Setup NodeJS, NPM, Gulp on OS X]]
   1. [[Setup NodeJS, NPM, Gulp on RHEL 6.6|Setup NodeJS, NPM, Gulp on RHEL 6.6]]
 1. Launch the third-party back end components
   1. [[Launch the third-party back end components on OS X|Launch the third-party back end components on OS X]]
