@@ -1,7 +1,6 @@
 ###Check the status of components
 
-    goconf
-    ./bin/gitstatus.sh
+    cedargs
 
 All the repos should be up to date. If not, please pull them.
 
@@ -16,11 +15,11 @@ Change to terminology project:
 
 Edit the Swagger API URL:
 
-    vi conf/application.conf
+    vi conf/application-include-swagger.conf
 
 Change the _swagger.api.basepath_ value:
 
-    swagger.api.basepath="https://terminology.metadatacenter.orgx"
+    basepath="https://terminology.metadatacenter.orgx"
 
 ###Configure the template server
 Change to template project:
@@ -43,14 +42,17 @@ Copy keycloak.json file into template server
 ###Build the whole project
 
     goparent
+    #mvnci , or
     mvn clean install
 
     goproject
+    #mvncit , or
     mvn clean install -DskipTests=true
 
 ###Start the components one by one
 
     gotemplate
+    #mvnp2r & , or
     mvn play2:run &
 
     gorepo
