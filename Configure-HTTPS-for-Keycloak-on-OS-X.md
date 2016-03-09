@@ -1,5 +1,5 @@
 
-###Make Keystore accessible to Keycloak
+###Make the Keystore accessible to Keycloak
 
     goconf
     cp keycloak/keystore/keycloak.jks $KEYCLOAK_HOME/standalone/configuration/
