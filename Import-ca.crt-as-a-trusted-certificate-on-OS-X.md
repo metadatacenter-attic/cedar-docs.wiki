@@ -1,4 +1,4 @@
-###Change to ca working directory
+###Change to CA working directory
 
     goconf
     cd static-content/localhost/cert.metadatacenter.orgx
