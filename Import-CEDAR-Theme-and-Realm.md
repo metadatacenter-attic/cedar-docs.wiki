@@ -33,4 +33,4 @@ Start the Keycloak server in standalone mode:
 or
 
     gokk
-    ./bin/standalone.sh
+    ./standalone.sh
