@@ -1,7 +1,7 @@
 ###Configure aliases to server directories
 Again, this step is optional. It lets you easily change to the directories to locations where the different components can be launched from.
 
-Add the following lines to your _.bash_profile_:
+Add the following lines to your _.bash_profile_ (you could use `vi ~/.bash_profile`):
 
 	#Cedar location aliases
 	alias gocedar='cd $CEDAR_HOME'
