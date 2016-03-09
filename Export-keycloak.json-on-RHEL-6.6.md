@@ -2,12 +2,4 @@
 
 https://auth.metadatacenter.net
 
-###Export keycloak.json
-
-* In the left menu, choose CEDAR realm, if it is not active.
-* Click _Clients_ in the left menu
-* Click _cedar-angular-app_ from the list
-* Click _Installation_ tab
-* Select _Keycloak OIDC keycloak.json_ from the dropdown
-
-Copy the content of the text area, save it into a _keycloak.json_ if you prefer.
+Follow the steps in the next page
