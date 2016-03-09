@@ -32,7 +32,7 @@ Locate the _socket-binding-group_ element and change the HTTPS port in the _sock
 Stop the server if it is running and restart it as follows:
 
     gokk
-    ./bin/standalone.sh
+    ./standalone.sh
 
 At this moment you don't have the root certificate in your trust store, so accessing Keycloak from a browser on port 8543 as follows should alert you about an invalid certificate:
 
