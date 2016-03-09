@@ -94,12 +94,21 @@ If things are not happening as they should, please always check if all the confi
 1. Import ca.crt as a trusted certificate
   1. [[Import ca.crt as a trusted certificate on OS X|Import ca.crt as a trusted certificate on OS X]]
   1. [[Import ca.crt as a trusted certificate on RHEL 6.6|Import ca.crt as a trusted certificate on RHEL 6.6]] )
-1. Install Root CA certificate ( [[All systems|Install Root CA certificate]] )
-1. Export keycloak.json ( [[OS X|Export keycloak.json on OS X]] | [[RHEL 6.6|Export keycloak.json on RHEL 6.6]] )
-1. Install NodeJS, NPM, Gulp ( [[OS X|Install NodeJS on OS X]] | [[RHEL 6.6|Setup NodeJS, NPM, Gulp on RHEL 6.6]] )
-1. Launch the third-party back end components ( [[OS X|Launch the third-party back end components on OS X]] | - )
+1. Install Root CA certificate
+  1. [[Install Root CA certificate|Install Root CA certificate]]
+1. Export keycloak.json
+  1. [[Export keycloak.json on OS X|Export keycloak.json on OS X]]
+  1. [[Export keycloak.json on RHEL 6.6|Export keycloak.json on RHEL 6.6]]
+1. Install NodeJS, NPM, Gulp
+  1. [[Install NodeJS on OS X|Install NodeJS on OS X]]
+  1. [[Setup NodeJS, NPM, Gulp on RHEL 6.6|Setup NodeJS, NPM, Gulp on RHEL 6.6]]
+1. Launch the third-party back end components
+  1. [[Launch the third-party back end components on OS X|Launch the third-party back end components on OS X]]
 1. Build an launch the back end
   1. [[Build and launch the servers on OS X|Build and launch the servers on OS X]]
   1. [[Configure and launch the back end on RHEL 6.6|Configure and launch the back end on RHEL 6.6]]
-1. Build and launch the front end ( [[OS X|Build and launch the front end on OS X]] | [[RHEL 6.6|Configure and launch the front end on RHEL 6.6]] )
-1. Launch every component [[OS X|Launch every component on OS X]]
+1. Build and launch the front end
+  1. [[Build and launch the front end on OS X|Build and launch the front end on OS X]]
+  1. [[Configure and launch the front end on RHEL 6.6|Configure and launch the front end on RHEL 6.6]]
+1. Launch every component
+  1. [[Launch every component on OS X|Launch every component on OS X]]
