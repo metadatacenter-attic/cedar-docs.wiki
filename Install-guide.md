@@ -80,6 +80,7 @@ If things are not happening as they should, please always check if all the confi
   1. [[Import CEDAR Theme and Realm on RHEL 6.6|Import CEDAR Theme and Realm on RHEL 6.6]]
 1. Configure HTTPS for Keycloak
   1. [[Introduction|Configure HTTPS for Keycloak]]
+  1. [[Generate the certificate with keytool on RHEL 6.6|Generate the certificate with keytool on RHEL 6.6]]
   1. [[Configure HTTPS for Keycloak on OS X|Configure HTTPS for Keycloak on OS X]]
   1. [[Configure HTTPS for Keycloak on RHEL 6.6|Configure HTTPS for Keycloak on RHEL 6.6]]
 1. Generate certificate for Nginx ( [[OS X|Generate certificate for NginX on OS X]] | [[RHEL 6.6|Generate certificate for NginX on RHEL 6.6]] )
