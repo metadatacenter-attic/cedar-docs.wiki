@@ -22,7 +22,7 @@ To determine if this is the case, look for a line like the following in nginx's 
 
 Then stop and restart nginx before restarting Keycloak.
 
-###Access Keycloak using the browser
+###Verify that Keycloak is listening
 
 The console output from Keycloak will contain a  line like the following:
 
