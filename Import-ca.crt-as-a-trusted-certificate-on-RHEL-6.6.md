@@ -5,8 +5,21 @@
     
 ###Locate the cacert file
 
+Find out the currently active java version:
+
     java -version
+
+####Locate cacerts file
+
+Locate the corresponding cacert file, based on the Java version (pick the cacerts that has the proper Java version in its path):
+
     locate cacerts
+
+You will need an up-to-date _locate_ index for this to run. If you encounter an error message running locate, please proceed as the message says.
+
+####Alternative way of locating the cacerts file
+
+    sudo find / -type f -name cacerts
 
 ###Import root cert
 
