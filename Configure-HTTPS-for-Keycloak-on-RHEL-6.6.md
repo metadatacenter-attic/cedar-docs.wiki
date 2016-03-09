@@ -31,11 +31,23 @@ Locate the _&lt;socket-binding-group_ element. You probably will need to modify 
 
 ###Verify the configuration
 
-Start the server
+Stop the server if it is running and restart it as follows:
 
     gokk
-    ./bin/standalone.sh
+    ./standalone.sh
 
-You will not be able to test the https port of keycloak from a browser at this moment, so please test it from the command line on the server:
+At this moment you don't have the root certificate in your trust store, so accessing Keycloak from a browser on port 8543 as follows should alert you about an invalid certificate:
+
+https://auth.metadatacenter.net:8543/
+
+**Do not add** a security exception at this moment.
+
+However, you can test it from the _lynx_ browser, if you have it. If not, you can install it:
+
+    yum install lynx
+
+And then test it:
 
     lynx https://auth.metadatacenter.net:8543/
+
+Lynx will alert you about the invalid SSL certificate. You can accept that and continue. The important thing is not to add the security exception to your default browser.
