@@ -73,6 +73,7 @@ If things are not happening as they should, please always check if all the confi
   1. [[Install Keycloak on RHEL 6.6|Install Keycloak on RHEL 6.6]]
   1. [[Verify the installation|Verify Keycloak installation]]
 1. Configure Keycloak
+  1. [[Start Keycloak in standalone mode|Start Keycloak in standalone mode]]
   1. [[Configure Keycloak on OS X|Configure Keycloak on OS X]]
   1. [[Configure Keycloak on RHEL 6.6|Configure Keycloak on RHEL 6.6]] )
 1. Configure HTTPS for Keycloak ( [[OS X|Configure HTTPS for Keycloak on OS X]] | [[RHEL 6.6|Configure HTTPS for Keycloak on RHEL 6.6]] )
