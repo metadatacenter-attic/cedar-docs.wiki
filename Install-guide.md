@@ -87,7 +87,10 @@ If things are not happening as they should, please always check if all the confi
   1. [[Introduction|Generate certificate for NginX]]
   1. [[Generate certificate for NginX on OS X|Generate certificate for NginX on OS X]]
   1. [[Generate certificate for NginX on RHEL 6.6|Generate certificate for NginX on RHEL 6.6]]
-1. Configure NginX ( [[OS X|Configure NginX on OS X]] | [[RHEL 6.6|Configure NginX on RHEL 6.6]] )
+1. Configure NginX
+  1. [[Introduction|Configure NginX]]
+  1. [[Configure NginX on OS X|Configure NginX on OS X]]
+  1. [[Configure NginX on RHEL 6.6|Configure NginX on RHEL 6.6]] )
 1. Import ca.crt as a trusted certificate ( [[OS X|Import ca.crt as a trusted certificate on OS X]] | [[RHEL 6.6|Import ca.crt as a trusted certificate on RHEL 6.6]] )
 1. Install Root CA certificate ( [[All systems|Install Root CA certificate]] )
 1. Export keycloak.json ( [[OS X|Export keycloak.json on OS X]] | [[RHEL 6.6|Export keycloak.json on RHEL 6.6]] )
