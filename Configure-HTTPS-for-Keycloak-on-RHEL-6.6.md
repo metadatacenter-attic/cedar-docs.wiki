@@ -9,7 +9,7 @@
     cd $KEYCLOAK_HOME/standalone/configuration/
     vi standalone.xml
 
-Locate the _&lt;security-realms&gt;_ element, and add the below to that block
+Locate the _&lt;security-realms&gt;_ element, and add the content below to that block.
 
 **Note: make sure to replace _secret_ with the actual password!**
 
