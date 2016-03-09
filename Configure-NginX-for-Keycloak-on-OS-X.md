@@ -8,8 +8,6 @@ Edit the configuration file:
 
 Add the content below before the existing _server_ block:
 
-_Note: The content below is included in the **http** block if the main configuration file._
-
     proxy_http_version 1.1; # this is essential for chunked responses to work
     proxy_buffering    off;
     proxy_set_header   X-Real-IP $remote_addr;
