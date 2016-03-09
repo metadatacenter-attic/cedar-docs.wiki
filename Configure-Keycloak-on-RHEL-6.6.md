@@ -17,10 +17,11 @@ http://auth.metadatacenter.net/auth/admin/
 
 You will see one existing Realm, named "Master". Familiarize yourself with the admin console, if you prefer.
 
-###Stop the application
-You can do this by pressing Ctrl+C
+###Stop Keycloak
 
-###Import CEDAR Realm
+You can do this by pressing Ctrl-C in its console.
+
+###Import CEDAR Theme
 Copy CEDAR theme:
     
     goconf
