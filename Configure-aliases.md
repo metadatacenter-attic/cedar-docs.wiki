@@ -3,7 +3,7 @@ Again, this step is optional. It lets you easily change to the directories to lo
 
 Add the following lines to your _.bash_profile_ (you could use `vi ~/.bash_profile`):
 
-	#Cedar location aliases
+	#CEDAR location aliases
 	alias gocedar='cd $CEDAR_HOME'
 	alias goauth='cd $CEDAR_HOME/cedar-auth'
 	alias goutils='cd $CEDAR_HOME/cedar-server-utils'
@@ -18,7 +18,7 @@ Add the following lines to your _.bash_profile_ (you could use `vi ~/.bash_profi
 	alias goconf='cd $CEDAR_HOME/cedar-conf'
 	alias gokk='cd $KEYCLOAK_HOME/bin'
 
-	#Cedar util aliases
+	#CEDAR util aliases
 	alias cedargs='$CEDAR_HOME/cedar-conf/bin/gitstatus.sh'
 	alias cedarss='$CEDAR_HOME/cedar-conf/bin/cedarstatus.sh'
 
