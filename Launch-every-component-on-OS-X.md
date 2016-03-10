@@ -26,6 +26,10 @@ If you are working only on the front end, you can do the following steps to laun
     gotemplate
     mvn play2:run &
 
+    # User server
+    gouser
+    mvn play2:run &
+
     # Template editor
     goeditor
     gulp
