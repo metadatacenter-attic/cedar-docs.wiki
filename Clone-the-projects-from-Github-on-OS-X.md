@@ -4,8 +4,9 @@
 
 ###Clone the server and front end repos
 
-    git clone https://github.com/metadatacenter/cedar-auth.git
     git clone https://github.com/metadatacenter/cedar-conf.git
+
+    git clone https://github.com/metadatacenter/cedar-auth.git
     git clone https://github.com/metadatacenter/cedar-docs.git
     git clone https://github.com/metadatacenter/cedar-parent.git
     git clone https://github.com/metadatacenter/cedar-project.git
