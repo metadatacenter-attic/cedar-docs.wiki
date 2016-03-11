@@ -124,7 +124,7 @@ _Note: The below content is included in the **http** block if the main configura
 
     server {
       listen              80;
-      server_name         user.metadatacenter.orgx
+      server_name         user.metadatacenter.orgx;
       return              301 https://$server_name$request_uri;
     }
 
