@@ -8,19 +8,6 @@ All the repos should be up to date. If not, please pull them.
 
 If you want to test a specific feature, you should switch to that branch, of course.
 
-###Configure the terminology server
-Change to terminology project:
-    
-    goterminology
-
-Edit the Swagger API URL:
-
-    vi conf/application-include-swagger.conf
-
-Change the _swagger.api.basepath_ value:
-
-    basepath="https://terminology.metadatacenter.orgx"
-
 ###Configure the template server
 Copy keycloak.json file into template server
 
