@@ -22,19 +22,11 @@ Change the _swagger.api.basepath_ value:
     basepath="https://terminology.metadatacenter.orgx"
 
 ###Configure the template server
-Change to template project:
-
-    gotemplate
-
 Copy keycloak.json file into template server
 
     cp $CEDAR_HOME/keycloak.json $CEDAR_HOME/cedar-template-server/cedar-template-server-play/conf/.
 
 ###Configure the user server
-Change to template project:
-
-    gouser
-
 Copy keycloak.json file into template server
 
     cp $CEDAR_HOME/keycloak.json $CEDAR_HOME/cedar-user-server/cedar-user-server-play/conf/.
