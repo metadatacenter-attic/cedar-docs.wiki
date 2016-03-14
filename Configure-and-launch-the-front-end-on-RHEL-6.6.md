@@ -1,13 +1,11 @@
-###Configure the UI project
-Change to ui project:
+###Copy keycloak.json
+Copy keycloak.json file into template editor
+
+    cp $CEDAR_HOME/keycloak.json $CEDAR_HOME/cedar-template-editor/app/.
+
+###Go to front end home directory
 
     goeditor
-
-Create the keycloak.json file:
-    
-    vi app/keycloak.json
-
-Paste the content exported from Keycloak Admin console
 
 ###Install dependencies
 Install all the project dependencies (you only need to do this once):
