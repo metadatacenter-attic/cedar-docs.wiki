@@ -5,12 +5,15 @@ This is not a mandatory step but we use these variables throughout this guide, s
 
 Add the following lines:
 
-    # Cedar home
+    #CEDAR home
     export CEDAR_HOME=/srv/cedar/
     #Keycloak home
     export KEYCLOAK_HOME=$CEDAR_HOME/keycloak/
     #NginX home
     export NGINX_HOME=/etc/nginx/
+
+    #CEDAR Maven profile
+    export CEDAR_MAVEN_PROFILE=cedar-dev
 
 The CEDAR base directory can be any of your choice, but make sure you create the given directory and that you have full access to.
 
