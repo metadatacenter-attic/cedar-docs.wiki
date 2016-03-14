@@ -13,7 +13,7 @@ Add the following lines:
     export NGINX_HOME=/etc/nginx/
 
     #CEDAR Maven profile
-    export CEDAR_MAVEN_PROFILE=cedar-dev
+    export CEDAR_MAVEN_PROFILE=cedar-dev02
 
 The CEDAR base directory can be any of your choice, but make sure you create the given directory and that you have full access to.
 
