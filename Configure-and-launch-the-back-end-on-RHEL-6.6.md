@@ -1,26 +1,12 @@
-###Configure the terminology server
-Change to terminology project:
-    
-    goterminology
-
-Edit the Swagger API URL:
-
-    vi conf/application.conf
-
-Change the _swagger.api.basepath_ value:
-
-    swagger.api.basepath="https://terminology.metadatacenter.net"
-
 ###Configure the template server
-Change to template project:
+Copy keycloak.json file into template server
 
-    gotemplate
+    cp $CEDAR_HOME/keycloak.json $CEDAR_HOME/cedar-template-server/cedar-template-server-play/conf/.
 
-Create the keycloak.json file:
-    
-    vi conf/keycloak.json
+###Configure the user server
+Copy keycloak.json file into template server
 
-Paste the content exported from Keycloak Admin console
+    cp $CEDAR_HOME/keycloak.json $CEDAR_HOME/cedar-user-server/cedar-user-server-play/conf/.
 
 ###Build the whole project
 
