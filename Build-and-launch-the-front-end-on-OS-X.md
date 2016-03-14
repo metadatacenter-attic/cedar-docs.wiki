@@ -1,10 +1,11 @@
-###Go to front end home directory
-
-    goeditor
-
+###Copy keycloak.json
 Copy keycloak.json file into template editor
 
     cp $CEDAR_HOME/keycloak.json $CEDAR_HOME/cedar-template-editor/app/.
+
+###Go to front end home directory
+
+    goeditor
 
 ###Install dependencies
 Install all the project dependencies (you only need to do this once):
