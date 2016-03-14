@@ -105,9 +105,7 @@ If things are not happening as they should, please always check if all the confi
 1. Launch the third-party back end components
   1. [[Launch the third-party back end components on OS X|Launch the third-party back end components on OS X]]
 1. Configure Maven global settings
-  1. [[Introduction|Configure Maven global settings]]
-  1. [[Configure Maven global settings on OS X|Configure Maven global settings on OS X]]
-  1. [[Configure Maven global settings on RHEL 6.6|Configure Maven global settings on RHEL 6.6]]
+  1. [[Configure Maven global settings|Configure Maven global settings]]
 1. Build an launch the back end
   1. [[Build and launch the servers on OS X|Build and launch the servers on OS X]]
   1. [[Configure and launch the back end on RHEL 6.6|Configure and launch the back end on RHEL 6.6]]
