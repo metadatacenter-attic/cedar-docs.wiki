@@ -24,3 +24,9 @@ A popup will be shown, displaying three checkboxes. Check all those, and click O
 * You will be prompted for your password, provide it.
 * You should see the icon of the certificate having a white cross inside a blue circle.
 * You are done, you can continue with the next steps
+
+### Chrome on Ubuntu 14.04
+
+Follow these directions:
+
+http://stackoverflow.com/questions/7580508/getting-chrome-to-accept-self-signed-localhost-certificate/12478732#12478732
