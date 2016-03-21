@@ -8,42 +8,49 @@ Copy keycloak.json file into template server
 
     cp $CEDAR_HOME/keycloak.json $CEDAR_HOME/cedar-user-server/cedar-user-server-play/conf/.
 
+###Configure the resource server
+Copy keycloak.json file into template server
+
+    cp $CEDAR_HOME/keycloak.json $CEDAR_HOME/cedar-resource-server/cedar-resource-server-play/conf/.
+
 ###Build the whole project
 
     goparent
-    mvn clean install
+    mci
 
     goproject
-    mvn clean install -DskipTests=true
+    mcit
 
 ###Start the components one by one
 
-    goschema
-    mvn play2:run &
+    startrepo &
 
-    gorepo
-    mvn play2:run &
+    startresource &
 
-    goterminology
-    mvn play2:run &
+    startschema &
 
-    gotemplate
-    mvn play2:run &
+    starttemplate &
 
-    gouser
-    mvn play2:run &
+    startterminology &
+
+    startuser &
+
+    startvaluerecommender &
 
 
 ###Verify each component
 From the browser, open these pages:
 
-http://template.metadatacenter.net
-
 http://repo.metadatacenter.net
 
+http://resource.metadatacenter.net
+
 http://schema.metadatacenter.net
+
+http://template.metadatacenter.net
 
 http://terminology.metadatacenter.net
 
 http://user.metadatacenter.net
 
+http://valuerecommender.metadatacenter.net
