@@ -27,6 +27,10 @@ Or as a background task
 
     gulp > stdout.txt 2> stderr.txt &
 
+Or launch it from anywhere on the system
+
+    starteditor
+
 ###Verify
 Verify the application from the browser
 
