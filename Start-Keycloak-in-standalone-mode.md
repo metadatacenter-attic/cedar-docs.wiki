@@ -1,7 +1,6 @@
 ###Start Keycloak in standalone mode
 
-    gokk
-    ./standalone.sh
+    startkk
 
 Look at the console to verify that Keycloak started without any errors. 
 
