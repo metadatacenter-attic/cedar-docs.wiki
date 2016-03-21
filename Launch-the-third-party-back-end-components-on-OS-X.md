@@ -2,6 +2,6 @@ Start the following services (if they are not already running) in separate termi
 
     mongod
 
-    sudo nginx
+    startnginx
 
-    $KEYCLOAK_HOME/bin/standalone.sh
+    startkk
