@@ -15,6 +15,9 @@ Add the following lines:
     #CEDAR Maven profile
     export CEDAR_MAVEN_PROFILE=cedar-dev02
 
+    #Include CEDAR aliases
+    source $CEDAR_HOME/cedar-util/bin/profile_include.sh
+
 The CEDAR base directory can be any of your choice, but make sure you create the given directory and that you have full access to.
 
 If you want to have this variable in the current session, load the file:
