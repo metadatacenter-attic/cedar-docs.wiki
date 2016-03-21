@@ -6,7 +6,7 @@ This is not a mandatory step but we use these variables throughout this guide, s
 
 Add the following lines:
 
-    # CEDAR home
+    #CEDAR home
     export CEDAR_HOME=~/Development/git_repos/CEDAR/
     #Keycloak home
     export KEYCLOAK_HOME=$CEDAR_HOME/keycloak/
