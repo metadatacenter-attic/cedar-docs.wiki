@@ -18,6 +18,11 @@ Copy keycloak.json file into template server
 
     cp $CEDAR_HOME/keycloak.json $CEDAR_HOME/cedar-user-server/cedar-user-server-play/conf/.
 
+###Configure the resource server
+Copy keycloak.json file into template server
+
+    cp $CEDAR_HOME/keycloak.json $CEDAR_HOME/cedar-resource-server/cedar-resource-server-play/conf/.
+
 ###Build the whole project
 
     goparent
@@ -30,21 +35,19 @@ Copy keycloak.json file into template server
 
 ###Start the components one by one
 
-    gotemplate
-    #mvnp2r & , or
-    mvn play2:run &
+    startrepo
 
-    gorepo
-    mvn play2:run &
+    startresource
 
-    goschema
-    mvn play2:run &
+    startschema
 
-    goterminology
-    mvn play2:run &
+    starttemplate
 
-    gouser
-    mvn play2:run &
+    startterminology
+
+    startuser
+
+    startvaluerecommender
 
 
 Terminology service will load ontology data in the background, and logging information to your console. If you press enter, you get your prompt back, but probably you will need a new terminal window for the following operations.
@@ -52,12 +55,16 @@ Terminology service will load ontology data in the background, and logging infor
 ###Verify each component
 From the browser, open these pages:
 
-http://template.metadatacenter.orgx
-
 http://repo.metadatacenter.orgx
 
+http://resource.metadatacenter.orgx
+
 http://schema.metadatacenter.orgx
+
+http://template.metadatacenter.orgx
 
 http://terminology.metadatacenter.orgx
 
 http://user.metadatacenter.orgx
+
+http://valuerecommender.metadatacenter.orgx
