@@ -1,8 +1,9 @@
 ###Go to CEDAR home directory
 
-    gocedar
+    cd $CEDAR_HOME
 
 ###Clone the server and front end repos
+The first repo is private, you will need to provide your github username and password to check it out.
 
     git clone https://github.com/metadatacenter/cedar-conf.git
 
@@ -11,9 +12,12 @@
     git clone https://github.com/metadatacenter/cedar-parent.git
     git clone https://github.com/metadatacenter/cedar-project.git
     git clone https://github.com/metadatacenter/cedar-repo-server.git
+    git clone https://github.com/metadatacenter/cedar-resource-server.git
     git clone https://github.com/metadatacenter/cedar-schema-server.git
     git clone https://github.com/metadatacenter/cedar-server-utils.git
     git clone https://github.com/metadatacenter/cedar-template-editor.git
     git clone https://github.com/metadatacenter/cedar-template-server.git
     git clone https://github.com/metadatacenter/cedar-terminology-server.git
     git clone https://github.com/metadatacenter/cedar-user-server.git
+    git clone https://github.com/metadatacenter/cedar-util.git
+    git clone https://github.com/metadatacenter/cedar-valuerecommender-server.git
