@@ -12,17 +12,10 @@ It is an alias to a script, a shortcut for CEDAR Server Status
 
 It will check the running status of all the CEDAR microservices and third party components
 
-###mvnci
-    mvnci
+###Maven and other aliases
 
-It is an alias to `mvn clean install`
+Please check the file:
 
-###mvncit
-    mvncit
+    $CEDAR_HOME/cedar-util/bin/profile_include.sh
 
-It is an alias to `mvn clean install -DskipTests=true`
-
-###mvnp2r
-    mvnp2r
-
-It is an alias to `mvn play2:run`
+It should contain a big list of aliases that could be useful for the development.
