@@ -34,3 +34,7 @@ or
 
     gokk
     ./standalone.sh
+
+or
+
+    startkk
