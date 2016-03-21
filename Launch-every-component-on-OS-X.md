@@ -4,33 +4,34 @@ If you are working only on the front end, you can do the following steps to laun
     mongod &
 
     # nginx
-    sudo nginx
+    startnginx
 
     # Keycloak
-    gokk
-    ./bin/standalone.sh &
+    startkk
+
 
     # Schema server
-    goschema
-    mvn play2:run &
+    startschema
 
     # Repo server
-    gorepo
-    mvn play2:run &
+    startrepo
 
     # Terminology server
-    goterminology
-    mvn play2:run &
+    startterminology
 
     # Template server
-    gotemplate
-    mvn play2:run &
+    starttemplate
 
     # User server
-    gouser
-    mvn play2:run &
+    startuser
+
+    # Resource server
+    startresource
+
+    # Valuerecommender server
+    startvaluerecommender
+
 
     # Template editor
-    goeditor
-    gulp
+    starteditor
 
