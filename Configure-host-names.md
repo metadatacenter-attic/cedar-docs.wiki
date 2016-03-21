@@ -1,14 +1,14 @@
 The application needs several subdomains in order to work properly. If we suppose the application runs on _metadatacenter.org_ domain, the full list of subdomains is as follows:
 
-* **cedar**.metadatacenter.org
-* **template**.metadatacenter.org
-* **repo**.metadatacenter.org
-* **schema**.metadatacenter.org
-* **terminology**.metadatacenter.org
 * **auth**.metadatacenter.org
+* **cedar**.metadatacenter.org
 * **cert**.metadatacenter.org
-* **user**.metadatacenter.org
+* **repo**.metadatacenter.org
 * **resource**.metadatacenter.org
+* **schema**.metadatacenter.org
+* **template**.metadatacenter.org
+* **terminology**.metadatacenter.org
+* **user**.metadatacenter.org
 * **valuerecommender**.metadatacenter.org
 
 
