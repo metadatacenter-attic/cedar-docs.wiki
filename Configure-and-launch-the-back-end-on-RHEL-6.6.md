@@ -23,19 +23,19 @@ Copy keycloak.json file into template server
 
 ###Start the components one by one
 
-    startrepo &
+    startrepo
 
-    startresource &
+    startresource
 
-    startschema &
+    startschema 
 
-    starttemplate &
+    starttemplate
 
-    startterminology &
+    startterminology
 
-    startuser &
+    startuser
 
-    startvaluerecommender &
+    startvaluerecommender
 
 
 ###Verify each component
