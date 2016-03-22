@@ -7,7 +7,7 @@ Download NodeJS binary and install it:
     ln –s node-v5.4.0-linux-x64 node
     cd /usr/local/bin
     ln –s /usr/local/node/bin/node
-    ln –s /usr/local/node/bin/nmp
+    ln –s /usr/local/node/bin/npm
 
 ###Fix NPM permissions
 Use one of the methods described in the documentation (we are using the global prefix change method):
