@@ -1,4 +1,4 @@
-Create a public key and put it on GitHub:
+First create a public key:
 
 ```
 ssh-keygen -t rsa -C metadatacenter@gmail.com
