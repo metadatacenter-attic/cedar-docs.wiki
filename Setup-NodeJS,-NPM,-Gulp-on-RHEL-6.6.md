@@ -3,7 +3,7 @@ Download NodeJS binary and install it:
 
     cd /usr/local
     wget https://nodejs.org/dist/v5.4.0/node-v5.4.0-linux-x64.tar.gz
-    tar –xvf node-v5.4.0-linux-x64.tar.gz
+    tar xvf node-v5.4.0-linux-x64.tar.gz
     ln –s node-v5.4.0-linux-x64 node
     cd /usr/local/bin
     ln –s /usr/local/node/bin/node
