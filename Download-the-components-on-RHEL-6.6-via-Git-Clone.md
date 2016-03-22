@@ -1,0 +1,33 @@
+Create a public key and put it on GitHub:
+
+```
+ssh-keygen -t rsa -C metadatacenter@gmail.com
+```
+
+A public key will be created in the ```/root/.ssh/id_rsa.pub``` file.
+
+Log on to GitHub as ```cedaradmin``` and copy contents of the public key file to GitHub via ```Settings->SSH Keys->New SSH key```.
+
+Test with ```ssh -T git@github.com```.
+
+If successful, clone all the repositories:
+
+```
+cd $CEDAR_HOME
+
+git clone git@github.com:metadatacenter/cedar-conf.git
+git clone git@github.com:metadatacenter/cedar-auth.git
+git clone git@github.com:metadatacenter/cedar-docs.git
+git clone git@github.com:metadatacenter/cedar-parent.git
+git clone git@github.com:metadatacenter/cedar-project.git
+git clone git@github.com:metadatacenter/cedar-repo-server.git
+git clone git@github.com:metadatacenter/cedar-resource-server.git
+git clone git@github.com:metadatacenter/cedar-schema-server.git
+git clone git@github.com:metadatacenter/cedar-server-utils.git
+git clone git@github.com:metadatacenter/cedar-template-editor.git
+git clone git@github.com:metadatacenter/cedar-template-server.git
+git clone git@github.com:metadatacenter/cedar-terminology-server.git
+git clone git@github.com:metadatacenter/cedar-user-server.git
+git clone git@github.com:metadatacenter/cedar-util.git
+git clone git@github.com:metadatacenter/cedar-valuerecommender-server.git
+```
