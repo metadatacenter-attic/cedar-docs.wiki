@@ -1,8 +1,8 @@
-###Downloading the components using subversion
+###Downloading the components using Subversion
 
-We chose this solution, because this way it is impossible to push changes that were made on a dev/prod environment back to github. But of course, if you prefer, you can clone the repos using git.
+We chose this solution, because this way it is impossible to push changes that were made on a dev/prod environment back to GitHub. But of course, if you prefer, you can clone the repos using git.
 
-Install subversion:
+Install Subversion:
 
     yum install svn
 
