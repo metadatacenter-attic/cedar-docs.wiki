@@ -16,10 +16,10 @@ https://docs.npmjs.com/getting-started/fixing-npm-permissions
 
 ###Change global NPM prefix
 
-    npm config get prefix
+    /usr/local/bin/npm config get prefix
     mkdir ~/.npm-global
-    npm config set prefix '~/.npm-global'
-    npm config get prefix
+    /usr/local/bin/npm config set prefix '~/.npm-global'
+    /usr/local/bin/npm config get prefix
 
 Open profile file:
 
