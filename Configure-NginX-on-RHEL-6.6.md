@@ -146,7 +146,7 @@ _Note: The below content is included in the **http** block if the main configura
       }
     }
 
-server {
+    server {
       listen              80;
       server_name         valuerecommender.metadatacenter.orgx;
       return              301 https://$server_name$request_uri;
