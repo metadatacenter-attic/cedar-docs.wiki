@@ -56,16 +56,16 @@ Terminology service will load ontology data in the background, and logging infor
 ###Verify each component
 From the browser, open these pages:
 
-http://repo.metadatacenter.orgx
+http://repo.metadatacenter.orgx or http://repo.metadatacenter.net
 
-http://resource.metadatacenter.orgx
+http://resource.metadatacenter.orgx or http://resource.metadatacenter.net
 
-http://schema.metadatacenter.orgx
+http://schema.metadatacenter.orgx or http://schema.metadatacenter.net
 
-http://template.metadatacenter.orgx
+http://template.metadatacenter.orgx or http://template.metadatacenter.net
 
-http://terminology.metadatacenter.orgx
+http://terminology.metadatacenter.orgx or http://terminology.metadatacenter.net
 
-http://user.metadatacenter.orgx
+http://user.metadatacenter.orgx or http://user.metadatacenter.net
 
-http://valuerecommender.metadatacenter.orgx
+http://valuerecommender.metadatacenter.orgx or http://valuerecommender.metadatacenter.net
