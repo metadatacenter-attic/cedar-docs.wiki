@@ -18,23 +18,31 @@ Add the content inside the HTTP block:
       }
 
       upstream cedar-backend-template {
-        server 127.0.0.1:9000;
-      }
-
-      upstream cedar-backend-repo {
         server 127.0.0.1:9001;
       }
 
-      upstream cedar-backend-schema {
+      upstream cedar-backend-repo {
         server 127.0.0.1:9002;
       }
 
-      upstream cedar-backend-terminology {
+      upstream cedar-backend-schema {
         server 127.0.0.1:9003;
       }
 
-      upstream cedar-backend-user {
+      upstream cedar-backend-terminology {
         server 127.0.0.1:9004;
+      }
+
+      upstream cedar-backend-user {
+        server 127.0.0.1:9005;
+      }
+
+      upstream cedar-backend-valuerecommender {
+        server 127.0.0.1:9006;
+      }
+
+      upstream cedar-backend-resource {
+        server 127.0.0.1:9007;
       }
 
       upstream cedar-backend-auth-https {
@@ -134,6 +142,38 @@ Add the content inside the HTTP block:
         ssl_certificate_key /usr/local/etc/nginx/ssl/cedar.metadatacenter.orgx.key;
         location / {
             proxy_pass      http://cedar-backend-user;
+        }
+      }
+
+      server {
+        listen              80;
+        server_name         valuerecommender.metadatacenter.orgx;
+        return              301 https://$server_name$request_uri;
+      }
+
+      server {
+        listen              443 ssl;
+        server_name         valuerecommender.metadatacenter.orgx;
+        ssl_certificate     /usr/local/etc/nginx/ssl/cedar.metadatacenter.orgx.crt;
+        ssl_certificate_key /usr/local/etc/nginx/ssl/cedar.metadatacenter.orgx.key;
+        location / {
+            proxy_pass      http://cedar-backend-valuerecommender;
+        }
+      }
+
+      server {
+        listen              80;
+        server_name         resource.metadatacenter.orgx;
+        return              301 https://$server_name$request_uri;
+      }
+
+      server {
+        listen              443 ssl;
+        server_name         resource.metadatacenter.orgx;
+        ssl_certificate     /usr/local/etc/nginx/ssl/cedar.metadatacenter.orgx.crt;
+        ssl_certificate_key /usr/local/etc/nginx/ssl/cedar.metadatacenter.orgx.key;
+        location / {
+            proxy_pass      http://cedar-backend-resource;
         }
       }
 
