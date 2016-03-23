@@ -77,7 +77,7 @@ If things are not happening as they should, please always check if all the confi
 1. Configure Keycloak
   1. [[Start Keycloak in standalone mode|Start Keycloak in standalone mode]]
   1. [[Configure Keycloak on OS X|Configure Keycloak on OS X]]
-  1. [[Configure Keycloak on RHEL 6.6|Configure Keycloak on RHEL 6.6]] )
+  1. [[Configure Keycloak on RHEL 6.6|Configure Keycloak on RHEL 6.6]]
   1. [[Import CEDAR Theme and Realm on OS X|Import CEDAR Theme and Realm on OS X]]
   1. [[Import CEDAR Theme and Realm on RHEL 6.6|Import CEDAR Theme and Realm on RHEL 6.6]]
 1. Configure HTTPS for Keycloak
