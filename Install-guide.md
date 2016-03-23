@@ -109,7 +109,7 @@ If things are not happening as they should, please always check if all the confi
 1. Configure Maven global settings
   1. [[Configure Maven global settings|Configure Maven global settings]]
 1. Build an launch the back end
-  1. [[Build and launch the servers|Build and launch the servers]
+  1. [[Build and launch the servers|Build and launch the servers]]
 1. Build and launch the front end
   1. [[Configure and launch the front end on OS X|Configure and launch the front end on OS X]]
   1. [[Configure and launch the front end on RHEL 6.6|Configure and launch the front end on RHEL 6.6]]
