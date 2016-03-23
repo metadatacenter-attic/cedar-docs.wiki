@@ -16,10 +16,12 @@ Copy keycloak.json file into template server
 ###Build the whole project
 
     goparent
-    mci
+    #mvnci , or
+    mvn clean install
 
     goproject
-    mcit
+    #mvncit , or
+    mvn clean install -DskipTests=true
 
 ###Start the components one by one
 
