@@ -132,13 +132,13 @@ _Note: The below content is included in the **http** block if the main configura
 
     server {
       listen              80;
-      server_name         user.metadatacenter.orgx;
+      server_name         user.metadatacenter.net;
       return              301 https://$server_name$request_uri;
     }
 
     server {
       listen              443 ssl;
-      server_name         user.metadatacenter.orgx;
+      server_name         user.metadatacenter.net;
       ssl_certificate     /usr/local/etc/nginx/ssl/cedar.metadatacenter.orgx.crt;
       ssl_certificate_key /usr/local/etc/nginx/ssl/cedar.metadatacenter.orgx.key;
       location / {
@@ -148,13 +148,13 @@ _Note: The below content is included in the **http** block if the main configura
 
     server {
       listen              80;
-      server_name         valuerecommender.metadatacenter.orgx;
+      server_name         valuerecommender.metadatacenter.net;
       return              301 https://$server_name$request_uri;
     }
 
     server {
       listen              443 ssl;
-      server_name         valuerecommender.metadatacenter.orgx;
+      server_name         valuerecommender.metadatacenter.net;
       ssl_certificate     /usr/local/etc/nginx/ssl/cedar.metadatacenter.orgx.crt;
       ssl_certificate_key /usr/local/etc/nginx/ssl/cedar.metadatacenter.orgx.key;
       location / {
@@ -164,13 +164,13 @@ _Note: The below content is included in the **http** block if the main configura
 
     server {
       listen              80;
-      server_name         resource.metadatacenter.orgx;
+      server_name         resource.metadatacenter.net;
       return              301 https://$server_name$request_uri;
     }
 
     server {
       listen              443 ssl;
-      server_name         resource.metadatacenter.orgx;
+      server_name         resource.metadatacenter.net;
       ssl_certificate     /usr/local/etc/nginx/ssl/cedar.metadatacenter.orgx.crt;
       ssl_certificate_key /usr/local/etc/nginx/ssl/cedar.metadatacenter.orgx.key;
       location / {
