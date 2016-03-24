@@ -23,11 +23,11 @@ By passing the _dev02_ parameter, the corresponding gulp task will start, which 
 
 ####Interactive mode
 
-    gulp dev02
+    gulp
 
 ####As a background task
 
-    gulp dev02 > stdout.txt 2> stderr.txt &
+    gulp > stdout.txt 2> stderr.txt &
 
 ###Verify
 Verify the application from the browser
