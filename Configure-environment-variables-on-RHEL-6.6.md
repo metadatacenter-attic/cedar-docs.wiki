@@ -12,8 +12,12 @@ Add the following lines:
     #NginX home
     export NGINX_HOME=/etc/nginx/
 
-    #CEDAR Maven profile
-    export CEDAR_MAVEN_PROFILE=cedar-dev02
+    #CEDAR Maven/gulp profile
+    export CEDAR_PROFILE=production
+    #CEDAR hostname
+    export CEDAR_HOST=metadatacenter.net
+    #CEDAR BioPortal API Key
+    export CEDAR_BIOPORTAL_API_KEY="!!! your API Key here !!!"
 
     #Include CEDAR aliases
     source $CEDAR_HOME/cedar-util/bin/profile_include.sh
