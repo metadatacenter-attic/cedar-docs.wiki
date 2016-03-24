@@ -27,27 +27,21 @@ The file should at least contain the following:
 
       <profiles>
         <profile>
-          <id>cedar-dev</id>
+          <id>cedar-development</id>
           <properties>
-            <cedar.profile.dir>cedar-dev</cedar.profile.dir>
+            <cedar.profile.dir>development</cedar.profile.dir>
           </properties>
         </profile>
         <profile>
-          <id>cedar-dev01</id>
+          <id>cedar-production</id>
           <properties>
-            <cedar.profile.dir>cedar-dev01</cedar.profile.dir>
-          </properties>
-        </profile>
-        <profile>
-          <id>cedar-dev02</id>
-          <properties>
-            <cedar.profile.dir>cedar-dev02</cedar.profile.dir>
+            <cedar.profile.dir>production</cedar.profile.dir>
           </properties>
         </profile>
       </profiles>
 
       <activeProfiles>
-        <activeProfile>${env.CEDAR_MAVEN_PROFILE}</activeProfile>
+        <activeProfile>cedar-${env.CEDAR_PROFILE}</activeProfile>
       </activeProfiles>
 
     </settings>
