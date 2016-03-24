@@ -28,5 +28,5 @@
 
 
     # Template editor
-    # with Ctrl + C or kill pid
+    # killeditor
 
