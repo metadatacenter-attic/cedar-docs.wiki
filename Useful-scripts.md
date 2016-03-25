@@ -12,6 +12,12 @@ It is an alias to a script, a shortcut for CEDAR Server Status
 
 It will check the running status of all the CEDAR microservices and third party components
 
+###cedarenv
+    cedarenv
+
+It is an alias to list all the environment variables which start with _CEDAR__
+
+
 ###Maven and other aliases
 
 Please check the file:
