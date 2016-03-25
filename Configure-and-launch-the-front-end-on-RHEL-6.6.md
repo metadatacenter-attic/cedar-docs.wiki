@@ -19,7 +19,6 @@ Generating Ontology and Value Set caches (you only need to do this when somethin
     gulp cache-value-sets
 
 ###Start the server
-By passing the _dev02_ parameter, the corresponding gulp task will start, which will make the necessary modifications to the configuratiuon files.
 
 ####Interactive mode
 
