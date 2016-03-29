@@ -14,10 +14,6 @@ _Note: The below content is included in the **http** block if the main configura
     proxy_set_header   X-Forwarded-For $proxy_add_x_forwarded_for;
     proxy_set_header   Host $http_host;
 
-    upstream cedar-frontend {
-      server 127.0.0.1:4200;
-    }
-
     upstream cedar-backend-template {
       server 127.0.0.1:9001;
     }
@@ -62,7 +58,8 @@ _Note: The below content is included in the **http** block if the main configura
       ssl_certificate     /etc/nginx/ssl/cedar.metadatacenter.net.crt;
       ssl_certificate_key /etc/nginx/ssl/cedar.metadatacenter.net.key;
       location / {
-          proxy_pass      http://cedar-frontend;
+        root /srv/cedar/cedar-template-editor/app/;
+        try_files $uri /index.html;
       }
     }
 
