@@ -1,10 +1,8 @@
 ###Access Keycloak admin console
 
-Access the admin console by the corresponding link:
+Keycloak has a ```keycloak.json``` file that needs to be accessible by any service that communicates with Keycloak. We download this file and put it in the base CEDAR directory.
 
-https://auth.metadatacenter.orgx
-
-or 
+Access the Keycloak admin console on the ```auto``` sub-domain, e.g.,
 
 https://auth.metadatacenter.net
 
