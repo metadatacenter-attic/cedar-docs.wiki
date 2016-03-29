@@ -11,7 +11,7 @@
 
 Locate the _&lt;security-realms&gt;_ element, and add the content below to that block.
 
-**Note: make sure to replace _secret_ with the actual password!**
+**Note: make sure to replace _secret_ with the actual password!** This password can be found in the CEDAR password stash.
 
     <security-realm name="UndertowRealm">
       <server-identities>
