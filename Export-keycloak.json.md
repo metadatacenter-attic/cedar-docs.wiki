@@ -1,6 +1,6 @@
 ###Access Keycloak admin console
 
-Keycloak has a ```keycloak.json``` file that needs to be accessible by any service that communicates with Keycloak. We download this file and put it in the base CEDAR directory.
+Keycloak has a configuration information that needs to be accessible by any service that communicates with Keycloak. We download this information and put it in a file called ```keycloak.json``` in the base CEDAR directory.
 
 Access the Keycloak admin console on the ```auto``` sub-domain, e.g.,
 
