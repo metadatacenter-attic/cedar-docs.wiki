@@ -27,3 +27,11 @@ The CEDAR base directory can be any of your choice, but make sure you create the
 If you want to have this variable in the current session, load the file:
 
     source ~/.bash_profile
+
+To make sure that the aliases try executing:
+
+    gocedar
+
+This should take you to the CEDAR root directory. You can verify this by executing:
+
+    pwd
