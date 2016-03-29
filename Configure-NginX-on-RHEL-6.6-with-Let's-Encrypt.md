@@ -7,8 +7,7 @@ Add the below content before the existing _server_ block:
 
 _Note: The below content is included in the **http** block if the main configuration file._
 
-roxy_http_version 1.1; # this is essential for chunked responses to work
-
+    proxy_http_version 1.1; # this is essential for chunked responses to work
     proxy_buffering    off;
     proxy_set_header   X-Real-IP $remote_addr;
     proxy_set_header   X-Scheme $scheme;
