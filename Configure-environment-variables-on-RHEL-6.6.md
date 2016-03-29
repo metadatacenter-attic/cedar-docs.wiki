@@ -28,7 +28,7 @@ If you want to have this variable in the current session, load the file:
 
     source ~/.bash_profile
 
-To make sure that the aliases try executing:
+To make sure that the aliases work try executing:
 
     gocedar
 
