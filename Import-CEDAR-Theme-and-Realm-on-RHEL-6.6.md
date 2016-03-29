@@ -24,7 +24,7 @@ And import the Keycloak realm as follows:
     -Dkeycloak.migration.file=keycloak-realm.CEDAR.metadatacenter.net.json \
     -Dkeycloak.migration.strategy=OVERWRITE_EXISTING
 
-Stop the Keycloak server if it is running using the ```killkk`` alias.
+Stop the Keycloak server if it is running using the ```killkk``` alias.
 
 Start the Keycloak server in standalone mode:
 
