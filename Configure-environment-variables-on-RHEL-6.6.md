@@ -17,7 +17,7 @@ Add the following lines:
     #CEDAR hostname
     export CEDAR_HOST=metadatacenter.net
     #CEDAR BioPortal API Key
-    export CEDAR_BIOPORTAL_API_KEY="!!! your API Key here !!!"
+    export CEDAR_BIOPORTAL_API_KEY="<<Get key from CEDAR key/password stash>>"
 
     #Include CEDAR aliases
     source $CEDAR_HOME/cedar-util/bin/profile_include.sh
