@@ -34,7 +34,7 @@ Copy keycloak.json file into template server
     mvn clean install -DskipTests=true
 
 ###Start the components one by one
-You could run the following commands from several terminal windows, or add the _&_ after ach of them, and run in one terminal:
+The following commands can be used to start each service:
 
     startrepo
 
