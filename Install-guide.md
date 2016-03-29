@@ -44,8 +44,6 @@ If things are not happening as they should, please always check if all the confi
   1. [[Clone the projects from Github on OS X|Clone the projects from Github on OS X]]
   1. [[Download the components via Subversion Export on RHEL 6.6|Download the components via Subversion Export on RHEL 6.6]]
   1. [[Download the components on RHEL 6.6 via Git Clone|Download the components on RHEL 6.6 via Git Clone]]
-1. Configure aliases
-  1.  [[Configure aliases|Configure aliases]]
 1. Install JDK
   1. [[Install JDK on OS X|Install JDK on OS X]]
   1. [[Install JDK on RHEL 6.6|Install JDK on RHEL 6.6]]
