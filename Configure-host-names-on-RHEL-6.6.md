@@ -1,6 +1,8 @@
 ### Set up DNS
 If you have access to the domain's DNS server, define records for each of the domains listed on the previous page [[Configure host names|Configure host names]], but with **.net** as the top level domain.
 
+Each CEDAR server will require an entry.
+
 All the entries should point to the same IP, which in the case of cedar.metadatacenter.net is 71.67.213.120.
 
 ### Set up local hosts file
