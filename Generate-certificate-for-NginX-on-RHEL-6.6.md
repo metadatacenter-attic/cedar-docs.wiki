@@ -6,9 +6,9 @@ You will need openssl installed to the system to complete the below tasks. If it
     cd CEDAR_CA
     openssl genrsa -des3 -out ca.key 4096
 
-The tool will prompt for a password, keep it in a safe place (KeePassX).
+The tool will prompt for a password. Use the password in the CEDAR password stash.
 
-The file _ca.key_ was generated.
+The file _ca.key_ will be generated.
 
 ###Copy openssl configuration file
 We will use the file as a blueprint for our commands
