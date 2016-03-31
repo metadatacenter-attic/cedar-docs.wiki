@@ -1,4 +1,4 @@
-After installing Apache Maven, install the 1.8. Java Developer package:
+Install the 1.8. Java Developer package:
 
     yum install java-1.8.0-openjdk-devel
 
@@ -28,10 +28,6 @@ Apply the modification for the current shell session:
 Check if JAVA_HOME is set:
 
     env | grep JAVA_HOME
-
-Verify if Maven is using the correct java version:
-
-    mvn -version
 
 The following are a few ```rpm``` examples that can be used to check installed packages:
 
