@@ -13,7 +13,7 @@ Test with ```ssh -T git@github.com```.
 If successful, clone all the repositories:
 
 ```
-cd $CEDAR_HOME
+cd /home/cedar
 
 git clone git@github.com:metadatacenter/cedar-conf.git
 git clone git@github.com:metadatacenter/cedar-auth.git
