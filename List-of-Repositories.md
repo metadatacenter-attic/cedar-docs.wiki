@@ -16,10 +16,3 @@ The following repos form the whole set of the applications. However not all of t
 * https://github.com/metadatacenter/cedar-user-server.git
 * https://github.com/metadatacenter/cedar-util.git
 * https://github.com/metadatacenter/cedar-valuerecommender-server.git
-
-There are several ways to download the repos:
-
-* download from GitHub as an archive
-* save from GitHub using their desktop application
-* clone it from GitHub
-* export it from GitHub using the subversion support
