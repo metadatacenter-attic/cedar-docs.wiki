@@ -29,7 +29,7 @@ _Note: The below content is included in the **http** block of the main configura
       }
     }
 
-Replace the ```XXX``` in the server name with the host, e.g., ```auth.metadatacenter.net```.
+Replace the ```XXX``` in the ```server_name``` with the host, e.g., ```auth.metadatacenter.net```.
 
 Restart Nginx:
 
