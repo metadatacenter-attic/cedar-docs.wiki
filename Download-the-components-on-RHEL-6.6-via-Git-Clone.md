@@ -17,7 +17,7 @@ Hi cedaradmin! You've successfully authenticated, but GitHub does not provide sh
 Clone all the CEDAR repositories:
 
 ```
-cd /home/cedar
+cd /srv/cedar
 
 git clone git@github.com:metadatacenter/cedar-conf.git
 git clone git@github.com:metadatacenter/cedar-auth.git
