@@ -1,7 +1,7 @@
 ###Microservices
 The application is made up of several micro services. Several of these publish a REST API and run on different ports.
 
-Please check out the components of our system here:
+Please services in our system are described here:
 
 [[Overview of the CEDAR microservice architecture|Overview of the CEDAR microservice architecture]]
 
