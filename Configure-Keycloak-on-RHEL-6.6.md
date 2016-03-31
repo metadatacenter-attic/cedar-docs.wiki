@@ -1,4 +1,4 @@
-Since we set up nginx to proxy that port to _auth.metadatacenter.net:80_, we can access it from the browser:
+Since we previously set up Nginx to proxy port 80 to the ```auth``` subdomain (e.g., _auth.metadatacenter.net:80_), we can access it from the browser:
 
 http://auth.metadatacenter.net/
 
