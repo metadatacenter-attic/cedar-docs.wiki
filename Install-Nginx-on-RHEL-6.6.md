@@ -5,9 +5,9 @@ https://www.nginx.com/resources/wiki/start/topics/tutorials/install/
 
 **Important Notice:**
 
-Not everything was working for us, so you can follow our steps below:
+Not everything in the above instructions worked for us, so you can follow our steps below:
 
-Add yum repo for mongodb:
+Add a yum repo for MongoDB:
 
     /etc/yum.repos.d/nginx.repo
 
