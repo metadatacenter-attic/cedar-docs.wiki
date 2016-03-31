@@ -29,6 +29,6 @@ _Note: The below content is included in the **http** block of the main configura
       }
     }
 
-Restart nginx
+Restart Nginx:
 
     sudo service nginx restart
