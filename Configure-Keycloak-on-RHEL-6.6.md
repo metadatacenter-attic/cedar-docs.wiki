@@ -12,8 +12,8 @@ e.g., ```http://auth.metadatacenter.net/auth/```
 Please fill in the form with an administrative user name and a strong password. The CEDAR password stash will have a suitable password.
 
 ###Log in to the administrative console
-After this, log in to the "Administration console" using the link on the page, or this one:
+After this, log in to the "Administration console" using the link on the page.
 
-http://auth.metadatacenter.net/auth/admin/
+e.g., ```http://auth.metadatacenter.net/auth/admin/```
 
 You will see one existing Realm, named "Master". Familiarize yourself with the admin console, if you prefer.
