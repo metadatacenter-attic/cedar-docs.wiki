@@ -22,13 +22,13 @@ and paste the following lines into the file (this is where we explicitly specify
     gpgcheck=0
     enabled=1
 
-Check if yum sees the correct version of nginx using one of the commands:
+Check if yum sees the correct version of Nginx using one of the following commands:
 
     yum list | grep nginx
     yum info nginx
     yum search nginx
 
-Install nginx:
+Install Nginx:
 
     yum install nginx
 
