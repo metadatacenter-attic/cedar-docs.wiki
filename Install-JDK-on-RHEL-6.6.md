@@ -1,4 +1,4 @@
-After installing Apache Maven, install the 1.8. java devel package:
+After installing Apache Maven, install the 1.8. Java Developer package:
 
     yum install java-1.8.0-openjdk-devel
 
