@@ -33,7 +33,7 @@ Verify if Maven is using the correct java version:
 
     mvn -version
 
-Different utilities if you need to check installed packages:
+The following are a few ```rpm``` examples that can be used to check installed packages:
 
     rpm -qa | grep java
     rpm -ql java-1.8.0-openjdk
