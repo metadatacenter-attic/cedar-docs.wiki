@@ -1,5 +1,5 @@
-The components should build and run with the latest versions of the corresponding softwares.
-We include our versions just as a reference:
+The components should build and run with the latest versions of the corresponding software.
+We include our current versions for reference:
 
 * MongoDB version: _3.2.0_
 * NginX version: _1.8.0_
