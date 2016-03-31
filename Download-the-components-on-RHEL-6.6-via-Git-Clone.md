@@ -8,9 +8,13 @@ A public key will be created in the ```~cedar/.ssh/id_rsa.pub``` file. Leave the
 
 Log on to GitHub as ```cedaradmin``` and copy the contents of the public key file to GitHub via ```Settings->SSH Keys->New SSH key```.
 
-Test with ```ssh -T git@github.com```.
+Test with ```ssh -T git@github.com```. If successful you should get a message like:
 
-If successful, clone all the repositories:
+```
+Hi cedaradmin! You've successfully authenticated, but GitHub does not provide shell access.
+```
+
+Clone all the CEDAR repositories:
 
 ```
 cd /home/cedar
