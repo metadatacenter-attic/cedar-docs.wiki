@@ -23,11 +23,13 @@ _Note: The below content is included in the **http** block of the main configura
 
     server {
       listen              80;
-      server_name         auth.metadatacenter.net;
+      server_name         auth.XXX; !!! Replace this !!!
       location / {
           proxy_pass http://cedar-backend-auth-http;
       }
     }
+
+Replace the ```XXX``` in the server name with the host, e.g., ```auth.metadatacenter.net```.
 
 Restart Nginx:
 
