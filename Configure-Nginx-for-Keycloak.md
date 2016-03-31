@@ -5,6 +5,6 @@ We need to access Keycloak in order to:
 * Set up a Realm
 * Set up a Client
 
-In order to be able to do this, we will configure nginx to act as a reverse proxy sending over our plain http request to Keycloak's plain http port.
+In order to be able to do this, we will configure Nginx to act as a reverse proxy sending over our plain HTTP request to Keycloak's plain HTTP port.
 
-At a later moment we will disable the http port, and use the https port instead.
+Subsequently we will disable the HTTP port, and use the HTTPS port instead.
