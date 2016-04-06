@@ -1,5 +1,3 @@
-### Updating Software on RHEL 6.6
-
 First change to the ```cedar``` user:
 
     sudo su - cedar
