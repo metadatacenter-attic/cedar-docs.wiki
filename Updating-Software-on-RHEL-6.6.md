@@ -1,4 +1,4 @@
-### Updating Software on RHEL 
+### Updating Software on RHEL 6.6
 
 First change to the ```cedar``` user:
 
