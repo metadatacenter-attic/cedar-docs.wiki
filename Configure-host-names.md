@@ -2,6 +2,7 @@ The application needs several subdomains in order to work properly. If we suppos
 
 * **auth**.metadatacenter.org
 * **cedar**.metadatacenter.org
+* **cert**.metadatacenter.org
 * **folder**.metadatacenter.org
 * **repo**.metadatacenter.org
 * **resource**.metadatacenter.org
