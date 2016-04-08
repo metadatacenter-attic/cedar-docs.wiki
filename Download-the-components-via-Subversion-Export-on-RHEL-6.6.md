@@ -14,6 +14,7 @@ Export the repos:
 
     svn export https://github.com/metadatacenter/cedar-auth/trunk cedar-auth
     svn export https://github.com/metadatacenter/cedar-docs/trunk cedar-docs
+    svn export https://github.com/metadatacenter/cedar-folder-server/trunk cedar-folder-server
     svn export https://github.com/metadatacenter/cedar-parent/trunk cedar-parent
     svn export https://github.com/metadatacenter/cedar-project/trunk cedar-project
     svn export https://github.com/metadatacenter/cedar-repo-server/trunk cedar-repo-server
