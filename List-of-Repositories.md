@@ -4,9 +4,9 @@ The following repos form the whole set of the applications. However not all of t
 * https://github.com/metadatacenter/cedar-auth.git
 * https://github.com/metadatacenter/cedar-conf.git - configuration data
 * https://github.com/metadatacenter/cedar-docs.git - documentation, not needed for build
+* https://github.com/metadatacenter/cedar-folder-server.git
 * https://github.com/metadatacenter/cedar-parent.git
 * https://github.com/metadatacenter/cedar-project.git
-* https://github.com/metadatacenter/cedar-folder-server.git
 * https://github.com/metadatacenter/cedar-repo-server.git
 * https://github.com/metadatacenter/cedar-resource-server.git
 * https://github.com/metadatacenter/cedar-schema-server.git
