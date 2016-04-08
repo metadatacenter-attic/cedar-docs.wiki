@@ -5,6 +5,9 @@
     killkk
 
 
+    # Folder server
+    killfolder
+
     # Schema server
     killschema
 
