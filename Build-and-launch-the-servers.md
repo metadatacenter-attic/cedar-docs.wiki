@@ -36,6 +36,8 @@ Copy keycloak.json file into template server
 ###Start the components one by one
 The following commands can be used to start each service:
 
+    startfolder
+
     startrepo
 
     startresource
@@ -55,6 +57,8 @@ Terminology service will load ontology data in the background, and logging infor
 
 ###Verify each component
 From the browser, open these pages:
+
+http://folder.metadatacenter.orgx or http://folder.metadatacenter.net
 
 http://repo.metadatacenter.orgx or http://repo.metadatacenter.net
 
