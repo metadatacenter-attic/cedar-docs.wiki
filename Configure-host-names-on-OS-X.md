@@ -7,6 +7,7 @@ Paste the following lines to the end of this file:
     127.0.0.1   auth.metadatacenter.orgx
     127.0.0.1   cedar.metadatacenter.orgx
     127.0.0.1   cert.metadatacenter.orgx
+    127.0.0.1   folder.metadatacenter.orgx
     127.0.0.1   repo.metadatacenter.orgx
     127.0.0.1   resource.metadatacenter.orgx
     127.0.0.1   schema.metadatacenter.orgx
