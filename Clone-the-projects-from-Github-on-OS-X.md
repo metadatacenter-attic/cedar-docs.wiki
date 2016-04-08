@@ -9,6 +9,7 @@ The first repo is private, you will need to provide your github username and pas
 
     git clone https://github.com/metadatacenter/cedar-auth.git
     git clone https://github.com/metadatacenter/cedar-docs.git
+    git clone https://github.com/metadatacenter/cedar-folder-server.git
     git clone https://github.com/metadatacenter/cedar-parent.git
     git clone https://github.com/metadatacenter/cedar-project.git
     git clone https://github.com/metadatacenter/cedar-repo-server.git
