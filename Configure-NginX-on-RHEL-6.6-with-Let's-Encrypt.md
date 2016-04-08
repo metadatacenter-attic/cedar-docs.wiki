@@ -42,6 +42,10 @@ _Note: The below content is included in the **http** block if the main configura
       server 127.0.0.1:9007;
     }
 
+    upstream cedar-backend-folder {
+      server 127.0.0.1:9008;
+    }
+
     upstream cedar-backend-auth-https {
       server 127.0.0.1:8543;
     }
@@ -188,6 +192,24 @@ _Note: The below content is included in the **http** block if the main configura
       ssl_ciphers         HIGH:!aNULL:!eNULL:!EXPORT:!DES:!MD5:!PSK:!RC4;
       location / {
           proxy_pass      http://cedar-backend-resource;
+      }
+    }
+
+    server {
+      listen              80;
+      server_name         folder.metadatacenter.net;
+      return              301 https://$server_name$request_uri;
+    }
+
+    server {
+      listen              443 ssl;
+      server_name         folder.metadatacenter.net;
+      ssl_certificate      /etc/letsencrypt/live/auth.metadatacenter.net/fullchain.pem;
+      ssl_certificate_key  /etc/letsencrypt/live/auth.metadatacenter.net/privkey.pem;
+      ssl_protocols       TLSv1 TLSv1.1 TLSv1.2;
+      ssl_ciphers         HIGH:!aNULL:!eNULL:!EXPORT:!DES:!MD5:!PSK:!RC4;
+      location / {
+          proxy_pass      http://cedar-backend-folder;
       }
     }
 
