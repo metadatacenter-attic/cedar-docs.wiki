@@ -1,6 +1,6 @@
 ###Check the status of components
 
-    cedargs
+    cedargstatus
 
 All the repos should be up to date. If not, please pull them.
 
