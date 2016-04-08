@@ -12,12 +12,6 @@ Install all the project dependencies (you only need to do this once):
 
     npm install
 
-###Generate ontology cache
-Generating Ontology and Value Set caches (you only need to do this when something changes in the source of the cache)
-
-    gulp cache-ontologies
-    gulp cache-value-sets
-
 ###Start the server
 Interactively
     
