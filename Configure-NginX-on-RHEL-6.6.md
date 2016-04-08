@@ -42,6 +42,10 @@ _Note: The below content is included in the **http** block if the main configura
       server 127.0.0.1:9007;
     }
 
+    upstream cedar-backend-folder {
+      server 127.0.0.1:9008;
+    }
+
     upstream cedar-backend-auth-https {
       server 127.0.0.1:8543;
     }
@@ -136,8 +140,8 @@ _Note: The below content is included in the **http** block if the main configura
     server {
       listen              443 ssl;
       server_name         user.metadatacenter.net;
-      ssl_certificate     /usr/local/etc/nginx/ssl/cedar.metadatacenter.orgx.crt;
-      ssl_certificate_key /usr/local/etc/nginx/ssl/cedar.metadatacenter.orgx.key;
+      ssl_certificate     /etc/nginx/ssl/cedar.metadatacenter.net.crt;
+      ssl_certificate_key /etc/nginx/ssl/cedar.metadatacenter.net.key;
       location / {
           proxy_pass      http://cedar-backend-user;
       }
@@ -152,8 +156,8 @@ _Note: The below content is included in the **http** block if the main configura
     server {
       listen              443 ssl;
       server_name         valuerecommender.metadatacenter.net;
-      ssl_certificate     /usr/local/etc/nginx/ssl/cedar.metadatacenter.orgx.crt;
-      ssl_certificate_key /usr/local/etc/nginx/ssl/cedar.metadatacenter.orgx.key;
+      ssl_certificate     /etc/nginx/ssl/cedar.metadatacenter.net.crt;
+      ssl_certificate_key /etc/nginx/ssl/cedar.metadatacenter.net.key;
       location / {
           proxy_pass      http://cedar-backend-valuerecommender;
       }
@@ -168,10 +172,26 @@ _Note: The below content is included in the **http** block if the main configura
     server {
       listen              443 ssl;
       server_name         resource.metadatacenter.net;
-      ssl_certificate     /usr/local/etc/nginx/ssl/cedar.metadatacenter.orgx.crt;
-      ssl_certificate_key /usr/local/etc/nginx/ssl/cedar.metadatacenter.orgx.key;
+      ssl_certificate     /etc/nginx/ssl/cedar.metadatacenter.net.crt;
+      ssl_certificate_key /etc/nginx/ssl/cedar.metadatacenter.net.key;
       location / {
           proxy_pass      http://cedar-backend-resource;
+      }
+    }
+
+    server {
+      listen              80;
+      server_name         folder.metadatacenter.net;
+      return              301 https://$server_name$request_uri;
+    }
+
+    server {
+      listen              443 ssl;
+      server_name         folder.metadatacenter.net;
+      ssl_certificate     /etc/nginx/ssl/cedar.metadatacenter.net.crt;
+      ssl_certificate_key /etc/nginx/ssl/cedar.metadatacenter.net.key;
+      location / {
+          proxy_pass      http://cedar-backend-folder;
       }
     }
 
