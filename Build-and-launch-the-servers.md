@@ -69,3 +69,5 @@ http://terminology.metadatacenter.orgx or http://terminology.metadatacenter.net
 http://user.metadatacenter.orgx or http://user.metadatacenter.net
 
 http://valuerecommender.metadatacenter.orgx or http://valuerecommender.metadatacenter.net
+
+Alternatively, type in the command cedarss to get a summary of the server status.
