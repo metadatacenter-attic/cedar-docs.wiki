@@ -51,7 +51,7 @@ The following commands can be used to start each service:
     startvaluerecommender
 
 
-Terminology service will load ontology data in the background, and logging information to your console. If you press enter, you get your prompt back, but probably you will need a new terminal window for the following operations.
+Terminology service will load ontology data in the background, and logging information to your console. If you press enter, you get your prompt back, but probably you will need a new terminal window for the following operations.  If you get the error Server already started ("RUNNING_PID" file found), the first delete the file and start them again.  rm cedar-repo-server-play/RUNNING_PID
 
 ###Verify each component
 From the browser, open these pages:
