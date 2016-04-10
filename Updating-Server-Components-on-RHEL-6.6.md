@@ -39,7 +39,7 @@ Start all the servers:
     startterminology
     startrepo
     startschema
-    startvaluereccomender
+    startvaluerecommender
     startresource
 
 Verify that all servers have started using ```cedarss```. The response should look like:
