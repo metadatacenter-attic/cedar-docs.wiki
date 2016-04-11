@@ -19,17 +19,17 @@ For the CEDAR public test site this looks like the following:
     71.67.213.120   user.metadatacenter.net
     71.67.213.120   valuerecommender.metadatacenter.net
 
-For the ```cedar-dev1.stanford.edu``` site it looks like this:
+For the ```staging.metadatacenter.net``` site it looks like this:
 
-    171.67.213.112   auth.cedar-dev1.stanford.edu
-    171.67.213.112   cedar.cedar-dev1.stanford.edu
-    171.67.213.112   cert.cedar-dev1.stanford.edu
-    171.67.213.112   repo.cedar-dev1.stanford.edu
-    171.67.213.112   resource.cedar-dev1.stanford.edu
-    171.67.213.112   schema.cedar-dev1.stanford.edu
-    171.67.213.112   template.cedar-dev1.stanford.edu
-    171.67.213.112   terminology.cedar-dev1.stanford.edu
-    171.67.213.112   user.cedar-dev1.stanford.edu
-    171.67.213.112   valuerecommender.cedar-dev1.stanford.edu
+    171.67.213.112   auth.staging.metadatacenter.net
+    171.67.213.112   cedar.staging.metadatacenter.net
+    171.67.213.112   cert.staging.metadatacenter.net
+    171.67.213.112   repo.staging.metadatacenter.net
+    171.67.213.112   resource.staging.metadatacenter.net
+    171.67.213.112   schema.staging.metadatacenter.net
+    171.67.213.112   template.staging.metadatacenter.net
+    171.67.213.112   terminology.staging.metadatacenter.net
+    171.67.213.112   user.staging.metadatacenter.net
+    171.67.213.112   valuerecommender.staging.metadatacenter.net
 
 _Note:_ The application will be available just from those machines where the hosts file is modified!
