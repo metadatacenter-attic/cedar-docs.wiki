@@ -11,7 +11,7 @@ The above link will redirect to the initial administrative user creation page.
 
 e.g., ```http://auth.metadatacenter.net/auth/```
 
-Please fill in the form with an administrative user name and a strong password. The CEDAR password stash will have a suitable password.
+Please fill in the form with an user name called ```administrator```. The CEDAR password stash will have a password.
 
 ###Log in to the administrative console
 After this, log in to the "Administration console" using the link on the page.
