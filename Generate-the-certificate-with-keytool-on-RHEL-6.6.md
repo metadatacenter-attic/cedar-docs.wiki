@@ -16,7 +16,7 @@ Generate the certificate:
     cd CEDAR_CA
     keytool -genkey -alias auth.metadatacenter.net -keyalg RSA -keystore keycloak.jks -validity 3650
 
-This will prompt you for a keystore password. Provide one strong, and keep it in a safe place (KeePassX).
+This will prompt you for a Keystore password. Keep the password in the CEDAR password stash under the name of the server.
 
 Then fill out the responses to the question as below:
 
