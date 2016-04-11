@@ -18,7 +18,7 @@ Generate the certificate:
 
 Replace ```XXX``` with the server hostname.
 
-This will prompt you for a Keystore password. Keep the password in the CEDAR password stash under the name of the server.
+This will prompt you for a Keystore password. Auto-generate it and keep the password in the CEDAR password stash under the name of the server with the name ```Keycloak Keystore - keycloak.jks```.
 
 Then fill out the responses to the question as below:
 
