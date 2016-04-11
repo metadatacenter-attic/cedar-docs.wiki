@@ -3,7 +3,7 @@ Since we previously set up Nginx to proxy port 80 to the ```auth``` subdomain (e
 e.g.,
 
     http://auth.metadatacenter.net/
-    http://auth.cedar-dev1.stanford.edu/
+    http://auth.staging.metadatacenter.net/
 
 ###Set up an administrative user
 
