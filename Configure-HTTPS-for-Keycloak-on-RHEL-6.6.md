@@ -11,7 +11,7 @@
 
 Locate the _&lt;security-realms&gt;_ element, and add the content below to that block.
 
-**Note: make sure to replace _secret_ with the actual password!** This password can be created and stored the CEDAR password stash under the name ```Keycloak Keystore - keycloak.jks```.
+**Note: make sure to replace _secret_ with the actual password that use in the previous step using ```keytool```!** This password can be found the CEDAR password stash under the name ```Keycloak Keystore - keycloak.jks```.
 
     <security-realm name="UndertowRealm">
       <server-identities>
