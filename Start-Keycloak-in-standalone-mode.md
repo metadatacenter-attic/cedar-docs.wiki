@@ -4,9 +4,9 @@
 
 Look at the console to verify that Keycloak started without any errors. 
 
-One possible source of error is that nginx's default configuration uses port 8080, which is the same port Keycloak will try to start on.
+One possible source of error is that Nginx's default configuration uses port 8080, which is the same port Keycloak will try to start on.
 
-To determine if this is the case, look for a line like the following in nginx's configuration file (`$NGINX_HOME/nginx.conf`):
+To determine if this is the case, look for a line like the following in Nginx's configuration file (`$NGINX_HOME/nginx.conf`):
 
     server {
         listen       8080;
@@ -19,7 +19,7 @@ To determine if this is the case, look for a line like the following in nginx's 
         listen       8888;
         server_name  localhost;
 
-Then stop and restart nginx before restarting Keycloak.
+Then stop and restart Nginx before restarting Keycloak.
 
 ###Verify that Keycloak is listening
 
