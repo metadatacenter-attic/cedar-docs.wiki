@@ -14,7 +14,9 @@ Generate the certificate:
 
     gocedar
     cd CEDAR_CA
-    keytool -genkey -alias auth.metadatacenter.net -keyalg RSA -keystore keycloak.jks -validity 3650
+    keytool -genkey -alias XXX -keyalg RSA -keystore keycloak.jks -validity 3650
+
+Replace ```XXX``` with the server hostname.
 
 This will prompt you for a Keystore password. Keep the password in the CEDAR password stash under the name of the server.
 
