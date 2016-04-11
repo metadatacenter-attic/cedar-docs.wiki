@@ -5,4 +5,4 @@ After the install process you should be able to perform the following commands:
 
 It should report something resembling the below line:
 
-    ~/Development/git_repos/CEDAR/keycloak/bin
+    /srv/cedar/keycloak/bin
