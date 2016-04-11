@@ -14,7 +14,7 @@ Generate the certificate:
 
     gocedar
     cd CEDAR_CA
-    keytool -genkey -alias XXX -keyalg RSA -keystore keycloak.jks -validity 3650
+    keytool -genkey -alias auth.XXX -keyalg RSA -keystore keycloak.jks -validity 3650
 
 Replace ```XXX``` with the server hostname.
 
