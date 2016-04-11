@@ -11,12 +11,12 @@
 
 Locate the _&lt;security-realms&gt;_ element, and add the content below to that block.
 
-**Note: make sure to replace _secret_ with the actual password!** This password can be found in the CEDAR password stash.
+**Note: make sure to replace _secret_ with the actual password!** This password can be created and stored the CEDAR password stash under the name ```Keycloak Keystore - keycloak.jks```.
 
     <security-realm name="UndertowRealm">
       <server-identities>
         <ssl>
-          <keystore path="keycloak.jks" relative-to="jboss.server.config.dir" keystore-password="secret" />
+          <keystore path="keycloak.jks" relative-to="jboss.server.config.dir" keystore-password="XXX" />
         </ssl>
       </server-identities>
     </security-realm>
@@ -25,7 +25,7 @@ Locate the _&lt;server name="default-server"&gt;_ element and add a HTTPS listen
 
     <https-listener name="https" socket-binding="https" security-realm="UndertowRealm"/>
 
-Locate the _&lt;socket-binding-group_ element. You probably will need to modify the already existing HTTOS port. Change the line to the following:
+Locate the _&lt;socket-binding-group_ element. You probably will need to modify the already existing HTTPS port. Change the line to the following:
 
     <socket-binding name="https" port="${jboss.https.port:8543}"/>
 
