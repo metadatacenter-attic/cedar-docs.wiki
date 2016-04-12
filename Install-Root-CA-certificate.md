@@ -5,7 +5,7 @@ Point your browser to the corresponding URL for your environment:
 * http://cert.metadatacenter.orgx - for local development
 * http://cert.metadatacenter.net - for dev02 server
 
-Click the link on the top of the page. The next steps differ for each OS and browser
+Click the link on the top of the page. The next steps differ for each OS and browser.
 
 ###Firefox
 A popup will be shown, displaying three checkboxes. Check all those, and click OK. You can visit the application now
