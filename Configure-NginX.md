@@ -1,6 +1,6 @@
-In this step we will discard the configuration that we added previously, and will set up the nginx to its final configuration.
+In this step we will discard the configuration that we added previously, and will set up the Nginx to its final configuration.
 
-So as step 0, please remove the previously added block from the nginx configuration file.
+So as a first step, please remove the previously added block from the Nginx configuration file.
 
 Delete the following content added in the previous step (Configure Nginx for Keycloak on OS X):
 
