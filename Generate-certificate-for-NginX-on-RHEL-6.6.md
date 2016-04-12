@@ -8,7 +8,7 @@ You will need _openssl_ installed to the system to complete the below tasks. If 
     cd CEDAR_CA
     openssl genrsa -des3 -out ca.key 4096
 
-The tool will prompt for a password. Use the password in the CEDAR password stash.
+The tool will prompt for a password. Generate a secure password and save the password in the CEDAR password stash for the host under the name ```CA```.
 
 The file _ca.key_ will be generated.
 
