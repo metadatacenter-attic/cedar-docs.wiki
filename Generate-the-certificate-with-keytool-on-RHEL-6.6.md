@@ -14,16 +14,16 @@ Generate the certificate:
 
     gocedar
     cd CEDAR_CA
-    keytool -genkey -alias auth.XXX -keyalg RSA -keystore keycloak.jks -validity 3650
+    keytool -genkey -alias auth.<HOSTNAME> -keyalg RSA -keystore keycloak.jks -validity 3650
 
-Replace ```XXX``` with the server hostname.
+Replace ```<HOSTNAME>``` with the server hostname.
 
 This will prompt you for a Keystore password. Auto-generate it and keep the password in the CEDAR password stash under the name of the server with the name ```Keycloak Keystore - keycloak.jks```.
 
 Then fill out the responses to the question as below:
 
     What is your first and last name?
-    [Unknown]:  auth.metadatacenter.net
+    [Unknown]:  auth.<HOSTNAME> 
     What is the name of your organizational unit?
     [Unknown]:  BMIR
     What is the name of your organization?
@@ -37,4 +37,4 @@ Then fill out the responses to the question as below:
     Is CN=auth.metadatacenter.orgx, OU=BMIR, O=MED, L=Stanford, ST=California, C=US correct?
     [no]:  yes
 
-At the end, enter the same password again, or just press Enter
+At the end, enter the same password again, or just press Enter.
