@@ -99,6 +99,6 @@ The following files will also be modified: _index.txt_, _index.txt.attr_, _seria
 
     sudo mkdir $NGINX_HOME/ssl
     sudo chown cedar $NGINX_HOME/ssl
-    cp cedar.metadatacenter.net.crt $NGINX_HOME/ssl
-    cp cedar.metadatacenter.net.key $NGINX_HOME/ssl
+    cp cedar.XXX.crt $NGINX_HOME/ssl
+    cp cedar.XXX.key $NGINX_HOME/ssl
 
