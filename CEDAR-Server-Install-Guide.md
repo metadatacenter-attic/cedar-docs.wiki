@@ -14,8 +14,6 @@ For the versions of the different components, please check out the below page:
 ###Special remarks for Red Hat
 * the commands are executed with a dedicated user, _cedar_, who has sudo privileges.
 * **nothing should be installed with root unless explicitly specified so!**
-* the application will be accessed using the following domain: _cedar.metadatacenter.net_
-* the IP of the ```cedar-dev2.stanford.edu``` server is _71.67.213.120_
 
 ####Important note for RHEL #1
 If you log in to the server with your own account, and want to switch to the _cedar_ service account, but you do not know its password, use the following line to switch user:
