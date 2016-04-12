@@ -62,7 +62,7 @@ You can verify it as follows:
 
     openssl genrsa -out cedar.XXX.key 1024
 
-The file _cedar.XXX.key_ was generated.
+A file named _cedar.XXX.key_ will be generated.
 
 ###Generate the Certificate Signing request
 
