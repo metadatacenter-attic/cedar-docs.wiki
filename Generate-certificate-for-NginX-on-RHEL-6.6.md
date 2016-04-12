@@ -10,7 +10,7 @@ You will need _openssl_ installed to the system to complete the below tasks. If 
 
 The tool will prompt for a password. Generate a secure password and save the password in the CEDAR password stash for the host under the name ```CA```.
 
-The file _ca.key_ will be generated.
+The file ```ca.key``` will be generated.
 
 ###Copy openssl configuration file
 We will use the configuration file as a blueprint for our commands. We first copy it to the CEDAR certificate directory:
@@ -52,7 +52,7 @@ Accept the preset values by pressing Enter. Fill out the following values:
 
 Replace ```<HOSTNAME>``` with the host name.
 
-A file called _ca.crt_ then will be generated.
+A file called ```ca.crt``` then will be generated.
 
 You can verify it as follows:
 
@@ -62,7 +62,7 @@ You can verify it as follows:
 
     openssl genrsa -out cedar.<HOSTNAME>.key 1024
 
-A file named _cedar.<HOSTNAME>.key_ will be generated.
+A file named ```cedar.<HOSTNAME>.key``` will be generated.
 
 ###Generate the Certificate Signing request
 
