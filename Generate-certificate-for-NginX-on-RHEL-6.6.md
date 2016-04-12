@@ -47,10 +47,10 @@ Interleave the following content with the existing one:
 
 Accept the preset values by pressing Enter. Fill out the following values:
 
-    Common Name (e.g. server FQDN or YOUR name) []:XXX
+    Common Name (e.g. server FQDN or YOUR name) []:<HOSTNAME>
     Email Address []:metadatacenter@gmail.com
 
-Replace ```XXX``` with the host name.
+Replace ```<HOSTNAME>``` with the host name.
 
 A file called _ca.crt_ then will be generated.
 
@@ -60,24 +60,24 @@ You can verify it as follows:
 
 ###Generate key for the webserver
 
-    openssl genrsa -out cedar.XXX.key 1024
+    openssl genrsa -out cedar.<HOSTNAME>.key 1024
 
-A file named _cedar.XXX.key_ will be generated.
+A file named _cedar.<HOSTNAME>.key_ will be generated.
 
 ###Generate the Certificate Signing request
 
-    openssl req -new -key cedar.XXX.key -out cedar.XXX.csr -config ./openssl.cnf
+    openssl req -new -key cedar.<HOSTNAME>.key -out cedar.<HOSTNAME>.csr -config ./openssl.cnf
 
 Accept the preset values by pressing Enter. Fill out the following values:
 
-    Common Name (e.g. server FQDN or YOUR name) []:*.XXX
+    Common Name (e.g. server FQDN or YOUR name) []:*.<HOSTNAME>
     Email Address []:metadatacenter@gmail.com
     Challenge password []: -- leave empty
     An optional company name []: -- leave empty
 
-Replace ```XXX``` with the hostname.
+Replace ```<HOSTNAME>``` with the hostname.
 
-A file named _cedar.XXX.csr_ will be generated.
+A file named _cedar.<HOSTNAME>.csr_ will be generated.
 
 ###Set up prerequisites for signing
 
@@ -87,11 +87,11 @@ A file named _cedar.XXX.csr_ will be generated.
 
 ###Sign the request
 
-    openssl ca -cert ca.crt -keyfile ca.key -in cedar.XXX.csr -out cedar.XXX.crt -outdir ./ -config ./openssl.cnf -verbose
+    openssl ca -cert ca.crt -keyfile ca.key -in cedar.<HOSTNAME>.csr -out cedar.<HOSTNAME>.crt -outdir ./ -config ./openssl.cnf -verbose
 
 Provide the CA password when prompted. Sign and commit by entering _y_.
 
-A file named _cedar.XXX.crt_ will be generated.
+A file named _cedar.<HOSTNAME>.crt_ will be generated.
 
 The following files will also be modified: _index.txt_, _index.txt.attr_, _serial.txt_.
 
@@ -99,6 +99,6 @@ The following files will also be modified: _index.txt_, _index.txt.attr_, _seria
 
     sudo mkdir $NGINX_HOME/ssl
     sudo chown cedar $NGINX_HOME/ssl
-    cp cedar.XXX.crt $NGINX_HOME/ssl
-    cp cedar.XXX.key $NGINX_HOME/ssl
+    cp cedar.<HOSTNAME>.crt $NGINX_HOME/ssl
+    cp cedar.<HOSTNAME>.key $NGINX_HOME/ssl
 
