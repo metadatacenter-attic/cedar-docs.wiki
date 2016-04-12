@@ -1,4 +1,4 @@
-Backup the existing nginx configuration:
+Backup the existing Nginx configuration:
 
     sudo cp $NGINX_HOME/conf.d/default.conf $NGINX_HOME/conf.d/default.conf.backup
 
@@ -6,9 +6,9 @@ Edit the configuration file:
 
     sudo vi $NGINX_HOME/conf.d/default.conf
 
-Add the below content before the existing _server_ block:
+Add the content below before the existing _server_ block:
 
-_Note: The below content is included in the **http** block of the main configuration file._
+_Note: This content is included in the ```http``` block of the main configuration file._
 
     proxy_http_version 1.1; # this is essential for chunked responses to work
     proxy_buffering    off;
