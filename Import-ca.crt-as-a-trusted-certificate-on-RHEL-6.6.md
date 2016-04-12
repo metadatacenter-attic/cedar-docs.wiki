@@ -16,6 +16,7 @@ Locate the corresponding cacert file and pick the file that has the proper Java 
     locate cacerts
 
 or
+
     sudo find / -type f -name cacerts
 
 ###Import root cert
