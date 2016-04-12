@@ -241,6 +241,6 @@ _Note: The below content is included in the ```http``` block if the main configu
     }
 
 
-Restart nginx
+Restart Nginx:
 
     sudo service nginx restart
