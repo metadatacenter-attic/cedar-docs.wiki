@@ -1,6 +1,6 @@
-In order to make the system work, and not have the warnings about invalid certificates, you should add the self-signed root certificate as a trusted ca.
+In order to make the system work, and not have the warnings about invalid certificates, you should add the self-signed root certificate as a trusted CA.
 
-Point your browser to the corresponding url for your environment:
+Point your browser to the corresponding URL for your environment:
 
 * http://cert.metadatacenter.orgx - for local development
 * http://cert.metadatacenter.net - for dev02 server
@@ -12,9 +12,9 @@ A popup will be shown, displaying three checkboxes. Check all those, and click O
 
 ###Chrome or Safari on OS X
 * The file will be saved.
-* Click or doubleclick the saved file to open it.
+* Click or double click the saved file to open it.
 * The application called _Keychain Access_ will be launched.
-* A dialog will pop up, asking where do you want to add the certificate. The "login" will be preselected. Click the "Add" button
+* A dialog will pop up, prompting for a location for the certificate. The "login" will be preselected. Click the "Add" button
 * Locate the just added certificate (metadatacenter.net or metadatacenter.orgx). It should be either in _System_ or _login_ Keychain
 * The certificate will have a white x in a red circle, meaning it is not trusted.
 * Open it by double-clicking it.
