@@ -60,22 +60,24 @@ You can verify it as follows:
 
 ###Generate key for the webserver
 
-    openssl genrsa -out cedar.metadatacenter.net.key 1024
+    openssl genrsa -out cedar.XXX.key 1024
 
-The file _cedar.metadatacenter.net.key_ was generated.
+The file _cedar.XXX.key_ was generated.
 
 ###Generate the Certificate Signing request
 
-    openssl req -new -key cedar.metadatacenter.net.key -out cedar.metadatacenter.net.csr -config ./openssl.cnf
+    openssl req -new -key cedar.XXX.key -out cedar.XXX.csr -config ./openssl.cnf
 
 Accept the preset values by pressing Enter. Fill out the following values:
 
-    Common Name (e.g. server FQDN or YOUR name) []:*.metadatacenter.net
+    Common Name (e.g. server FQDN or YOUR name) []:*.XXX
     Email Address []:metadatacenter@gmail.com
-    Challenge password []:leave it empty
-    An optional company name []:leave it empty
+    Challenge password []: -- leave empty
+    An optional company name []: -- leave empty
 
-The file _cedar.metadatacenter.net.csr_ was generated.
+Replace ```XXX``` with the hostname.
+
+A file named _cedar.XXX.csr_ will be generated.
 
 ###Set up prerequisites for signing
 
