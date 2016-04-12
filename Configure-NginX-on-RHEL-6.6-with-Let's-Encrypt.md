@@ -3,9 +3,9 @@ Edit the configuration file:
 
     sudo vi /etc/nginx/conf.d/default.conf
 
-Add the below content before the existing _server_ block:
+Add the below content before the existing _server_ block. Replace ```<HOSTNAME>``` with the actual host name.
 
-_Note: The below content is included in the **http** block if the main configuration file._
+_Note: The below content is included in the ```http``` block if the main configuration file._
 
     proxy_http_version 1.1; # this is essential for chunked responses to work
     proxy_buffering    off;
