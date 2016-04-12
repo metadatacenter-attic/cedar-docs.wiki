@@ -1,4 +1,4 @@
-###Change to ca working directory
+###Change to CA working directory
 
     gocedar
     cd CEDAR_CA/
