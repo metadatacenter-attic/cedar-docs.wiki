@@ -47,10 +47,12 @@ Interleave the following content with the existing one:
 
 Accept the preset values by pressing Enter. Fill out the following values:
 
-    Common Name (e.g. server FQDN or YOUR name) []:metadatacenter.net
+    Common Name (e.g. server FQDN or YOUR name) []:XXX
     Email Address []:metadatacenter@gmail.com
 
-The file _ca.crt_ was generated.
+Replace ```XXX``` with the host name.
+
+A file called _ca.crt_ then will be generated.
 
 You can verify it as follows:
 
