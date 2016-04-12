@@ -2,9 +2,11 @@
 
 Keycloak has a configuration information that needs to be accessible by any service that communicates with Keycloak. We download this information and put it in a file called ```keycloak.json``` in the base CEDAR directory.
 
-Access the Keycloak admin console on the ```auto``` sub-domain, e.g.,
+Access the Keycloak adminintration console on the ```auth``` sub-domain, e.g.,
 
 https://auth.metadatacenter.net
+
+and log in as administrator.
 
 ###Export keycloak.json
 
