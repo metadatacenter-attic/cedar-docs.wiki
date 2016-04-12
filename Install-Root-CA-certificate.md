@@ -15,7 +15,7 @@ A popup will be shown, displaying three checkboxes. Check all those, and click O
 * Click or double click the saved file to open it.
 * The application called _Keychain Access_ will be launched.
 * A dialog will pop up, prompting for a location for the certificate. The "login" will be preselected. Click the "Add" button
-* Locate the just added certificate (metadatacenter.net or metadatacenter.orgx). It should be either in _System_ or _login_ Keychain
+* Locate the just added certificate. It should be either in _System_ or _login_ Keychain
 * The certificate will have a white x in a red circle, meaning it is not trusted.
 * Open it by double-clicking it.
 * Expand the Trust branch on the top.
