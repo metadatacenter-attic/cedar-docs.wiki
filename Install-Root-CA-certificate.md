@@ -21,7 +21,7 @@ A popup will be shown, displaying three checkboxes. Check all those, and click O
 * Expand the Trust branch on the top.
 * Change the dropdown labeled _When using this certificate:_  to _Always Trust_.
 * Close the popup.
-* You will be prompted for your password, provide it.
+* You will be prompted for your password.
 * You should see the icon of the certificate having a white cross inside a blue circle.
 * You are done, you can continue with the next steps
 
