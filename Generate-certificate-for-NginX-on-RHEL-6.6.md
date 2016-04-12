@@ -77,7 +77,7 @@ Accept the preset values by pressing Enter. Fill out the following values:
 
 Replace ```<HOSTNAME>``` with the hostname.
 
-A file named _cedar.<HOSTNAME>.csr_ will be generated.
+A file named ```cedar.<HOSTNAME>.csr``` will be generated.
 
 ###Set up prerequisites for signing
 
@@ -91,7 +91,7 @@ A file named _cedar.<HOSTNAME>.csr_ will be generated.
 
 Provide the CA password when prompted. Sign and commit by entering _y_.
 
-A file named _cedar.<HOSTNAME>.crt_ will be generated.
+A file named ```cedar.<HOSTNAME>.crt``` will be generated.
 
 The following files will also be modified: _index.txt_, _index.txt.attr_, _serial.txt_.
 
