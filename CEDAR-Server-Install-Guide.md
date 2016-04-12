@@ -27,8 +27,9 @@ If you see commands in this guide that should be executed using _sudo_, but you 
 
 ###General note for all systems
 If things are not happening as they should, please always check if all the configuration changes are applied to the services. Please stop and start the servers that you suspect are behaving strangely. The two likely culprits are:
-* nginx
-* keycloak
+
+* Nginx
+* Keycloak
 
 ###The steps
 
