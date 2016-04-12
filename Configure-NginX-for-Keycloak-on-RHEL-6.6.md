@@ -31,7 +31,7 @@ _Note: This content is included in the ```http``` block of the main configuratio
 
 Replace the ```<HOSTNAME>``` in the ```server_name``` with the host, e.g., 
 
-   auth.staging.metadatacenter.net
+    auth.staging.metadatacenter.net
 
 Restart Nginx:
 
