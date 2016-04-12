@@ -11,7 +11,7 @@ Find out the currently active java version:
 
 ####Locate cacerts file
 
-Locate the corresponding cacert file and pick the file that has the proper Java version in its path:
+Locate the corresponding ```cacert``` file and pick the file that has the proper Java version in its path:
 
     locate cacerts
 
