@@ -52,7 +52,7 @@ Accept the preset values by pressing Enter. Fill out the following values:
 
 The file _ca.crt_ was generated.
 
-You can verify it:
+You can verify it as follows:
 
     openssl x509 -in ca.crt -text
 
