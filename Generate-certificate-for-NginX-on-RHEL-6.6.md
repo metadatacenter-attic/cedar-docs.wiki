@@ -13,7 +13,7 @@ The tool will prompt for a password. Generate a secure password and save the pas
 The file ```ca.key``` will be generated.
 
 ###Copy openssl configuration file
-We will use the configuration file as a blueprint for our commands. We first copy it to the CEDAR certificate directory:
+We will use the openssl configuration file as a blueprint for our configuration file. We first copy it to the CEDAR certificate directory:
 
     cp /etc/pki/tls/openssl.cnf $CEDAR_HOME/CEDAR_CA/
 
