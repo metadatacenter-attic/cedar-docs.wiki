@@ -89,13 +89,13 @@ _Note: The below content is included in the **http** block if the main configura
 
     server {
       listen              80;
-      server_name         repo.metadatacenter.net;
+      server_name         repo.<HOSTNAME>;
       return              301 https://$server_name$request_uri;
     }
 
     server {
       listen              443 ssl;
-      server_name         repo.metadatacenter.net;
+      server_name         repo.<HOSTNAME>;
       ssl_certificate     /etc/letsencrypt/live/auth.<HOSTNAME>/fullchain.pem;
       ssl_certificate_key /etc/letsencrypt/live/auth.<HOSTNAME>/privkey.pem;
       ssl_protocols       TLSv1 TLSv1.1 TLSv1.2;
@@ -131,7 +131,7 @@ _Note: The below content is included in the **http** block if the main configura
 
     server {
       listen              443 ssl;
-      server_name         terminology.metadatacenter.net;
+      server_name         terminology.<HOSTNAME>;
       ssl_certificate     /etc/letsencrypt/live/auth.<HOSTNAME>/fullchain.pem;
       ssl_certificate_key /etc/letsencrypt/live/auth.<HOSTNAME>/privkey.pem;
       ssl_protocols       TLSv1 TLSv1.1 TLSv1.2;
