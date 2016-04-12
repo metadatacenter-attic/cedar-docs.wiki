@@ -87,14 +87,15 @@ A file named _cedar.XXX.csr_ will be generated.
 
 ###Sign the request
 
-    openssl ca -cert ca.crt -keyfile ca.key -in cedar.metadatacenter.net.csr -out cedar.metadatacenter.net.crt -outdir ./ -config ./openssl.cnf -verbose
+    openssl ca -cert ca.crt -keyfile ca.key -in cedar.XXX.csr -out cedar.XXX.crt -outdir ./ -config ./openssl.cnf -verbose
 
-Provide the CA password when prompted. Sign and commit by enetering _y_.
+Provide the CA password when prompted. Sign and commit by entering _y_.
 
-The file _cedar.metadatacenter.net.crt_ was generated.
-The following files were modified: _index.txt_, _index.txt.attr_, _serial.txt_.
+A file named _cedar.XXX.crt_ will be generated.
 
-###Make the certificate and key available to NginX
+The following files will also be modified: _index.txt_, _index.txt.attr_, _serial.txt_.
+
+###Make the certificate and key available to Nginx
 
     sudo mkdir $NGINX_HOME/ssl
     sudo chown cedar $NGINX_HOME/ssl
