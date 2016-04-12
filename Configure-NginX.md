@@ -17,7 +17,7 @@ Delete the following content added in the previous step (Configure Nginx for Key
 
     server {
       listen              80;
-      server_name         auth.metadatacenter.orgx;
+      server_name         auth.XXX;
       location / {
           proxy_pass http://cedar-backend-auth-http;
       }
