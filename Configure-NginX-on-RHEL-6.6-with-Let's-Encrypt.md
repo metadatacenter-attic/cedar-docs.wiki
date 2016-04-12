@@ -52,15 +52,15 @@ _Note: The below content is included in the **http** block if the main configura
 
     server {
       listen              80;
-      server_name         cedar.metadatacenter.net;
+      server_name         cedar.<HOSTNAME>;
       return              301 https://$server_name$request_uri;
     }
 
     server {
       listen              443 ssl;
-      server_name         cedar.metadatacenter.net;
-      ssl_certificate      /etc/letsencrypt/live/auth.metadatacenter.net/fullchain.pem;
-      ssl_certificate_key  /etc/letsencrypt/live/auth.metadatacenter.net/privkey.pem;
+      server_name         cedar.<HOSTNAME>;
+      ssl_certificate      /etc/letsencrypt/live/auth.<HOSTNAME>/fullchain.pem;
+      ssl_certificate_key  /etc/letsencrypt/live/auth.<HOSTNAME>/privkey.pem;
       ssl_protocols       TLSv1 TLSv1.1 TLSv1.2;
       ssl_ciphers         HIGH:!aNULL:!eNULL:!EXPORT:!DES:!MD5:!PSK:!RC4;
       location / {
@@ -71,15 +71,15 @@ _Note: The below content is included in the **http** block if the main configura
 
     server {
       listen              80;
-      server_name         template.metadatacenter.net;
+      server_name         template.<HOSTNAME>;
       return              301 https://$server_name$request_uri;
     }
 
     server {
       listen              443 ssl;
-      server_name         template.metadatacenter.net;
-      ssl_certificate     /etc/letsencrypt/live/auth.metadatacenter.net/fullchain.pem;
-      ssl_certificate_key /etc/letsencrypt/live/auth.metadatacenter.net/privkey.pem;
+      server_name         template.<HOSTNAME>;
+      ssl_certificate     /etc/letsencrypt/live/auth.<HOSTNAME>/fullchain.pem;
+      ssl_certificate_key /etc/letsencrypt/live/auth.<HOSTNAME>/privkey.pem;
       ssl_protocols       TLSv1 TLSv1.1 TLSv1.2;
       ssl_ciphers         HIGH:!aNULL:!eNULL:!EXPORT:!DES:!MD5:!PSK:!RC4;
       location / {
@@ -96,8 +96,8 @@ _Note: The below content is included in the **http** block if the main configura
     server {
       listen              443 ssl;
       server_name         repo.metadatacenter.net;
-      ssl_certificate     /etc/letsencrypt/live/auth.metadatacenter.net/fullchain.pem;
-      ssl_certificate_key /etc/letsencrypt/live/auth.metadatacenter.net/privkey.pem;
+      ssl_certificate     /etc/letsencrypt/live/auth.<HOSTNAME>/fullchain.pem;
+      ssl_certificate_key /etc/letsencrypt/live/auth.<HOSTNAME>/privkey.pem;
       ssl_protocols       TLSv1 TLSv1.1 TLSv1.2;
       ssl_ciphers         HIGH:!aNULL:!eNULL:!EXPORT:!DES:!MD5:!PSK:!RC4;
       location / {
@@ -107,15 +107,15 @@ _Note: The below content is included in the **http** block if the main configura
 
     server {
       listen              80;
-      server_name         schema.metadatacenter.net;
+      server_name         schema.<HOSTNAME>;
       return              301 https://$server_name$request_uri;
     }
 
     server {
       listen              443 ssl;
-      server_name         schema.metadatacenter.net;
-      ssl_certificate     /etc/letsencrypt/live/auth.metadatacenter.net/fullchain.pem;
-      ssl_certificate_key /etc/letsencrypt/live/auth.metadatacenter.net/privkey.pem;
+      server_name         schema.<HOSTNAME>;
+      ssl_certificate     /etc/letsencrypt/live/auth.<HOSTNAME>/fullchain.pem;
+      ssl_certificate_key /etc/letsencrypt/live/auth.<HOSTNAME>/privkey.pem;
       ssl_protocols       TLSv1 TLSv1.1 TLSv1.2;
       ssl_ciphers         HIGH:!aNULL:!eNULL:!EXPORT:!DES:!MD5:!PSK:!RC4;
       location / {
@@ -125,15 +125,15 @@ _Note: The below content is included in the **http** block if the main configura
 
     server {
       listen              80;
-      server_name         terminology.metadatacenter.net;
+      server_name         terminology.<HOSTNAME>;
       return              301 https://$server_name$request_uri;
     }
 
     server {
       listen              443 ssl;
       server_name         terminology.metadatacenter.net;
-      ssl_certificate     /etc/letsencrypt/live/auth.metadatacenter.net/fullchain.pem;
-      ssl_certificate_key /etc/letsencrypt/live/auth.metadatacenter.net/privkey.pem;
+      ssl_certificate     /etc/letsencrypt/live/auth.<HOSTNAME>/fullchain.pem;
+      ssl_certificate_key /etc/letsencrypt/live/auth.<HOSTNAME>/privkey.pem;
       ssl_protocols       TLSv1 TLSv1.1 TLSv1.2;
       ssl_ciphers         HIGH:!aNULL:!eNULL:!EXPORT:!DES:!MD5:!PSK:!RC4;
       location / {
@@ -143,15 +143,15 @@ _Note: The below content is included in the **http** block if the main configura
 
     server {
       listen              80;
-      server_name         user.metadatacenter.net;
+      server_name         user.<HOSTNAME>;
       return              301 https://$server_name$request_uri;
     }
 
     server {
       listen              443 ssl;
-      server_name         user.metadatacenter.net;
-      ssl_certificate     /etc/letsencrypt/live/auth.metadatacenter.net/fullchain.pem;
-      ssl_certificate_key /etc/letsencrypt/live/auth.metadatacenter.net/privkey.pem;
+      server_name         user.<HOSTNAME>
+      ssl_certificate     /etc/letsencrypt/live/auth.<HOSTNAME>/fullchain.pem;
+      ssl_certificate_key /etc/letsencrypt/live/auth.<HOSTNAME>/privkey.pem;
       ssl_protocols       TLSv1 TLSv1.1 TLSv1.2;
       ssl_ciphers         HIGH:!aNULL:!eNULL:!EXPORT:!DES:!MD5:!PSK:!RC4;
       location / {
@@ -161,15 +161,15 @@ _Note: The below content is included in the **http** block if the main configura
 
     server {
       listen              80;
-      server_name         valuerecommender.metadatacenter.net;
+      server_name         valuerecommender.<HOSTNAME>;
       return              301 https://$server_name$request_uri;
     }
 
     server {
       listen              443 ssl;
-      server_name         valuerecommender.metadatacenter.net;
-      ssl_certificate      /etc/letsencrypt/live/auth.metadatacenter.net/fullchain.pem;
-      ssl_certificate_key  /etc/letsencrypt/live/auth.metadatacenter.net/privkey.pem;
+      server_name         valuerecommender.<HOSTNAME>;
+      ssl_certificate      /etc/letsencrypt/live/auth.<HOSTNAME>/fullchain.pem;
+      ssl_certificate_key  /etc/letsencrypt/live/auth.<HOSTNAME>/privkey.pem;
       ssl_protocols       TLSv1 TLSv1.1 TLSv1.2;
       ssl_ciphers         HIGH:!aNULL:!eNULL:!EXPORT:!DES:!MD5:!PSK:!RC4;
       location / {
@@ -179,15 +179,15 @@ _Note: The below content is included in the **http** block if the main configura
 
     server {
       listen              80;
-      server_name         resource.metadatacenter.net;
+      server_name         resource.<HOSTNAME>;
       return              301 https://$server_name$request_uri;
     }
 
     server {
       listen              443 ssl;
-      server_name         resource.metadatacenter.net;
-      ssl_certificate      /etc/letsencrypt/live/auth.metadatacenter.net/fullchain.pem;
-      ssl_certificate_key  /etc/letsencrypt/live/auth.metadatacenter.net/privkey.pem;
+      server_name         resource.<HOSTNAME>;
+      ssl_certificate      /etc/letsencrypt/live/auth.<HOSTNAME>/fullchain.pem;
+      ssl_certificate_key  /etc/letsencrypt/live/auth.<HOSTNAME>/privkey.pem;
       ssl_protocols       TLSv1 TLSv1.1 TLSv1.2;
       ssl_ciphers         HIGH:!aNULL:!eNULL:!EXPORT:!DES:!MD5:!PSK:!RC4;
       location / {
@@ -197,15 +197,15 @@ _Note: The below content is included in the **http** block if the main configura
 
     server {
       listen              80;
-      server_name         folder.metadatacenter.net;
+      server_name         folder.<HOSTNAME>;
       return              301 https://$server_name$request_uri;
     }
 
     server {
       listen              443 ssl;
-      server_name         folder.metadatacenter.net;
-      ssl_certificate      /etc/letsencrypt/live/auth.metadatacenter.net/fullchain.pem;
-      ssl_certificate_key  /etc/letsencrypt/live/auth.metadatacenter.net/privkey.pem;
+      server_name         folder.<HOSTNAME>;
+      ssl_certificate      /etc/letsencrypt/live/auth.<HOSTNAME>/fullchain.pem;
+      ssl_certificate_key  /etc/letsencrypt/live/auth.<HOSTNAME>/privkey.pem;
       ssl_protocols       TLSv1 TLSv1.1 TLSv1.2;
       ssl_ciphers         HIGH:!aNULL:!eNULL:!EXPORT:!DES:!MD5:!PSK:!RC4;
       location / {
@@ -215,17 +215,17 @@ _Note: The below content is included in the **http** block if the main configura
 
     server {
       listen              80;
-      server_name         auth.metadatacenter.net;
+      server_name         auth.<HOSTNAME>;
       return              301 https://$server_name$request_uri;
     }
 
     server {
       listen              443 ssl;
-      server_name         auth.metadatacenter.net;
+      server_name         auth.<HOSTNAME>;
       ssl_protocols       TLSv1 TLSv1.1 TLSv1.2;
       ssl_ciphers         HIGH:!aNULL:!eNULL:!EXPORT:!DES:!MD5:!PSK:!RC4;
-      ssl_certificate     /etc/letsencrypt/live/auth.metadatacenter.net/fullchain.pem;
-      ssl_certificate_key /etc/letsencrypt/live/auth.metadatacenter.net/privkey.pem;
+      ssl_certificate     /etc/letsencrypt/live/auth.<HOSTNAME>/fullchain.pem;
+      ssl_certificate_key /etc/letsencrypt/live/auth.<HOSTNAME>/privkey.pem;
       location / {
           proxy_pass      https://cedar-backend-auth-https;
       }
@@ -233,8 +233,8 @@ _Note: The below content is included in the **http** block if the main configura
 
     server {
       listen              80;
-      server_name         cert.metadatacenter.net;
-      root                /srv/cedar/cedar-conf/static-content/dev02/cert.metadatacenter.net;
+      server_name         cert.<HOSTNAME>;
+      root                /srv/cedar/cedar-conf/static-content/dev01/cert.<HOSTNAME>;
       location / {
           index           index.html;
       }
