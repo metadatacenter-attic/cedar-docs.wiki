@@ -34,7 +34,7 @@ Then fill out the responses to the question as below:
     [Unknown]:  California
     What is the two-letter country code for this unit?
     [Unknown]:  US
-    Is CN=auth.metadatacenter.orgx, OU=BMIR, O=MED, L=Stanford, ST=California, C=US correct?
+    Is CN=auth.<HOSTNAME>, OU=BMIR, O=MED, L=Stanford, ST=California, C=US correct?
     [no]:  yes
 
 At the end, enter the same password again, or just press Enter.
