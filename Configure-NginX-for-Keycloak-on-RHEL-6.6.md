@@ -23,13 +23,13 @@ _Note: The below content is included in the **http** block of the main configura
 
     server {
       listen              80;
-      server_name         auth.XXX; # Replace XXX with the current host!!!
+      server_name         auth.<HOSTNAME>; # Replace <HOSTNAME> with the current host!!!
       location / {
           proxy_pass http://cedar-backend-auth-http;
       }
     }
 
-Replace the ```XXX``` in the ```server_name``` with the host, e.g., ```auth.metadatacenter.net```.
+Replace the ```<HOSTNAME>``` in the ```server_name``` with the host, e.g., ```auth.staging.metadatacenter.net```.
 
 Restart Nginx:
 
