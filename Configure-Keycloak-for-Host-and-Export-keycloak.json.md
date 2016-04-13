@@ -21,15 +21,16 @@ Select the ```Clients``` option on the left menu and click on ```cedar-angular-a
 
 
 Set ```Valid Redirect URIs``` to the ```cedar.<HOSTNAME>/*``` for HTTP and HTTPS, e.g.,
-http://cedar.staging.metadatacenter.net/*, https://cedar.staging.metadatacenter.net/*.
+
+    http://cedar.staging.metadatacenter.net/*
+    https://cedar.staging.metadatacenter.net/*.
 
 Similarly, set ```Web Origins``` to ```cedar.<HOSTNAME>``` for HTTP and HTTPS, e.g.,
-http://cedar.staging.metadatacenter.net, https://cedar.staging.metadatacenter.net.
+
+    http://cedar.staging.metadatacenter.net
+    https://cedar.staging.metadatacenter.net.
 
 The click on ```Save```.
-
-
-
 
 ###Export keycloak.json
 
