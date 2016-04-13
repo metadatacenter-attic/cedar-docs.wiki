@@ -34,12 +34,8 @@ The click on ```Save```.
 
 ###Export keycloak.json
 
-* In the left menu, on the top, choose CEDAR realm, if it is not already active.
-* Click _Clients_ in the left menu
-* Click _cedar-angular-app_ from the list
-* Click _Installation_ tab
-* Select _Keycloak OIDC keycloak.json_ from the dropdown
+Within the ```Clients``` area then select the ```Installation``` tab and select ```Keycloak OIDC keycloak.json``` from the dropdown.
 
-Copy the content of the text area, paste it into a file named _keycloak.json_ in _$CEDAR_HOME_:
+Copy the content of the text area, paste it into a file named ```keycloak.json``` in _$CEDAR_HOME_:
 
     vi $CEDAR_HOME/keycloak.json
