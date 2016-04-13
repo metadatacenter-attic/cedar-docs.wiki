@@ -231,16 +231,6 @@ _Note: The below content is included in the ```http``` block if the main configu
       }
     }
 
-    server {
-      listen              80;
-      server_name         cert.<HOSTNAME>;
-      root                /srv/cedar/cedar-conf/static-content/dev01/cert.<HOSTNAME>;
-      location / {
-          index           index.html;
-      }
-    }
-
-
 Restart Nginx:
 
     sudo service nginx restart
