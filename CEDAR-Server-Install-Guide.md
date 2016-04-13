@@ -87,8 +87,8 @@ If things are not happening as they should, please always check if all the confi
   1. [[Installing Let's Encrypt on RHEL 6.6|Installing Let's Encrypt on RHEL 6.6]]
   1. [[Configure Nginx on OS X|Configure NginX on OS X]]
   1. [[Configure Nginx on RHEL 6.6 with Let's Encrypt|Configure NginX on RHEL 6.6 with Let's Encrypt]]
-1. Export keycloak.json
-  1. [[Export keycloak.json|Export keycloak.json]]
+1. Generate keycloak.json
+  1. [[Generate keycloak.json|Configure Keycloak for Host and Export keycloak.json]]
 1. Install NodeJS, NPM, Gulp
   1. [[Setup NodeJS, NPM, Gulp on OS X|Setup NodeJS, NPM, Gulp on OS X]]
   1. [[Setup NodeJS, NPM, Gulp on RHEL 6.6|Setup NodeJS, NPM, Gulp on RHEL 6.6]]
