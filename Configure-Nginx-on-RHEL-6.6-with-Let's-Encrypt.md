@@ -1,5 +1,5 @@
 
-Edit the configuration file:
+Edit the Nginx configuration file:
 
     sudo vi /etc/nginx/conf.d/default.conf
 
