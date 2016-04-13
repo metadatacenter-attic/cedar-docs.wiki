@@ -3,7 +3,7 @@ Edit the Nginx configuration file:
 
     sudo vi /etc/nginx/conf.d/default.conf
 
-Add the below content before the existing ```server``` block. Replace ```<HOSTNAME>``` with the actual host name and ```<LETS_ENCRYPT_PAM_PATH>``` with the path to the host's PEM file (e.g., ```/etc/letsencrypt/live/staging.metadatacenter.net/```).
+Add the below content before the existing ```server``` block. Replace ```<HOSTNAME>``` with the actual host name and ```<LETS_ENCRYPT_PEM_PATH>``` with the path to the host's PEM file (e.g., ```/etc/letsencrypt/live/staging.metadatacenter.net/```).
 
 _Note: The below content is included in the ```http``` block if the main configuration file._
 
