@@ -149,7 +149,7 @@ _Note: The below content is included in the ```http``` block if the main configu
 
     server {
       listen              443 ssl;
-      server_name         user.<HOSTNAME>
+      server_name         user.<HOSTNAME>;
       ssl_certificate     <LETS_ENCRYPT_PEM_PATH>/fullchain.pem;
       ssl_certificate_key <LETS_ENCRYPT_PEM_PATH>/privkey.pem;
       ssl_protocols       TLSv1 TLSv1.1 TLSv1.2;
