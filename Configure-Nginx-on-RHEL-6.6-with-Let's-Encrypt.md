@@ -59,8 +59,8 @@ _Note: The below content is included in the ```http``` block if the main configu
     server {
       listen              443 ssl;
       server_name         cedar.<HOSTNAME>;
-      ssl_certificate      /etc/letsencrypt/live/auth.<HOSTNAME>/fullchain.pem;
-      ssl_certificate_key  /etc/letsencrypt/live/auth.<HOSTNAME>/privkey.pem;
+      ssl_certificate      <LETS_ENCRYPT_PEM_PATH>/fullchain.pem;
+      ssl_certificate_key  <LETS_ENCRYPT_PEM_PATH>/privkey.pem;
       ssl_protocols       TLSv1 TLSv1.1 TLSv1.2;
       ssl_ciphers         HIGH:!aNULL:!eNULL:!EXPORT:!DES:!MD5:!PSK:!RC4;
       location / {
@@ -78,8 +78,8 @@ _Note: The below content is included in the ```http``` block if the main configu
     server {
       listen              443 ssl;
       server_name         template.<HOSTNAME>;
-      ssl_certificate     /etc/letsencrypt/live/auth.<HOSTNAME>/fullchain.pem;
-      ssl_certificate_key /etc/letsencrypt/live/auth.<HOSTNAME>/privkey.pem;
+      ssl_certificate     <LETS_ENCRYPT_PEM_PATH>/fullchain.pem;
+      ssl_certificate_key <LETS_ENCRYPT_PEM_PATH>/privkey.pem;
       ssl_protocols       TLSv1 TLSv1.1 TLSv1.2;
       ssl_ciphers         HIGH:!aNULL:!eNULL:!EXPORT:!DES:!MD5:!PSK:!RC4;
       location / {
@@ -96,8 +96,8 @@ _Note: The below content is included in the ```http``` block if the main configu
     server {
       listen              443 ssl;
       server_name         repo.<HOSTNAME>;
-      ssl_certificate     /etc/letsencrypt/live/auth.<HOSTNAME>/fullchain.pem;
-      ssl_certificate_key /etc/letsencrypt/live/auth.<HOSTNAME>/privkey.pem;
+      ssl_certificate     <LETS_ENCRYPT_PEM_PATH>/fullchain.pem;
+      ssl_certificate_key <LETS_ENCRYPT_PEM_PATH>/privkey.pem;
       ssl_protocols       TLSv1 TLSv1.1 TLSv1.2;
       ssl_ciphers         HIGH:!aNULL:!eNULL:!EXPORT:!DES:!MD5:!PSK:!RC4;
       location / {
@@ -114,8 +114,8 @@ _Note: The below content is included in the ```http``` block if the main configu
     server {
       listen              443 ssl;
       server_name         schema.<HOSTNAME>;
-      ssl_certificate     /etc/letsencrypt/live/auth.<HOSTNAME>/fullchain.pem;
-      ssl_certificate_key /etc/letsencrypt/live/auth.<HOSTNAME>/privkey.pem;
+      ssl_certificate     <LETS_ENCRYPT_PEM_PATH>/fullchain.pem;
+      ssl_certificate_key <LETS_ENCRYPT_PEM_PATH>/privkey.pem;
       ssl_protocols       TLSv1 TLSv1.1 TLSv1.2;
       ssl_ciphers         HIGH:!aNULL:!eNULL:!EXPORT:!DES:!MD5:!PSK:!RC4;
       location / {
@@ -132,8 +132,8 @@ _Note: The below content is included in the ```http``` block if the main configu
     server {
       listen              443 ssl;
       server_name         terminology.<HOSTNAME>;
-      ssl_certificate     /etc/letsencrypt/live/auth.<HOSTNAME>/fullchain.pem;
-      ssl_certificate_key /etc/letsencrypt/live/auth.<HOSTNAME>/privkey.pem;
+      ssl_certificate     <LETS_ENCRYPT_PEM_PATH>/fullchain.pem;
+      ssl_certificate_key <LETS_ENCRYPT_PEM_PATH>/privkey.pem;
       ssl_protocols       TLSv1 TLSv1.1 TLSv1.2;
       ssl_ciphers         HIGH:!aNULL:!eNULL:!EXPORT:!DES:!MD5:!PSK:!RC4;
       location / {
@@ -150,8 +150,8 @@ _Note: The below content is included in the ```http``` block if the main configu
     server {
       listen              443 ssl;
       server_name         user.<HOSTNAME>
-      ssl_certificate     /etc/letsencrypt/live/auth.<HOSTNAME>/fullchain.pem;
-      ssl_certificate_key /etc/letsencrypt/live/auth.<HOSTNAME>/privkey.pem;
+      ssl_certificate     <LETS_ENCRYPT_PEM_PATH>/fullchain.pem;
+      ssl_certificate_key <LETS_ENCRYPT_PEM_PATH>/privkey.pem;
       ssl_protocols       TLSv1 TLSv1.1 TLSv1.2;
       ssl_ciphers         HIGH:!aNULL:!eNULL:!EXPORT:!DES:!MD5:!PSK:!RC4;
       location / {
@@ -168,8 +168,8 @@ _Note: The below content is included in the ```http``` block if the main configu
     server {
       listen              443 ssl;
       server_name         valuerecommender.<HOSTNAME>;
-      ssl_certificate      /etc/letsencrypt/live/auth.<HOSTNAME>/fullchain.pem;
-      ssl_certificate_key  /etc/letsencrypt/live/auth.<HOSTNAME>/privkey.pem;
+      ssl_certificate     <LETS_ENCRYPT_PEM_PATH>/fullchain.pem;
+      ssl_certificate_key <LETS_ENCRYPT_PEM_PATH>/privkey.pem;
       ssl_protocols       TLSv1 TLSv1.1 TLSv1.2;
       ssl_ciphers         HIGH:!aNULL:!eNULL:!EXPORT:!DES:!MD5:!PSK:!RC4;
       location / {
@@ -186,8 +186,8 @@ _Note: The below content is included in the ```http``` block if the main configu
     server {
       listen              443 ssl;
       server_name         resource.<HOSTNAME>;
-      ssl_certificate      /etc/letsencrypt/live/auth.<HOSTNAME>/fullchain.pem;
-      ssl_certificate_key  /etc/letsencrypt/live/auth.<HOSTNAME>/privkey.pem;
+      ssl_certificate     <LETS_ENCRYPT_PEM_PATH>/fullchain.pem;
+      ssl_certificate_key <LETS_ENCRYPT_PEM_PATH>/privkey.pem;
       ssl_protocols       TLSv1 TLSv1.1 TLSv1.2;
       ssl_ciphers         HIGH:!aNULL:!eNULL:!EXPORT:!DES:!MD5:!PSK:!RC4;
       location / {
@@ -204,8 +204,8 @@ _Note: The below content is included in the ```http``` block if the main configu
     server {
       listen              443 ssl;
       server_name         folder.<HOSTNAME>;
-      ssl_certificate      /etc/letsencrypt/live/auth.<HOSTNAME>/fullchain.pem;
-      ssl_certificate_key  /etc/letsencrypt/live/auth.<HOSTNAME>/privkey.pem;
+      ssl_certificate     <LETS_ENCRYPT_PEM_PATH>/fullchain.pem;
+      ssl_certificate_key <LETS_ENCRYPT_PEM_PATH>/privkey.pem;
       ssl_protocols       TLSv1 TLSv1.1 TLSv1.2;
       ssl_ciphers         HIGH:!aNULL:!eNULL:!EXPORT:!DES:!MD5:!PSK:!RC4;
       location / {
@@ -224,8 +224,8 @@ _Note: The below content is included in the ```http``` block if the main configu
       server_name         auth.<HOSTNAME>;
       ssl_protocols       TLSv1 TLSv1.1 TLSv1.2;
       ssl_ciphers         HIGH:!aNULL:!eNULL:!EXPORT:!DES:!MD5:!PSK:!RC4;
-      ssl_certificate     /etc/letsencrypt/live/auth.<HOSTNAME>/fullchain.pem;
-      ssl_certificate_key /etc/letsencrypt/live/auth.<HOSTNAME>/privkey.pem;
+      ssl_certificate     <LETS_ENCRYPT_PEM_PATH>/fullchain.pem;
+      ssl_certificate_key <LETS_ENCRYPT_PEM_PATH>/privkey.pem;
       location / {
           proxy_pass      https://cedar-backend-auth-https;
       }
