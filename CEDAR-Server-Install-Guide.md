@@ -108,7 +108,7 @@ If things are not happening as they should, please always check if all the confi
 1. iTerm2 + zsh + oh-my-zsh on OS X
   1. [[iTerm2 + zsh + oh-my-zsh on OS X|iTerm2 + zsh + oh-my-zsh on OS X]]
 
-1. Using a Self-Signed Certificate when Configuring Nginx
+1. Using a Self-Signed Certificate when Configuring Nginx on RHEL 6.6
   1. [[Introduction|Generate Self-Signed Certificate]] 
   1. Generate self-signed certificate for Nginx
     1. [[Introduction|Generate certificate for NginX]]
