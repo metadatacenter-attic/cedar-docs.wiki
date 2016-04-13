@@ -10,7 +10,7 @@ On RHEL 6.6 there are three main choices:
 * Buy a certificate from a Certification Authority
 * Use the a free certification service, for instance "Let's Encrypt'
 
-Currently we are using the "Let's Encrypt' service for our server.
+Currently we are using the Let's Encrypt service for our server.
 
 At the bottom of this guide we also include the documentation on how to create the self-signed certificate.
 
