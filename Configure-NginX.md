@@ -1,4 +1,4 @@
-In this step we will discard the configuration that we added previously, and will set up the Nginx to its final configuration.
+In this step we will discard the configuration that we added previously, and will set up the Nginx to its final SSL-based configuration.
 
 The final configuration will use a signed certificate to allow Nginx to respond on SSL port 443.
 
