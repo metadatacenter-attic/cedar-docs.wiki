@@ -2,7 +2,7 @@ In this step we will discard the configuration that we added previously, and wil
 
 The final configuration will use a signed certificate to allow Nginx to respond on SSL port 443.
 
-For OS X, in order to make things simple, we will use the pre-generated self-signed wildcard certificate for *.metadatacenter.orgx
+For OS X, in order to make things simple, we will use the pre-generated self-signed wildcard certificate for ```*.metadatacenter.orgx```.
 
 On RHEL 6.6 there are three main choices:
 
