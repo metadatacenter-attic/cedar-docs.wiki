@@ -4,9 +4,10 @@ Keycloak has a configuration information that needs to be accessible by any serv
 
 Access the Keycloak adminintration console on the ```auth``` sub-domain, e.g.,
 
-https://auth.metadatacenter.net
+    https://auth.metadatacenter.net
+    https://auth.staging.metadatacenter.net
 
-and log in as administrator.
+and log in as ```administrator```.
 
 ###Export keycloak.json
 
