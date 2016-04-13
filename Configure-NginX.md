@@ -6,9 +6,9 @@ For OS X, in order to make things simple, we will use the pre-generated self-sig
 
 On RHEL 6.6 there are three main choices:
 
-Generate the self-signed certificate for the server
-Buy a certificate from a Certification Authority
-Use the a free certification service, for instance "Let's Encrypt'
+* Generate the self-signed certificate for the server
+* Buy a certificate from a Certification Authority
+* Use the a free certification service, for instance "Let's Encrypt'
 
 Currently we are using the "Let's Encrypt' service for our server.
 
