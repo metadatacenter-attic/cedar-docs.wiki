@@ -12,6 +12,7 @@ For the CEDAR public test site this looks like the following:
     71.67.213.120   cedar.metadatacenter.net
     71.67.213.120   cert.metadatacenter.net
     71.67.213.120   repo.metadatacenter.net
+    71.67.213.120   folder.metadatacenter.net
     71.67.213.120   resource.metadatacenter.net
     71.67.213.120   schema.metadatacenter.net
     71.67.213.120   template.metadatacenter.net
@@ -25,6 +26,7 @@ For the ```staging.metadatacenter.net``` site it looks like this:
     171.67.213.112   cedar.staging.metadatacenter.net
     171.67.213.112   cert.staging.metadatacenter.net
     171.67.213.112   repo.staging.metadatacenter.net
+    171.67.213.112   folder.staging.metadatacenter.net
     171.67.213.112   resource.staging.metadatacenter.net
     171.67.213.112   schema.staging.metadatacenter.net
     171.67.213.112   template.staging.metadatacenter.net
