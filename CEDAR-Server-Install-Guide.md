@@ -82,7 +82,7 @@ If things are not happening as they should, please always check if all the confi
   1. [[Generate the certificate with keytool on RHEL 6.6|Generate the certificate with keytool on RHEL 6.6]]
   1. [[Configure HTTPS for Keycloak on OS X|Configure HTTPS for Keycloak on OS X]]
   1. [[Configure HTTPS for Keycloak on RHEL 6.6|Configure HTTPS for Keycloak on RHEL 6.6]]
-1. Configure NginX
+1. Configure NginX for SSL using a Signed Certificate
   1. [[Introduction|Configure NginX]]
   1. [[Configure NginX on OS X|Configure NginX on OS X]]
   1. [[Configure NginX on RHEL 6.6|Configure NginX on RHEL 6.6]]
