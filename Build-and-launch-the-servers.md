@@ -1,8 +1,10 @@
 ###Check the status of components
 
-    cedargstatus
+    cedargs
 
-All the repos should be up to date. If not, please pull them.
+All the repos should be up to date. If not, please pull them as follows:
+
+   cedargpull
 
 **Note:** please make sure, that you are on the **develop** branch with all your repositories, this is the default branch for all the repos.
 
