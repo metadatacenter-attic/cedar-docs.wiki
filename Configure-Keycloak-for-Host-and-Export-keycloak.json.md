@@ -36,6 +36,6 @@ The click on ```Save```.
 
 Within the ```Clients``` area then select the ```Installation``` tab and select ```Keycloak OIDC keycloak.json``` from the dropdown.
 
-Copy the content of the text area, paste it into a file named ```keycloak.json``` in _$CEDAR_HOME_:
+Copy the content of the text area, paste it into a file named ```keycloak.json``` in ```$CEDAR_HOME```:
 
     vi $CEDAR_HOME/keycloak.json
