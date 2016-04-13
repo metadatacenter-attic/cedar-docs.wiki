@@ -16,7 +16,7 @@ At the bottom of this guide we also include the documentation on how to create t
 
 So as a first step, please remove the previously added block from the Nginx configuration file.
 
-Delete the following content added in the previous step (Configure Nginx for Keycloak on OS X):
+Delete the following content added in the previous step (Configure Nginx for Keycloak):
 
     proxy_http_version 1.1; # this is essential for chunked responses to work
     proxy_buffering    off;
