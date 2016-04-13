@@ -31,7 +31,7 @@ Delete the following content added in the previous step (Configure Nginx for Key
 
     server {
       listen              80;
-      server_name         auth.XXX;
+      server_name         auth.<HOSTNAME>;
       location / {
           proxy_pass http://cedar-backend-auth-http;
       }
