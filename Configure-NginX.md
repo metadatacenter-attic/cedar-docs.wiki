@@ -1,6 +1,6 @@
 In this step we will discard the configuration that we added previously, and will set up the Nginx to its final configuration.
 
-The final configuration will use a signed certificate to allow Nginx to respond on SSL port xxx.
+The final configuration will use a signed certificate to allow Nginx to respond on SSL port 443.
 
 For OS X, in order to make things simple, we will use the pre-generated self-signed wildcard certificate for *.metadatacenter.orgx
 
