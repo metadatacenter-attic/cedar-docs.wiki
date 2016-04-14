@@ -17,14 +17,16 @@ Add the following lines:
     #CEDAR hostname
     export CEDAR_HOST=metadatacenter.net
     #CEDAR BioPortal API Key
-    export CEDAR_BIOPORTAL_API_KEY="<<Get key from CEDAR key/password stash>>"
+    export CEDAR_BIOPORTAL_API_KEY="<CEDAR_BIOPORTAL_API_KEY>"
     #CEDAR Google Analytics Key
-    export CEDAR_ANALYTICS_KEY="!!! your Google Analytics Key here !!!"
+    export CEDAR_ANALYTICS_KEY="<CEDAR_ANALYTICS_KEY>"
 
     #Include CEDAR aliases
     source $CEDAR_HOME/cedar-util/bin/profile_include.sh
 
 The CEDAR base directory can be any of your choice, but make sure you create the given directory and that you have full access to.
+
+Replace ```<CEDAR_BIOPORTAL_API_KEY>``` and ```<CEDAR_ANALYTICS_KEY>``` with the keys in the CEDAR password and key stash.
 
 If you want to have this variable in the current session, load the file:
 
