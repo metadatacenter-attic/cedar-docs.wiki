@@ -18,6 +18,8 @@ Add the following lines:
     export CEDAR_HOST=metadatacenter.net
     #CEDAR BioPortal API Key
     export CEDAR_BIOPORTAL_API_KEY="<<Get key from CEDAR key/password stash>>"
+    #CEDAR Google Analytics Key
+    export CEDAR_ANALYTICS_KEY="!!! your Google Analytics Key here !!!"
 
     #Include CEDAR aliases
     source $CEDAR_HOME/cedar-util/bin/profile_include.sh
