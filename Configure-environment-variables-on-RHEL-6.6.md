@@ -20,13 +20,19 @@ Add the following lines:
     export CEDAR_BIOPORTAL_API_KEY="<CEDAR_BIOPORTAL_API_KEY>"
     #CEDAR Google Analytics Key
     export CEDAR_ANALYTICS_KEY="<CEDAR_ANALYTICS_KEY>"
+    #CEDAR Neo4J Transaction REST API URL
+    export CEDAR_NEO4J_TRANSACTION_URL="<CEDAR_NEO4J_TRANSACTION_URL>"
+    #CEDAR Auth String for Neo4J
+    export CEDAR_NEO4J_AUTH_STRING="<CEDAR_NEO4J_AUTH_STRING>"
+    #CEDAR Admin user UUID
+    export CEDAR_ADMIN_USER_UUID="<CEDAR_ADMIN_USER_UUID>"
 
     #Include CEDAR aliases
     source $CEDAR_HOME/cedar-util/bin/profile_include.sh
 
 The CEDAR base directory can be any of your choice, but make sure you create the given directory and that you have full access to.
 
-Replace ```<CEDAR_BIOPORTAL_API_KEY>``` and ```<CEDAR_ANALYTICS_KEY>``` with the keys in the CEDAR password and key stash.
+For the explanation of the values that need to be replaced, please see the OS X version of this page.
 
 If you want to have this variable in the current session, load the file:
 
