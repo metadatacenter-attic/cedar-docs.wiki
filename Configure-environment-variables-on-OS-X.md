@@ -33,6 +33,12 @@ Add the following lines:
 
 The CEDAR base directory can be any of your choice, but make sure you create the given directory and that you have full access to.
 
+**CEDAR_ANALYTICS_KEY** - if you want to disable the inclusion of the tracking code, set this value to the *false* literal
+
+**CEDAR_NEO4J_TRANSACTION_URL** - this probably has the following form: http://localhost:7474/db/data/transaction/commit
+
+**CEDAR_NEO4J_AUTH_STRING** - this value can be easily found on the neo4j browser interface. It has the following form: *"Basic bbaassee6644"* where *bbaassee6644* is the base64 encoded version of the *username:password* string
+
 If you want to have this variable in the current session, load the file:
 
     source ~/.bash_profile
