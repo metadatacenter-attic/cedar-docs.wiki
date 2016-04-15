@@ -25,6 +25,11 @@ Copy keycloak.json file into template server
 
     cp $CEDAR_HOME/keycloak.json $CEDAR_HOME/cedar-resource-server/cedar-resource-server-play/conf/.
 
+###Configure the folder server
+Copy keycloak.json file into folder server
+
+    cp $CEDAR_HOME/keycloak.json $CEDAR_HOME/cedar-folder-server/cedar-folder-server-play/conf/.
+
 ###Build the whole project
 
     goparent
