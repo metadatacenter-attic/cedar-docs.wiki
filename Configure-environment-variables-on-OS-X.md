@@ -39,6 +39,8 @@ The CEDAR base directory can be any of your choice, but make sure you create the
 
 **CEDAR_NEO4J_AUTH_STRING** - this value can be easily found on the neo4j browser interface. It has the following form: *"Basic bbaassee6644"* where *bbaassee6644* is the base64 encoded version of the *username:password* string
 
+**CEDAR_ADMIN_USER_UUID** - it is the Keycloak internal id of the CEDAR realm admin user. This is not the same as the global Keycloak admin user. You should create this user after you set up the CEDAR Keycloak realm
+
 If you want to have this variable in the current session, load the file:
 
     source ~/.bash_profile
