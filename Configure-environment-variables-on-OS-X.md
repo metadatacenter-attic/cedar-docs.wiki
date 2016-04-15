@@ -21,6 +21,12 @@ Add the following lines:
     export CEDAR_BIOPORTAL_API_KEY="!!! your API Key here !!!"
     #CEDAR Google Analytics Key
     export CEDAR_ANALYTICS_KEY="!!! your Google Analytics Key here !!!"
+    #CEDAR Neo4J Transaction REST API URL
+    export CEDAR_NEO4J_TRANSACTION_URL="!!! your neo4j Transaction API REST URL here !!!"
+    #CEDAR Auth String for Neo4J
+    export CEDAR_NEO4J_AUTH_STRING="!!! your neo4j Transaction API REST Authorization string here !!!"
+    #CEDAR Admin user UUID
+    export CEDAR_ADMIN_USER_UUID="!!! your CEDAR realm Admin user's ID from Keycloak !!!"
 
     #Include CEDAR aliases
     source $CEDAR_HOME/cedar-util/bin/profile_include.sh
