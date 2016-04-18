@@ -48,9 +48,11 @@ Interleave the following content with the existing one:
 Accept the preset values by pressing Enter. Fill out the following values:
 
     Common Name (e.g. server FQDN or YOUR name) []:<HOSTNAME>
-    Email Address []:metadatacenter@gmail.com
+    Email Address []:<EMAIL>
 
-Replace ```<HOSTNAME>``` with the host name.
+Replace ```<HOSTNAME>``` with the host name, for instance ```metadatacenter.net```
+
+Replace ```EMAIL``` with your email address, for instance ```metadatacenter@gmail.com```
 
 A file called ```ca.crt``` then will be generated.
 
