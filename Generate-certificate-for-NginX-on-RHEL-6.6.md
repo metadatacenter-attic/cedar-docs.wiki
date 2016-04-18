@@ -31,7 +31,6 @@ Interleave the following content with the existing one:
     [ CA_default ]
 	dir             = $CEDAR_HOME/CEDAR_CA
 	default_days    = 3650
-        default_crl_days= 3650
 	default_md      = sha256
 
 	[ req_distinguished_name ]
@@ -44,7 +43,7 @@ Interleave the following content with the existing one:
 
 ###Create self-signed root certificate
 
-    openssl req -new -x509 -key ca.key -out ca.crt -config ./openssl.cnf
+    openssl req -new -x509 -days 3650 -key ca.key -out ca.crt -config ./openssl.cnf
 
 Accept the preset values by pressing Enter. Fill out the following values:
 
