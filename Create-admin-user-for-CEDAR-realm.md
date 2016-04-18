@@ -33,4 +33,6 @@ Replace the value between the quotes on this line
 
     export CEDAR_ADMIN_USER_UUID="<CEDAR_ADMIN_USER_UUID>"
 
-with the ID of the admin user
+with the ID of the admin user. The line should look something like this:
+
+    export CEDAR_ADMIN_USER_UUID="ab2a9696-291f-4705-b5e6-6c262266c506"
