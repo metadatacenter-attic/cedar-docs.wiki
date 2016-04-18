@@ -1,3 +1,12 @@
+###Introduction###
+
+CEDAR stores provenance information for all resources that it manages. There are some resources, that should be already present in an "empty" system. These include:
+
+* The ```/``` (root) folder of the system
+* The ```/Users``` folder of the system
+
+We want this resources to have provenance information, but we don't want to tie them to real users, so this is why we need a realm-level admin user. This user will own the "bootstrap" resources.
+
 ###Create admin user for CEDAR realm###
 We created a global Keycloak admin user at one of the previous steps.
 
@@ -25,4 +34,3 @@ Replace the value between the quotes on this line
    export CEDAR_ADMIN_USER_UUID="<CEDAR_ADMIN_USER_UUID>"
 
 with the ID of the admin user
-
