@@ -39,11 +39,11 @@ Replace the ```<ABC>``` values based on the below explanation:
 
 **CEDAR_ANALYTICS_KEY** - if you want to disable the inclusion of the tracking code, set this value to the *false* literal
 
-**CEDAR_NEO4J_TRANSACTION_URL** - this probably has the following form: http://localhost:7474/db/data/transaction/commit
+**CEDAR_NEO4J_TRANSACTION_URL** - this probably has the following form: http://localhost:7474/db/data/transaction/commit . For explanation on how to get the data, please read below.
 
-**CEDAR_NEO4J_AUTH_STRING** - this value can be easily found on the neo4j browser interface. It has the following form: *"Basic bbaassee6644"* where *bbaassee6644* is the base64 encoded version of the *username:password* string
+**CEDAR_NEO4J_AUTH_STRING** - this value can be easily found on the neo4j browser interface. It has the following form: *"Basic bbaassee6644"* where *bbaassee6644* is the base64 encoded version of the *username:password* string . For explanation on how to get the data, please read below.
 
-**CEDAR_ADMIN_USER_UUID** - it is the Keycloak internal id (UUID) of the CEDAR realm admin user. This is not the same as the global Keycloak admin user. You should create this user after you set up the CEDAR Keycloak realm
+**CEDAR_ADMIN_USER_UUID** - it is the Keycloak internal id (UUID) of the CEDAR realm admin user. This is not the same as the global Keycloak admin user. You should create this user after you set up the CEDAR Keycloak realm. For explanation on how to get the data, please read below.
 
 ###Getting the neo4j related data###
 Follow the above steps:
