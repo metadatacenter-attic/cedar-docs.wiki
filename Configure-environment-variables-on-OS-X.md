@@ -45,6 +45,14 @@ Replace the ```<ABC>``` values based on the below explanation:
 
 **CEDAR_ADMIN_USER_UUID** - it is the Keycloak internal id (UUID) of the CEDAR realm admin user. This is not the same as the global Keycloak admin user. You should create this user after you set up the CEDAR Keycloak realm
 
+###Getting the neo4j related data###
+Follow the above steps:
+* Open neo4j browser application. It should run on: http://localhost:7474/browser/
+* On the top of the page you will see a command prompt, with a blinking cursor. Type ```a``` there, and press the "Play" sign on the right of that row
+* An error will be presented, click on the ```<code>``` vertical tab on the left
+* Under ```Request``` you will see the ```Authorization``` string. Use this one in your environment
+* Under ```Request``` you will see the ```Location``` string. Use this as the transaction API URL, but replace the last number (the transaction id) with the string ```commit```
+
 If you want to have this variable in the current session, load the file:
 
     source ~/.bash_profile
