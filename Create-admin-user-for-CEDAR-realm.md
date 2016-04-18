@@ -7,7 +7,7 @@ Start Keycloak if it is now running:
     
     startkk
 
-*Access it through your browser: http://auth.metadatacenter.orgx or http://auth.metadatacenter.net
+* Access it through your browser: http://auth.metadatacenter.orgx or http://auth.metadatacenter.net
 * Log in to the Administration Console with the Admin user
 * Select CEDAR realm from the left menu
 * Click on "Users" in the left menu
