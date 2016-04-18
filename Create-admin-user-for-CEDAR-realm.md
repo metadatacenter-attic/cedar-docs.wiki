@@ -5,7 +5,7 @@ CEDAR stores provenance information for all resources that it manages. There are
 * The ```/``` (root) folder of the system
 * The ```/Users``` folder of the system
 
-We want this resources to have provenance information, but we don't want to tie them to real users, so this is why we need a realm-level admin user. This user will own the "bootstrap" resources.
+We want theses resources to have provenance information, but we don't want to tie them to real users, so this is why we need a realm-level admin user. This user will own the "bootstrap" resources.
 
 ###Create admin user for CEDAR realm###
 We created a global Keycloak admin user at one of the previous steps.
