@@ -31,6 +31,7 @@ Interleave the following content with the existing one:
     [ CA_default ]
 	dir             = $CEDAR_HOME/CEDAR_CA
 	default_days    = 3650
+        default_crl_days= 3650
 	default_md      = sha256
 
 	[ req_distinguished_name ]
