@@ -7,22 +7,14 @@ Start Keycloak if it is now running:
     
     startkk
 
-Access it through your browser:
-http://auth.metadatacenter.orgx
-
-Log in to the Administration Console with the Admin user
-
-Select CEDAR realm from the left menu
-
-Click on "Users" in the left menu
-
-Click "View all users"
-
-Click "Add user"
-
-Create a user with the ```cedar-admin``` as username. Fill out the other fields.
-
-Save the user
+*Access it through your browser: http://auth.metadatacenter.orgx or http://auth.metadatacenter.net
+* Log in to the Administration Console with the Admin user
+* Select CEDAR realm from the left menu
+* Click on "Users" in the left menu
+* Click "View all users"
+* Click "Add user"
+* Create a user with the ```cedar-admin``` as username. Fill out the other fields.
+* Save the user
 
 Take the value of ```ID``` field. That will be the "Keycloak Cedar realm admin user internal ID" that you will need to put into your ```.bash_profile``` file:
 
