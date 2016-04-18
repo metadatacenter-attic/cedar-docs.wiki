@@ -25,7 +25,7 @@ Start Keycloak if it is not running:
 * Create a user with the ```cedar-admin``` as username. Fill out the other fields.
 * Save the user
 
-Take the value of ```ID``` field. That will be the "Keycloak Cedar realm admin user internal ID" that you will need to put into your ```.bash_profile``` file:
+Take the value of ```ID``` field. This will be the "Keycloak Cedar realm admin user internal ID" that you will need to put into your ```.bash_profile``` file:
 
     vi ~/.bash_profile
 
