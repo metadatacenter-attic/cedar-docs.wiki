@@ -31,6 +31,6 @@ Take the value of ```ID``` field. This will be the "Keycloak Cedar realm admin u
 
 Replace the value between the quotes on this line
 
-   export CEDAR_ADMIN_USER_UUID="<CEDAR_ADMIN_USER_UUID>"
+    export CEDAR_ADMIN_USER_UUID="<CEDAR_ADMIN_USER_UUID>"
 
 with the ID of the admin user
