@@ -12,7 +12,7 @@ We created a global Keycloak admin user at one of the previous steps.
 
 We will need a CEDAR realm admin user for administrative purposes. In order to create this, follow the below steps:
 
-Start Keycloak if it is now running:
+Start Keycloak if it is not running:
     
     startkk
 
