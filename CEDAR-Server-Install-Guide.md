@@ -55,8 +55,8 @@ If things are not happening as they should, please always check if all the confi
   1. [[Install MongoDB on OS X|Install MongoDB on OS X]]
   1. [[Install MongoDB on RHEL 6.6|Install MongoDB on RHEL 6.6]]
 1. Install Elasticsearch
-  1. [[Install Elasticsearch on OS X|Install Elasticsearch on OS X]]
-  1. [[Install Elasticsearch on RHEL 6.6|Install Elasticsearch on RHEL 6.6]]
+  1. [[Install and Configure Elasticsearch on OS X|Install and Configure Elasticsearch on OS X]]
+  1. [[Install and Configure Elasticsearch on RHEL 6.6|Install and Configure Elasticsearch on RHEL 6.6]]
 1. Install Nginx
   1. [[Introduction|Install Nginx]]
   1. [[Install Nginx on OS X|Install Nginx on OS X]]
