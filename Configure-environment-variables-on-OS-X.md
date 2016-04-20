@@ -51,7 +51,7 @@ Follow the above steps:
 * On the top of the page you will see a command prompt, with a blinking cursor. Type ```a``` there, and press the "Play" sign on the right of that row
 * An error will be presented, click on the ```<code>``` vertical tab on the left
 * Under ```Request``` you will see the ```Authorization``` string. Use this one in your environment
-* Under ```Request``` you will see the ```Location``` string. Use this as the transaction API URL, but replace the last number (the transaction id) with the string ```commit```
+* Under ```Response``` you will see the ```Location``` string. Use this as the transaction API URL, but replace the last number (the transaction id) with the string ```commit```
 
 If you want to have this variable in the current session, load the file:
 
