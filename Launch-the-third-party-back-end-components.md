@@ -2,6 +2,8 @@ Start the following services (if they are not already running) in separate termi
 
     mongod
 
+    elasticsearch
+
     startnginx
 
     startkk
