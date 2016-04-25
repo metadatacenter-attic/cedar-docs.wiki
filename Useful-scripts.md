@@ -1,9 +1,14 @@
-###cedargs
-    cedargs
+###cedargstatus
+    cedargstatus
 
 It is an alias to a script, a shortcut for CEDAR Git Status
 
 It will check the status of all the CEDAR repos.
+
+###cedargpull
+    cedargpull
+
+It will pull all the CEDAR repos from git.
 
 ###cedarss
     cedarss
