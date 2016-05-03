@@ -18,9 +18,46 @@ Start Elasticsearch:
 
 ### Configure Elasticsearch 
 
-Configure Elasticsearch to be used by the [Value Recommender Server](https://github.com/metadatacenter/cedar-valuerecommender-server):
+#### Cedar Search (cedar-search index)
 
-Use curl to define a custom analyzer and apply it using a dynamic template. The default tokenizer used by Elasticsearch splits each string into individual words, but that default behavior is not appropriate for our value recommendation functionality. We need that the system recommends full values (e.g. "Longitudinal Study") instead of splitting them into individual words (e.g. "Longitudinal", "Study"). We use the keyword tokenizer to output exactly the same string as it received, without any tokenization. The lowercase filter normalizes the text to lower case. We also use a dynamic template to apply our custom analyzer to all fields.
+Use curl to create the cedar-search index and set the info.@id field as not analyzed:
+
+```
+$ curl -XPUT 'http://localhost:9200/cedar-search' -d '
+{
+  "mappings": {
+    "resources": {
+      "properties": {
+        "info": {
+          "properties": {
+            "@id": {
+              "type": "string",
+              "index": "not_analyzed"
+            }
+          }
+        }
+      }
+    }
+  }
+}
+```
+
+**Configuration to work with the cedar-search index:**
+* Cluster: elasticsearch_cedar
+* Index: cedar-search
+* Type: resources
+
+**Some useful queries:**
+
+Show all resources: `GET cedar-search/resources/_search`
+
+Show mappings: `GET cedar-search/_mapping/resources`
+
+#### Value Recommender (cedar index)
+
+More info about the Value Recommender Server [here](https://github.com/metadatacenter/cedar-valuerecommender-server).
+
+We will use curl to define a custom analyzer and apply it using a dynamic template. The default tokenizer used by Elasticsearch splits each string into individual words, but that default behavior is not appropriate for our value recommendation functionality. We need that the system recommends full values (e.g. "Longitudinal Study") instead of splitting them into individual words (e.g. "Longitudinal", "Study"). We use the keyword tokenizer to output exactly the same string as it received, without any tokenization. The lowercase filter normalizes the text to lower case. We also use a dynamic template to apply our custom analyzer to all fields.
 
 ```
 $ curl -XPUT 'http://localhost:9200/cedar' -d '
@@ -54,16 +91,14 @@ $ curl -XPUT 'http://localhost:9200/cedar' -d '
     }
   }
 }
-'
 ```
 
-I you need to index some template instances to be used by the Value Recommender Server, use the following cluster, index and type:
-
+**Configuration to work with the cedar index:**
 * Cluster: elasticsearch_cedar
 * Index: cedar
 * Type: template_instances
 
-### Some useful queries:
+**Some useful queries:**
 
 Cluster health: `GET _cluster/health`
 
@@ -75,4 +110,4 @@ Get all documents in a given index, of a particular type: `GET {cluster_name}/{i
 Example: `GET cedar/template_instances/_search`
     
 Delete an index: `DELETE {index_name}` 
-Example: `DELETE cedar`
+Example: `DELETE cedar` 
