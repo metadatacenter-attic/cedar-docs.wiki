@@ -20,28 +20,6 @@ Start Elasticsearch:
 
 #### Cedar Search (cedar-search index)
 
-Use curl to create the cedar-search index and set the info.@id field as not analyzed:
-
-```
-$ curl -XPUT 'http://localhost:9200/cedar-search' -d '
-{
-  "mappings": {
-    "resources": {
-      "properties": {
-        "info": {
-          "properties": {
-            "@id": {
-              "type": "string",
-              "index": "not_analyzed"
-            }
-          }
-        }
-      }
-    }
-  }
-}
-```
-
 **Configuration to work with the cedar-search index:**
 * Cluster: elasticsearch_cedar
 * Index: cedar-search
