@@ -25,28 +25,6 @@ You can access to Sense using your browser: http://localhost:5601/app/sense.
 
 #### Cedar Search (cedar-search index)
 
-Use Sense to create the cedar-search index and set the info.@id field as not analyzed:
-
-```
-PUT /cedar-search
-{
-  "mappings": {
-    "resources": {
-      "properties": {
-        "info": {
-          "properties": {
-            "@id": {
-              "type": "string",
-              "index": "not_analyzed"
-            }
-          }
-        }
-      }
-    }
-  }
-}
-```
-
 **Configuration to work with the cedar-search index:**
 * Cluster: elasticsearch_cedar
 * Index: cedar-search
