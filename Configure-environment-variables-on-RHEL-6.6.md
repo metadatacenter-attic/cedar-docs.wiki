@@ -26,6 +26,8 @@ Add the following lines:
     export CEDAR_NEO4J_AUTH_STRING="<CEDAR_NEO4J_AUTH_STRING>"
     #CEDAR Admin user UUID
     export CEDAR_ADMIN_USER_UUID="<CEDAR_ADMIN_USER_UUID>"
+    #CEDAR Admin user Password
+    export CEDAR_ADMIN_USER_PASSWORD="<CEDAR_ADMIN_USER_PASSWORD>"
 
     #Include CEDAR aliases
     source $CEDAR_HOME/cedar-util/bin/profile_include.sh
