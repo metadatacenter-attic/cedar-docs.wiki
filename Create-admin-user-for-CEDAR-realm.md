@@ -29,6 +29,8 @@ Start Keycloak if it is not running:
 ** Last Name: Admin
 * Save the user
 
+###Update .bash_profile with domain admin user UUID###
+
 Take the value of ```ID``` field. This will be the "Keycloak Cedar realm admin user internal ID" that you will need to put into your ```.bash_profile``` file:
 
     vi ~/.bash_profile
@@ -40,6 +42,8 @@ Replace the value between the quotes on this line
 with the ID of the admin user. The line should look something like this:
 
     export CEDAR_ADMIN_USER_UUID="ab2a9696-291f-4705-b5e6-6c262266c506"
+
+###Update .bash_profile with domain admin user password###
 
 Also enter the cedar-admin user passsword into the ```.bash_profile``` file. Replace 
 
