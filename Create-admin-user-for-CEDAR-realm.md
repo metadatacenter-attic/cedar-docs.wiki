@@ -4,6 +4,7 @@ CEDAR stores provenance information for all resources that it manages. There are
 
 * The ```/``` (root) folder of the system
 * The ```/Users``` folder of the system
+* The ```/Lost+Found``` folder of the system
 
 We want theses resources to have provenance information, but we don't want to tie them to real users. The realm-level admin user will own these "bootstrap" resources.
 
