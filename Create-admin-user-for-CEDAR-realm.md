@@ -23,7 +23,10 @@ Start Keycloak if it is not running:
 * Click on "Users" in the left menu
 * Click "View all users"
 * Click "Add user"
-* Create a user with the ```cedar-admin``` as username. Fill out the other fields.
+* Create a user with the ```cedar-admin``` as username. Fill out the other fields as follows:
+** Email: a real email address that you have access to
+** First Name: CEDAR
+** Last Name: Admin
 * Save the user
 
 Take the value of ```ID``` field. This will be the "Keycloak Cedar realm admin user internal ID" that you will need to put into your ```.bash_profile``` file:
@@ -37,3 +40,11 @@ Replace the value between the quotes on this line
 with the ID of the admin user. The line should look something like this:
 
     export CEDAR_ADMIN_USER_UUID="ab2a9696-291f-4705-b5e6-6c262266c506"
+
+Also enter the cedar-admin user passsword into the ```.bash_profile``` file. Replace 
+
+    export CEDAR_ADMIN_USER_PASSWORD="<CEDAR_ADMIN_USER_PASSWORD>"
+
+with the real password in plain text:
+
+    export CEDAR_ADMIN_USER_PASSWORD="RealPasswordHere"
