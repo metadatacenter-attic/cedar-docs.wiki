@@ -29,6 +29,19 @@ Start Keycloak if it is not running:
 ** Last Name: Admin
 * Save the user
 
+###Set up roles for CEDAR admin user###
+We will need to add the ```view-users``` role to the ```cedar-admin``` user to allow the access of profiles.
+
+* Select CEDAR realm from the left menu
+* Click on "Users" in the left menu
+* Click "View all users"
+* Select the "cedar-admin" user
+* Click on "Role-Mappings" tab
+* From the "Client Roles" dropdown pick ```realm-management```
+* Add ```view-clients``` role to the user
+
+
+
 ###Update .bash_profile with domain admin user UUID###
 
 Take the value of ```ID``` field. This will be the "Keycloak Cedar realm admin user internal ID" that you will need to put into your ```.bash_profile``` file:
