@@ -12,13 +12,14 @@
 * [Basecamp](https://basecamp.com/1771528/projects/9018044). Used for communication with MJD Interactive
 
 ## Git
-* [CEDAR Git Workflow](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-Git-workflow) The CEDAR development team uses the Git-Flow model 
 * [Metadatacenter Developer Documentation](http://metadatacenter.github.io/) Main GitHub entry point for developer documentation
 * GitHub repositories
  * [cedar-docs](https://github.com/metadatacenter/cedar-docs): Configuration and development-related documents.
  * [cedar-template-editor](https://github.com/metadatacenter/cedar-template-editor): A Web application for creating and filling in Metadata Templates
  * [cedar-template-server](https://github.com/metadatacenter/cedar-template-server): CEDAR server to manage Metadata Templates, Metadata Template Elements, and Metadata Template Instances
  * [cedar-conf](https://github.com/metadatacenter/cedar-conf): Private configuration files for CEDAR projects
+* [CEDAR Git Workflow](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-Git-workflow) The CEDAR development team uses the Git-Flow model 
+* [Agile task board](https://waffle.io/metadatacenter/cedar-project), _Waffle_, synced with GitHub issues
 
 ## JSON Schema and JSON-LD
 
