@@ -1,6 +1,6 @@
 ###Introduction
 
-The application is composed from several small services. All services need to be installed, configured, and run separately.
+The application is composed from several micro services. All services need to be installed, configured, and run separately.
 
 The process is similar for all Unix-based operating systems, with small differences. In this guide we will present the steps for Mac OS X and for Red Hat Enterprise Linux 6.6. In case of other Unix-based systems, the steps should be similar.
 
