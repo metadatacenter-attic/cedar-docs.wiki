@@ -104,6 +104,7 @@ If things are not happening as they should, please always check if all the confi
   1. [[Build and launch the servers|Build and launch the servers]]
 1. Build and launch the front end
   1. [[Configure and launch the front end|Configure and launch the front end]]
+  1. [[Testing the front end|Testing the front end]]
 1. Launch every component
   1. [[Launch every component|Launch every component]]
   1. [[Stop every component|Stop every component]]
