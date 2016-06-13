@@ -30,7 +30,7 @@ Start Keycloak if it is not running:
 * Save the user
 
 ###Set up roles for CEDAR admin user###
-We will need to add the ```view-users``` role to the ```cedar-admin``` user to allow the access of profiles.
+We will need to add the ```view-users```, ```view-profile``` and ```manage-account``` role to the ```cedar-admin``` user to allow the access of profiles.
 
 * Select CEDAR realm from the left menu
 * Click on "Users" in the left menu
@@ -38,7 +38,9 @@ We will need to add the ```view-users``` role to the ```cedar-admin``` user to a
 * Select the "cedar-admin" user
 * Click on "Role-Mappings" tab
 * From the "Client Roles" dropdown pick ```realm-management```
-* Add ```view-clients``` role to the user
+* Add ```view-users``` role to the user
+* From the "Client Roles" dropdown pick ```account```
+* Add ```view-profile``` and ```manage-account``` roles to the user
 
 
 
