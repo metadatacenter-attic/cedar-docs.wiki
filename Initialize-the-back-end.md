@@ -1,4 +1,4 @@
-===Cedar Admin Tool commands===
+##Cedar Admin Tool commands##
 
 You should run these commands to initialize the back end
 
