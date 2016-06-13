@@ -22,7 +22,7 @@ The following commands can be used to start each service:
     startvaluerecommender
 
 
-Terminology service will load ontology data in the background, and logging information to your console. If you press enter, you get your prompt back, but probably you will need a new terminal window for the following operations.  If you get the error 'Server already started ("RUNNING_PID" file found)', then first delete the RUNNING_PID and start again.  It can probably be found in the <repo>-server-play directory.
+Terminology service will load ontology data in the background, and logging information to your console. If you press enter, you get your prompt back, but probably you will need a new terminal window for the following operations.  If you get the error 'Server already started ("RUNNING_PID" file found)', then first delete the ```RUNNING_PID``` and start again.  It can probably be found in the ```<repo>-server-play``` directory.
 
 ###Verify each component
 From the browser, open these pages:
@@ -43,4 +43,4 @@ http://user.metadatacenter.orgx or http://user.metadatacenter.net
 
 http://valuerecommender.metadatacenter.orgx or http://valuerecommender.metadatacenter.net
 
-Alternatively, type in the command cedarss to get a summary of the server status.
+Alternatively, type in the command ```cedarss``` to get a summary of the server status.
