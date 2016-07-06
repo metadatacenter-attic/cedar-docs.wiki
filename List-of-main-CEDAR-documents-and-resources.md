@@ -1,11 +1,12 @@
 ## Documents
-* [CEDAR Project Proposal](http://metadatacenter.org/tools-training/outreach/cedar-proposal-text) 
 * [CEDAR Template Model](https://docs.google.com/document/d/1RBKJelye1-uaXCLgWlI1NFs3Ga8igUVzOeTNqDuTPNE/edit?usp=sharing). Model designed to represent CEDAR metadata templates and their instances
 * [CEDAR Investigation (Immport-ISA) model](https://github.com/metadatacenter/cedar-docs/tree/master/repository/isa_immport) A template model used to represent ISA and ImmPort instances
 * [BioPortal API documentation](http://data.bioontology.org/documentation) CEDAR uses BioPortal for all terminology services
 * [Relevant papers](https://stanfordmedicine.box.com/s/zp6dhoxidegay1wubmbfkrlfs644kfo2)
+* [CEDAR Project Proposal](http://metadatacenter.org/tools-training/outreach/cedar-proposal-text) 
 
 ## Team collaboration tools
+(Links are to our team's accounts.)
 * [Box](https://stanfordmedicine.app.box.com/files). Used for discussions, meeting minutes and document exchange
 * [Google Drive](https://drive.google.com/drive/folders/0B8JBS0Fj-RWHZVRXUHBNWnNqdWc) Used for document authoring; completed documents are transferred to Box, public documents are made visible to all via Google Drive.
 * [Slack](https://metadatacenter.slack.com/). Used for development discussions
