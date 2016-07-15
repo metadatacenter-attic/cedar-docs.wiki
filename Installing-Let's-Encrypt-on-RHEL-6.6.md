@@ -1,3 +1,3 @@
-Document Let's Encrypt installation and certification generation process on RHEL 6.6.
+Nginx with Let's Encrypt - Installation and certificate generation instructions on CentOS/RHEL 6: 
 
-See: https://github.com/metadatacenter/cedar-project/issues/46
+https://certbot.eff.org/#centosrhel6-nginx
