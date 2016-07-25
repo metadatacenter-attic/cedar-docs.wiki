@@ -78,13 +78,13 @@ Finally release the <tt>cedar-parent</tt> build project.
     git push origin develop
     git tag $CEDAR_RELEASE_TAG
     git push origin $CEDAR_RELEASE_TAG
-
+    
     # Make the master branch reflect the released version
     git checkout master
     git pull origin master
     git merge --no-ff -m "Release $CEDAR_RELEASE_VERSION" $CEDAR_RELEASE_TAG
     git push origin master
-
+    
     # Return to develop branch and update to next development version
     git checkout develop
     mvn build-helper:parse-version versions:set -DnewVersion=\${parsedVersion.majorVersion}.\${parsedVersion.minorVersion}.\${parsedVersion.nextIncrementalVersion}-SNAPSHOT versions:commit
