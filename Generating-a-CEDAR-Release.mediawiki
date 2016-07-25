@@ -5,6 +5,7 @@ The following
 
 First release the <tt>cedar-parent</tt> as follows:
 
+   
    # Perform a release using the Maven Releases Plugin and tag it
    git checkout develop
    mvn --batch-mode -Dtag=$CEDAR_RELEASE_TAG -DreleaseVersion=$CEDAR_RELEASE_VERSION -DscmCommentPrefix="[ci skip] " release:clean release:prepare
@@ -24,6 +25,7 @@ First release the <tt>cedar-parent</tt> as follows:
 
 Then release the following repos in sequence:
 
+   
    cedar-server-utils 
    cedar-auth
    cedar-admin-tools
@@ -38,6 +40,7 @@ Then release the following repos in sequence:
 
 In each repo perform the following steps:
 
+   
    # Update versions of parent and dependencies to release version
    git checkout develop
    mvn versions:update-parent versions:update-child-modules # Update parent POM to release version (recursively)
