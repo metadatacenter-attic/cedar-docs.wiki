@@ -38,7 +38,7 @@ Then release the following repos in sequence:
    cedar-resource-server
    cedar-value-recommender-server
 
-In each repo perform the following steps:
+For each of the above repos perform the following steps:
 
    
    # Update versions of parent and dependencies to release version
