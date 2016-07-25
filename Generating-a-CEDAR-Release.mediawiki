@@ -1,0 +1,66 @@
+The following 
+
+  export CEDAR_RELEASE_VERSION=XXX
+  export CEDAR_RELEASE_TAG=release-${CEDAR_RELEASE_VERSION}
+
+First release the <tt>cedar-parent</tt> as follows:
+
+   # Perform a release using the Maven Releases Plugin and tag it
+   git checkout develop
+   mvn --batch-mode -Dtag=$CEDAR_RELEASE_TAG -DreleaseVersion=$CEDAR_RELEASE_VERSION -DscmCommentPrefix="[ci skip] " release:clean release:prepare
+   mvn release:perform
+   git push origin develop
+   
+   # Make the master branch reflect the released version
+   git checkout master
+   git pull origin master 
+   git merge --no-ff -m "$CEDAR_RELEASE_VERSION" $CEDAR_RELEASE_TAG
+   git push origin master
+   mvn install # install released artifact locally
+
+   # Return to develp branch and deploy latest development version
+   git checkout develop
+   mvn deploy # deploy development artifact
+
+Then release the following repos in sequence:
+
+   cedar-server-utils 
+   cedar-auth
+   cedar-admin-tools
+   cedar-user-server
+   cedar-folder-server
+   cedar-template-server
+   cedar-repo-server
+   cedar-schema-server
+   cedar-terminology-server
+   cedar-resource-server
+   cedar-value-recommender-server
+
+In each repo perform the following steps:
+
+   # Update versions of parent and dependencies to release version
+   git checkout develop
+   mvn versions:update-parent versions:update-child-modules # Update parent POM to release version (recursively)
+   mvn -DallowSnapshots=false versions:update-properties  # Update version properties to point to latest release versions
+   git commit -a -m "Updated parent POM to release version"
+   git push origin develop
+   
+   # Perform a release using the Maven Releases Plugin and tag it
+   mvn -Darguments="-DskipTests" --batch-mode -Dtag=$CEDAR_RELEASE_TAG -DreleaseVersion=$CEDAR_RELEASE_VERSION -DscmCommentPrefix="[ci skip] " release:clean release:prepare
+   mvn -Darguments="-DskipTests" release:perform
+   git push origin develop
+
+   # Make the master branch reflect the released version
+   git checkout master
+   git pull origin master
+   git merge --no-ff -m "Release $CEDAR_RELEASE_VERSION" $CEDAR_RELEASE_TAG
+   git push origin master    
+   mvn install # install release artifact locally
+
+   # Return to develop branch and update to next development version
+    git checkout develop
+    mvn -DallowSnapshots=true versions:update-parent # Update parent POM to current development version
+    mvn -DallowSnapshots=true versions:update-properties # Update version properties to point to latest development versions
+    git commit -a -m "Updated CEDAR component dependencies to point to current development snapshots"
+    git push origin develop
+    mvn -DskipTests=true deploy # deploy new development artifact 
