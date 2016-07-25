@@ -44,8 +44,8 @@ In each repo perform the following steps:
    # Update versions of parent and dependencies to release version
    git checkout develop
    mvn versions:update-parent versions:update-child-modules # Update parent POM to release version (recursively)
-   mvn -DallowSnapshots=false versions:update-properties  # Update version properties to point to latest release versions
-   git commit -a -m "Updated parent POM to release version"
+   mvn -DallowSnapshots=false versions:update-properties # Update version properties to point to latest release versions
+   git commit -a -m "Updated parent POM and dependency versions to release version"
    git push origin develop
       
    # Perform a release using the Maven Releases Plugin and tag it
