@@ -68,7 +68,7 @@ For each of the above repos perform the following steps:
    git push origin develop
    mvn -DskipTests=true deploy # deploy new development artifact 
 
-Finally release the <tt>cedar-parent</tt> build project and the <tt>cedar-conf</tt> project:
+Finally release the <tt>cedar-parent</tt> build project, the <tt>cedar-conf</tt> project, and the <tt>cedar-docs</tt> project:
 
     
     # Update to next release version and push a release tag
