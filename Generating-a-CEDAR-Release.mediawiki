@@ -3,6 +3,9 @@ Set the release version as follows:
   export CEDAR_RELEASE_VERSION=XXX
   export CEDAR_RELEASE_TAG=release-${CEDAR_RELEASE_VERSION}
 
+
+where <tt>XXX</tt> is something like 1.2.3.
+
 First release the <tt>cedar-parent</tt> as follows:
 
    
