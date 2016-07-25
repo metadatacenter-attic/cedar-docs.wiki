@@ -13,7 +13,6 @@ The first repo is private, you will need to provide your github username and pas
     git clone https://github.com/metadatacenter/cedar-folder-server.git
     git clone https://github.com/metadatacenter/cedar-parent.git
     git clone https://github.com/metadatacenter/cedar-project.git
-    git clone https://github.com/metadatacenter/cedar-project-config.git
     git clone https://github.com/metadatacenter/cedar-repo-server.git
     git clone https://github.com/metadatacenter/cedar-resource-server.git
     git clone https://github.com/metadatacenter/cedar-schema-server.git
