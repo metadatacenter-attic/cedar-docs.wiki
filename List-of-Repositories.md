@@ -1,5 +1,5 @@
 ###List of Repositories
-The following repos form the whole set of the applications. However not all of them are absolutely needed to build the application. You could download them all, or just the needed ones:
+The following repos form the server code.
 
 * https://github.com/metadatacenter/cedar-admin-tools.git
 * https://github.com/metadatacenter/cedar-auth.git
