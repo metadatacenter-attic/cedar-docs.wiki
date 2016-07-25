@@ -1,4 +1,4 @@
-The following 
+Set the release version as follows:
 
   export CEDAR_RELEASE_VERSION=XXX
   export CEDAR_RELEASE_TAG=release-${CEDAR_RELEASE_VERSION}
@@ -19,7 +19,7 @@ First release the <tt>cedar-parent</tt> as follows:
    git push origin master
    mvn install # install released artifact locally
    
-   # Return to develp branch and deploy latest development version
+   # Return to develop branch and deploy latest development version
    git checkout develop
    mvn deploy # deploy development artifact
 
