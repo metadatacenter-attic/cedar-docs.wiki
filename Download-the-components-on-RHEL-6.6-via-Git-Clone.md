@@ -26,7 +26,6 @@ git clone git@github.com:metadatacenter/cedar-docs.git
 git clone git@github.com:metadatacenter/cedar-folder-server.git
 git clone git@github.com:metadatacenter/cedar-parent.git
 git clone git@github.com:metadatacenter/cedar-project.git
-git clone git@github.com:metadatacenter/cedar-project-config.git
 git clone git@github.com:metadatacenter/cedar-repo-server.git
 git clone git@github.com:metadatacenter/cedar-resource-server.git
 git clone git@github.com:metadatacenter/cedar-schema-server.git
