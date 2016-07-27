@@ -49,3 +49,19 @@ To use this Nexus server for releases create a Maven setting file (typically loc
     
       </servers>
 
+
+The following distribution management section should appear in a Maven POM:
+    
+      <distributionManagement>
+    
+        <snapshotRepository>
+          <id>bmir-nexus-snapshots</id>
+          <url>https://nexus.bmir.stanford.edu/content/repositories/snapshots</url>
+        </snapshotRepository>
+    
+        <repository>
+          <id>bmir-nexus-releases</id>
+          <url>https://nexus.bmir.stanford.edu/content/repositories/releases</url>
+        </repository>
+    
+      </distributionManagement>
