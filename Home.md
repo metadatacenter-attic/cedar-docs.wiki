@@ -10,7 +10,7 @@ This wiki is the main source of documentation for **developers** contributing to
 1. [[Overview of the CEDAR microservice architecture|Overview of the CEDAR microservice architecture]]
 1. [[CEDAR Server Install Guide|CEDAR Server Install Guide]]
 1. [[Updating Server Components on RHEL 6.6|Updating Server Components on RHEL 6.6]]
+1. [[CEDAR Nexus Server|CEDAR Nexus Server]]
 1. [[Generating a CEDAR Release|Generating a CEDAR Release]]
-1. [[CEDAR Nexus Server Configuration|CEDAR Nexus Server Configuration]]
 
 Our Waffle-based issue tracking board can be found [here](https://waffle.io/metadatacenter/cedar-project).
