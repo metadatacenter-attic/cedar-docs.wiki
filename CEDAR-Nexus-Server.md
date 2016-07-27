@@ -1,8 +1,8 @@
 CEDAR artifacts are hosed on [BMIR's Nexus server](https://nexus.bmir.stanford.edu/).
 
-There is a used called <tt>cedar</tt> that has administrative access on this server. The password is in the CEDAR password stash.
+A user called <tt>cedar</tt> that has administrative access on this server. The password is in the CEDAR password stash.
 
-To use this Nexus server for releases create a Maven setting file (typically located in <tt>~/.m2/settings.xml</tt>) with the following content:
+To use this Nexus server for releases create a Maven settings file (typically located in <tt>~/.m2/settings.xml</tt>) with the following content:
 
     
     <settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
