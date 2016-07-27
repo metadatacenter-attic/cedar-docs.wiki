@@ -50,7 +50,7 @@ To use this Nexus server for releases create a Maven setting file (typically loc
       </servers>
 
 
-The following distribution management section should appear in a Maven POM:
+The following distribution management section should also appear in the CEDAR parent Maven POM:
     
       <distributionManagement>
     
