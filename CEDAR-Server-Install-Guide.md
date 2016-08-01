@@ -7,9 +7,7 @@ The process is similar for all Unix-based operating systems, with small differen
 We present how to set up a development environment on OS X, and a production environment on Red Hat.
 
 ###Versions
-For the versions of the different components, please check out the below page:
-
-[[Software component versions]]
+For the versions of the different components, see the [CEDAR parent POM](https://github.com/metadatacenter/cedar-parent/blob/develop/pom.xml).
 
 ###Special remarks for Red Hat
 * The commands are executed with a dedicated user, _cedar_, who has sudo privileges.
