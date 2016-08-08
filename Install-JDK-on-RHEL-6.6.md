@@ -1,4 +1,4 @@
-Install the 1.8. Java Developer package:
+Install version 1.8 of the JDK:
 
     yum install java-1.8.0-openjdk-devel
 
