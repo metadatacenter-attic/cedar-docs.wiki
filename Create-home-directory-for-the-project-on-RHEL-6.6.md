@@ -4,6 +4,6 @@ Create a directory that will hold the components and set ownership to the ```ced
     sudo mkdir -p /srv/cedar
     sudo chown -R cedar /srv/cedar
 
-Also create a working directory SSLfor certificates (CA = Certificate Authority):
+Also create a working directory for SSL certificates (CA = Certificate Authority):
 
     mkdir /srv/cedar/CEDAR_CA
