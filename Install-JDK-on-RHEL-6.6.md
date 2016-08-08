@@ -13,7 +13,7 @@ Verify Java version:
 
     java -version
 
-Set JAVA_HOME bu adding new global profile script:
+Set JAVA_HOME by adding new global profile script:
 
     vi /etc/profile.d/java.sh
 
