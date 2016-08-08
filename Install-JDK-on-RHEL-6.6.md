@@ -2,18 +2,18 @@ Install the 1.8. Java Developer package:
 
     yum install java-1.8.0-openjdk-devel
 
-Configure java version with the interactive tool _alternatives_. Choose 1.8 for each of the below commands:
+Configure Java version with the interactive tool _alternatives_. Choose 1.8 for each of the below commands:
 
     alternatives --config java
     alternatives --config javac
     alternatives --config jre_openjdk
     alternatives --config java_sdk_openjdk
 
-Verify java version:
+Verify Java version:
 
     java -version
 
-Set JAVA_HOME be adding new global profile script:
+Set JAVA_HOME bu adding new global profile script:
 
     vi /etc/profile.d/java.sh
 
