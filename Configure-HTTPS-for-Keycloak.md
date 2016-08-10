@@ -4,4 +4,4 @@ To do that, we need to add a certificate to the underlying Keycloak JBoss server
 
 For OS X, in order to keep things simple during development, we will use the pre-generated Java keystore file.
 
-On RHEL 6.6 we suppose that we have a staging or live server, so we will generate a certificate, using ```keytool```. After that, we proceed in the same way is in the case of the OS X system.
+On RHEL 6.6 we suppose that we have a staging or live server, so we will generate a certificate, using ```keytool```. After that, we proceed in the same way as in the case of the OS X system.
