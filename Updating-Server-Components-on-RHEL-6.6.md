@@ -4,13 +4,7 @@ First change to the ```cedar``` user:
 
 Kill core CEDAR servers:
 
-    killtemplate
-    killuser
-    killterminology
-    killrepo
-    killschema
-    killvaluerecommender
-    killresource
+    killall
 
 Run ```cedarss``` to verify that the servers are not running. 
 
@@ -34,13 +28,7 @@ Build the individual projects:
 
 Start all the servers:
 
-    starttemplate
-    startuser
-    startterminology
-    startrepo
-    startschema
-    startvaluerecommender
-    startresource
+    startall
 
 Verify that all servers have started using ```cedarss```. The response should look like:
 
