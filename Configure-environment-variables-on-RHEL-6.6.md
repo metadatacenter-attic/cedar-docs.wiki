@@ -14,7 +14,7 @@ Add the following lines:
     #CEDAR Maven/gulp profile
     export CEDAR_PROFILE=production
     #CEDAR hostname
-    export CEDAR_HOST=metadatacenter.net
+    export CEDAR_HOST="<HOSTNAME>"
     #CEDAR BioPortal API Key
     export CEDAR_BIOPORTAL_API_KEY="<CEDAR_BIOPORTAL_API_KEY>"
     #CEDAR Google Analytics Key
@@ -34,6 +34,8 @@ Add the following lines:
 The CEDAR base directory can be any of your choice. The directory ```/srv/cedar/``` is the current default and should be used unless you have a good reason not to.
 
 The other variables can be set as follows:
+
+** HOST_NAME ** - Set to the name of the host
 
 **CEDAR_BIOPORTAL_API_KEY** - BioPortal API key for CEDAR system
 
