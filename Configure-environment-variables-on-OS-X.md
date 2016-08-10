@@ -33,9 +33,9 @@ Add the following lines:
     #Include CEDAR aliases
     source $CEDAR_HOME/cedar-util/bin/profile_include.sh
 
-The CEDAR base directory can be any of your choice, but make sure you create the given directory and that you have full access to.
+The CEDAR base directory can be any of your choice. The directory ```/srv/cedar/``` is the current default and should be used unless you have a good reason not to.
 
-Replace the ```<ABC>``` values based on the below explanation:
+The other variables can be set as follows:
 
 **CEDAR_BIOPORTAL_API_KEY** - BioPortal API key for CEDAR system
 
