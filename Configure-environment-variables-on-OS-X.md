@@ -33,6 +33,10 @@ Add the following lines:
     #Include CEDAR aliases
     source $CEDAR_HOME/cedar-util/bin/profile_include.sh
 
+After completion you can get these variables in the current session as follows:
+
+    source ~/.bash_profile
+
 The CEDAR base directory can be any of your choice. The directory ```/srv/cedar/``` is the current default and should be used unless you have a good reason not to.
 
 The other variables can be set as follows:
@@ -57,8 +61,4 @@ Follow these steps to find this authorization string:
 * An error will be presented, click on the ```<code>``` vertical tab on the left
 * Under ```Request``` you will see the ```Authorization``` string. Use this one in your environment
 * Under ```Response``` you will see the ```Location``` string. Use this as the transaction API URL, but replace the last number (the transaction id) with the string ```commit```
-
-If you want to have this variable in the current session, load the file:
-
-    source ~/.bash_profile
 
