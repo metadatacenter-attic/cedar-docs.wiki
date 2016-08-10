@@ -31,7 +31,7 @@ Add the following lines:
     #Include CEDAR aliases
     source $CEDAR_HOME/cedar-util/bin/profile_include.sh
 
-After completion you can get these variables in the current session as follows:
+After completion you can set these variables in the current session as follows:
 
     source ~/.bash_profile
 
