@@ -79,7 +79,7 @@ If things are not happening as they should, please always check if all the confi
   1. [[Import CEDAR Theme and Realm on OS X|Import CEDAR Theme and Realm on OS X]]
   1. [[Import CEDAR Theme and Realm on RHEL 6.6|Import CEDAR Theme and Realm on RHEL 6.6]]
   1. [[Create admin user for CEDAR realm|Create admin user for CEDAR realm]]
-1. Configure HTTPS for Keycloak
+1. Configure HTTPS for Nginx to Keycloak Communication
   1. [[Introduction|Configure HTTPS for Keycloak]]
   1. [[Generate the certificate with keytool on RHEL 6.6|Generate the certificate with keytool on RHEL 6.6]]
   1. [[Configure HTTPS for Keycloak on OS X|Configure HTTPS for Keycloak on OS X]]
