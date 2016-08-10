@@ -1,4 +1,4 @@
-At this moment of the installation only the Keycloak server can be run - the CEDAR servers are not yet configured and built.
+At this point in the installation only the Keycloak server can be run - the CEDAR servers are not yet configured and built.
 
 We need to access Keycloak in order to:
 * Set up an administrator user
