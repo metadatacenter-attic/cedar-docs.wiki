@@ -35,7 +35,7 @@ The CEDAR base directory can be any of your choice. The directory ```/srv/cedar/
 
 The other variables can be set as follows:
 
-** HOST_NAME ** - Set to the name of the host
+**HOST_NAME** - Set to the name of the host
 
 **CEDAR_BIOPORTAL_API_KEY** - BioPortal API key for CEDAR system
 
