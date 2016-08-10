@@ -9,7 +9,7 @@
     cd $KEYCLOAK_HOME/standalone/configuration/
     vi standalone.xml
 
-Locate the _&lt;security-realms&gt;_ element, and add the content below to that block.
+Locate the ```security-realms``` element, and add the content below to that block.
 
 **Note: make sure to replace ```<PASSWORD>``` with the actual password that was used in the previous step when using ```keytool```!** This password can be found the CEDAR password stash under the name ```Keycloak Keystore - keycloak.jks```.
 
@@ -21,7 +21,7 @@ Locate the _&lt;security-realms&gt;_ element, and add the content below to that 
       </server-identities>
     </security-realm>
 
-Locate the _&lt;server name="default-server"&gt;_ element and add a HTTPS listener to the default HTTP listener as follows:
+Locate the ```server name="default-server"``` element and add a HTTPS listener to the default HTTP listener as follows:
 
     <https-listener name="https" socket-binding="https" security-realm="UndertowRealm"/>
 
