@@ -3,16 +3,14 @@
 
 ### Unit Tests
 
-Tests are written in Jasmine and run with the karma test runner.
+Tests are written in Jasmine and run with the Karma test runner.
 
-To avoid Google Analytics errors while running karma tests the value of 'analyticsKey' in the tracking-service.conf.json file should be the string 'false'.
+To avoid Google Analytics errors while running Karma tests the value of 'analyticsKey' in the ```tracking-service.conf.json``` file should be the string ```false```.
 
 To run the tests:
 
-    $ npm test
+    npm test
 
-
-    
 To have karma watch for changes:
 
     $ karma start
