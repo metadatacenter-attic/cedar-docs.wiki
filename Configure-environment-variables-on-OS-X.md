@@ -29,6 +29,17 @@ Add the following lines:
     export CEDAR_ADMIN_USER_UUID="<CEDAR_ADMIN_USER_UUID>"
     #CEDAR Admin user Password
     export CEDAR_ADMIN_USER_PASSWORD="<CEDAR_ADMIN_USER_PASSWORD>"
+    #CEDAR Admin user Password
+    export CEDAR_ADMIN_USER_PASSWORD="<CEDAR_ADMIN_USER_PASSWORD>"
+    #CEDAR Protractor test user name
+    export CEDAR_TEST_USER="<CEDAR_TEST_USER>"
+    #CEDAR Protractor test user password
+    export CEDAR_TEST_PASSWORD="<CEDAR_TEST_PASSWORD>"
+    #CEDAR Selenium server jar
+    export CEDAR_SELENIUM_SERVER_JAR="2.50.1-server.jar"
+    #CEDAR Chrome driver
+    export CEDAR_CHROME_DRIVER="2.21-x64-chromedriver"
+
 
     #Include CEDAR aliases
     source $CEDAR_HOME/cedar-util/bin/profile_include.sh
