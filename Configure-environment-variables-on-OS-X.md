@@ -29,8 +29,6 @@ Add the following lines:
     export CEDAR_ADMIN_USER_UUID="<CEDAR_ADMIN_USER_UUID>"
     #CEDAR Admin user Password
     export CEDAR_ADMIN_USER_PASSWORD="<CEDAR_ADMIN_USER_PASSWORD>"
-    #CEDAR Admin user Password
-    export CEDAR_ADMIN_USER_PASSWORD="<CEDAR_ADMIN_USER_PASSWORD>"
     #CEDAR Protractor test user name
     export CEDAR_TEST_USER="<CEDAR_TEST_USER>"
     #CEDAR Protractor test user password
