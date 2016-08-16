@@ -46,6 +46,7 @@ For each of the above repos perform the following steps:
    
    # Update versions of parent and dependencies to release version
    git checkout develop
+   git pull origin develop
    mvn versions:update-parent versions:update-child-modules # Update parent POM to release version (recursively)
    mvn -DallowSnapshots=false versions:update-properties # Update version properties to point to latest release versions
    git commit -a -m "Updated parent POM and dependency versions to release version"
@@ -67,6 +68,7 @@ For each of the above repos perform the following steps:
    
    # Return to develop branch and update to next development version
    git checkout develop
+   git pull origin develop
    mvn -DallowSnapshots=true versions:update-parent # Update parent POM to current development version
    mvn -DallowSnapshots=true versions:update-properties # Update version properties to point to latest development versions
    git commit -a -m "Updated CEDAR component dependencies to point to current development snapshots"
@@ -78,6 +80,7 @@ Finally release the <tt>cedar-parent</tt> build project, the <tt>cedar-conf</tt>
     
     # Update to next release version and push a release tag
     git checkout develop
+    git pull origin develop
     mvn versions:set -DnewVersion=$CEDAR_RELEASE_VERSION -DupdateMatchingVersions=false
     git commit -a -m "Update to next release version"
     git push origin develop
@@ -92,6 +95,7 @@ Finally release the <tt>cedar-parent</tt> build project, the <tt>cedar-conf</tt>
     
     # Return to develop branch and update to next development version
     git checkout develop
+    git pull origin develop
     mvn build-helper:parse-version versions:set -DnewVersion=\${parsedVersion.majorVersion}.\${parsedVersion.minorVersion}.\${parsedVersion.nextIncrementalVersion}-SNAPSHOT versions:commit
     git commit -a -m "Update to next development version"
     git push origin develop
