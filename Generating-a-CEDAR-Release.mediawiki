@@ -52,7 +52,7 @@ For each of the above repos perform the following steps:
    git commit -a -m "Updated parent POM and dependency versions to release version"
    git push origin develop
       
-   # Perepare a release using the Maven Releases Plugin and tag it
+   # Prepare a release using the Maven Releases Plugin and tag it
    mvn -Darguments="-DskipTests" --batch-mode -Dtag=$CEDAR_RELEASE_TAG -DreleaseVersion=$CEDAR_RELEASE_VERSION -DscmCommentPrefix="[ci skip] " release:clean release:prepare
     
    # Perform the release using the Maven Releases Plugin
