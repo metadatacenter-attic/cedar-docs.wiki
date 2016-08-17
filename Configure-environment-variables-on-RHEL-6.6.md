@@ -12,7 +12,7 @@ Add the following lines:
     export NGINX_HOME=/etc/nginx/
 
     #CEDAR Maven/gulp profile
-    export CEDAR_PROFILE=production
+    export CEDAR_PROFILE=server
     #CEDAR hostname
     export CEDAR_HOST="<HOSTNAME>"
     #CEDAR BioPortal API Key
