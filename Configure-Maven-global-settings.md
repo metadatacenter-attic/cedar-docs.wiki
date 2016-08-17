@@ -10,7 +10,7 @@ for the different environments.
 Some of these are handled on the client code by _gulp_, some are handled in the server code.
 In order to have this automated, Maven profiles are used.
 
-The Maven profile that is used as a default is stored in the _CEDAR_PROFILE_ environment variable, and it should be already set based on this guide. The two current profiles are ```development``` and ```production```.
+The Maven profile that is used as a default is stored in the _CEDAR_PROFILE_ environment variable, and it should be already set based on this guide. The two current profiles are ```local``` and ```server```.
 
 ###Update ~/.m2/settings.xml
 The profile definitions are stored in the global maven settings file.
@@ -27,15 +27,15 @@ The file should at least contain the following:
 
       <profiles>
         <profile>
-          <id>cedar-development</id>
+          <id>cedar-local</id>
           <properties>
-            <cedar.profile.dir>development</cedar.profile.dir>
+            <cedar.profile.dir>local</cedar.profile.dir>
           </properties>
         </profile>
         <profile>
-          <id>cedar-production</id>
+          <id>cedar-server</id>
           <properties>
-            <cedar.profile.dir>production</cedar.profile.dir>
+            <cedar.profile.dir>server</cedar.profile.dir>
           </properties>
         </profile>
       </profiles>
