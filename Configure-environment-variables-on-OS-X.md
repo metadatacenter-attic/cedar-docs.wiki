@@ -14,7 +14,7 @@ Add the following lines:
     export NGINX_HOME=/usr/local/etc/nginx/
 
     #CEDAR Maven/gulp profile
-    export CEDAR_PROFILE=development
+    export CEDAR_PROFILE=local
     #CEDAR hostname
     export CEDAR_HOST=metadatacenter.orgx
     #CEDAR BioPortal API Key
