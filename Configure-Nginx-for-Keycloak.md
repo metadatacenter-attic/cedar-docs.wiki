@@ -9,4 +9,4 @@ In order to be able to do this, we will configure Nginx to act as a reverse prox
 
 Subsequently we will disable the HTTP port, and use the HTTPS port instead.
 
-Note that if you have direct access to port Keycloak's port on a machine then this port redirection is not needed. 
+Note that if you have direct access to port 8080 on a machine then this port redirection is not needed. 
