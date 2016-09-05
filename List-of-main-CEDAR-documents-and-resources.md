@@ -6,7 +6,9 @@
 
 ## Team collaboration tools
 (Links are to our team's accounts.)
-* [Box](https://stanfordmedicine.app.box.com/files). Used for discussions, meeting minutes and document exchange
+* [Waffle](https://waffle.io/metadatacenter/cedar-project) Used for tracking all CEDAR development tasks.
+* [GitHub Developer Wiki](https://github.com/metadatacenter/cedar-docs/wiki) Developer-centric CEDAR wiki.
+* [Box](https://stanfordmedicine.app.box.com/files) Used for discussions, meeting minutes and document exchange
 * [Google Drive](https://drive.google.com/drive/folders/0B8JBS0Fj-RWHZVRXUHBNWnNqdWc) Used for document authoring; completed documents are transferred to Box, public documents are made visible to all via Google Drive.
 * [Slack](https://metadatacenter.slack.com/). Used for development discussions
 * [Basecamp](https://basecamp.com/1771528/projects/9018044). Used for communication with MJD Interactive
