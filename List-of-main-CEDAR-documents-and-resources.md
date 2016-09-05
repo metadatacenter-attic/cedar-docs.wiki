@@ -1,6 +1,5 @@
 ## Documents
 * [CEDAR Model](https://docs.google.com/document/d/1RBKJelye1-uaXCLgWlI1NFs3Ga8igUVzOeTNqDuTPNE/edit?usp=sharing). Model designed to represent all CEDAR artifacts, such as templates, elements, fields and their instances
-* [CEDAR Investigation (Immport-ISA) model](https://github.com/metadatacenter/cedar-docs/tree/master/repository/isa_immport) A template model used to represent ISA and ImmPort instances
 * [BioPortal API documentation](http://data.bioontology.org/documentation) CEDAR uses BioPortal for all terminology services
 * [Relevant papers](https://stanfordmedicine.box.com/s/zp6dhoxidegay1wubmbfkrlfs644kfo2)
 * [CEDAR Project Proposal](http://metadatacenter.org/tools-training/outreach/cedar-proposal-text) 
