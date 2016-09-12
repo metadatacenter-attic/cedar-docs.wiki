@@ -1,6 +1,6 @@
 Install the Elasticsearch search server, preferably using Homebrew:
 
-    brew install elasticsearch21
+    brew install elasticsearch
 
 Modify the elasticsearch.yml file (in '/usr/local/etc/elasticsearch') to start Elasticsearch on the 'elasticsearch_cedar' cluster:
 
