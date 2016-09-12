@@ -6,5 +6,5 @@ For documentation on the CEDAR project for CEDAR users and other interested part
 
 ## Development Wiki Documentation
 
-* [CEDAR technical documentation] -- technical documentation of general interest and availability
-* [CEDAR team documentation] -- information only useful to the CEDAR team members
+* [CEDAR technical documentation](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-technical-documentation) -- technical documentation of general interest and availability
+* [CEDAR team documentation](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-team-documentation) -- information only useful to the CEDAR team members
