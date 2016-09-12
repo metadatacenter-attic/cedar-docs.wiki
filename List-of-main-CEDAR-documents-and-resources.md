@@ -1,4 +1,8 @@
+# This page is deprecated.
+
 ***This page is deprecated, in favor of http://metadatacenter.github.io (https://github.com/metadatacenter/cedar-docs/wiki).***
+
+# Original content
 
 Welcome to the CEDAR GitHub documentation pages.
 
