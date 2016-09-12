@@ -30,7 +30,7 @@ Publicly available documentation about the project. (Note more repositories are 
 * [Metadatacenter Developer Documentation](http://metadatacenter.github.io/) Main GitHub entry point for developer documentation
 * [CEDAR Git Workflow](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-Git-workflow) The CEDAR development team uses the Git-Flow model 
 
-### Code and Date
+### Code
 
 * GitHub repositories
  * [cedar-docs](https://github.com/metadatacenter/cedar-docs): Configuration and development-related documents.
