@@ -1,3 +1,5 @@
+*****This page is deprecated, in favor of http://metadatacenter.github.io (https://github.com/metadatacenter/cedar-docs/wiki).*****
+
 Welcome to the CEDAR GitHub documentation pages.
 
 This wiki is the main source of documentation for **developers** contributing to the [CEDAR project](http:metadatacenter.org). You may also find it of interest if you want in-depth information about aspects of the CEDAR system.
