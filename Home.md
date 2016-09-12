@@ -1,8 +1,8 @@
-Welcome to the CEDAR Development Wiki!
+This wiki is the main source of documentation for **developers** contributing to the [CEDAR project](http:metadatacenter.org). You may also find it of interest if you want in-depth information about aspects of the CEDAR system.
 
-We document most of the CEDAR technical documentation at http://metadatacenter.github.io. The links below point to particular issue topics.
+For CEDAR users and other interested parties who want documentation on the CEDAR project, we recommend the [CEDAR Web Site](http://metadatacenter.org) and its [training and support pages](https://metadatacenter.org/tools-training).
 
-For documentation on the CEDAR project for CEDAR users and other interested parties, please visit the [CEDAR Web Site](http://metadatacenter.org) and its [training and support pages](https://metadatacenter.org/tools-training).
+This wiki is the landing page for the GitHub documentation URI [http://metadatacenter.github.io](http://metadatacenter.github.io).
 
 ## Detailed Technical Documentation
 
