@@ -1,3 +1,5 @@
+Welcome to the CEDAR GitHub documentation pages.
+
 This wiki is the main source of documentation for **developers** contributing to the [CEDAR project](http:metadatacenter.org). You may also find it of interest if you want in-depth information about aspects of the CEDAR system.
 
 For CEDAR users and other interested parties who want documentation on the CEDAR project, we recommend the [CEDAR Web Site](http://metadatacenter.org) and its [training and support pages](https://metadatacenter.org/tools-training).
