@@ -3,7 +3,17 @@
 * [BioPortal API documentation](http://data.bioontology.org/documentation) CEDAR uses BioPortal for all terminology services
 * [CEDAR Project Proposal](http://metadatacenter.org/tools-training/outreach/cedar-proposal-text) 
 
-## Team collaboration tools
+## Tools
+
+General-purpose links to the tools that we use for developing our system.
+
+### Development Software
+
+* [IntelliJ](https://www.jetbrains.com/idea/)
+* [OmniGraffle](https://www.omnigroup.com/omnigraffle)
+
+### Team collaboration tools
+
 (Links are to our the general site. See the Team page for links to our accounts.)
 * [Waffle](https://waffle.io/) Used for tracking all CEDAR development tasks.
 * [GitHub Developer Wiki](https://github.com/) Developer-centric CEDAR wiki.
@@ -12,7 +22,7 @@
 * [Slack](https://slack.com/). Used for development discussions
 * [Basecamp](https://basecamp.com/). Used for communication with external collaborators.
 
-## Git
+## Git: Documentation, Code, Models, Issues
 
 ### Documentation
 
@@ -56,16 +66,8 @@ Interoperation with RDF and Linked Open Data is a core CEDAR goal.
 * [EasyRDF Online Converter](http://www.easyrdf.org/converter)
 * [RDF to graph representation](http://rhizomik.net/html/redefer/rdf2svg-form/)
 
-## Tools
-
-General-purpose links to the tools that we use for developing our system.
-
-### Software
-
-* [IntelliJ](https://www.jetbrains.com/idea/)
-* [OmniGraffle](https://www.omnigroup.com/omnigraffle)
-
 ## Collaborating and Related Websites
+
 * [CEDAR](http://www.metadatacenter.org)
 * [BioPortal](http://bioportal.bioontology.org)
 * [Immport](https://immport.niaid.nih.gov)
