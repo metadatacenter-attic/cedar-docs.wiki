@@ -1,4 +1,4 @@
-Documentation accessible only to the CEDAR team.
+Documentation for CEDAR team members.
 
 ## Documents
 * [Relevant papers](https://stanfordmedicine.box.com/s/zp6dhoxidegay1wubmbfkrlfs644kfo2)
