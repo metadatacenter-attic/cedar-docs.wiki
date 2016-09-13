@@ -43,8 +43,9 @@ Then release the following repos in sequence:
    cedar-template-server
    cedar-repo-server
    cedar-schema-server
-   cedar-terminology-server
    cedar-resource-server
+
+   cedar-terminology-server # Temp: needs manual reversion of 
    cedar-value-recommender-server
 
 For each of the above repos perform the following steps:
