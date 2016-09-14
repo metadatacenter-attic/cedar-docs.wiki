@@ -12,7 +12,7 @@ Initial documentation of our REST APIs can be found [here](https://resource.meta
 
 You can try these endpoints interactively via the Swagger-generated pages, or you can use `curl`.
 
-Here are come example `curl` commands you can try to retrieve templates and instances:
+Here are some example `curl` commands you can try to retrieve templates and instances:
 
     curl -H "Content-Type: application/json" -H "Authorization: apiKey XXX" 
          -X GET "https://resource.metadatacenter.net/search?q=*&resource_types=template
