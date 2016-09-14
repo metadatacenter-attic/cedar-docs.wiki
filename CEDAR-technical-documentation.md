@@ -2,6 +2,7 @@
 * [CEDAR Model](https://docs.google.com/document/d/1RBKJelye1-uaXCLgWlI1NFs3Ga8igUVzOeTNqDuTPNE/edit?usp=sharing). Model designed to represent all CEDAR artifacts, such as templates, elements, fields and their instances
 * [BioPortal API documentation](http://data.bioontology.org/documentation) CEDAR uses BioPortal for all terminology services
 * [CEDAR Project Proposal](http://metadatacenter.org/tools-training/outreach/cedar-proposal-text) 
+* [CEDAR Install Guide](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-Server-Install-Guide)
 
 ## Tools
 
