@@ -27,6 +27,10 @@ You can look [here](https://docs.google.com/document/d/1RBKJelye1-uaXCLgWlI1NFs3
 
 However, you should not need to understand that model to work with CEDAR. The metadata instances returned by CEDAR are much simpler in structure. You can find a description of these instances [here](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-Template-Instances).
 
-You can examine instances that you create of an test templates to get a sense of their content. 
+You can examine instances that you create of a test templates to get a sense of their content. 
 
 Note that you can also look at the JSON representing CEDAR instances by opening an instance in the CEDAR tool and clicking on the circle icon on the top right of the screen. This will allow you to eyeball the representation of instances without going through the REST APIs.
+
+If you have questions about these APIs, please subscribe to the [CEDAR Developer Support
+mailing list](https://mailman.stanford.edu/mailman/listinfo/cedar-developers).
+After subscribing, send messages to `cedar-developers` at `lists.stanford.edu`.
