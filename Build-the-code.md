@@ -35,6 +35,10 @@ Copy keycloak.json file into admin tools
 
     cp $CEDAR_HOME/keycloak.json $CEDAR_HOME/cedar-admin-tools/src/main/resources/.
 
+Make the shell script executable
+
+    chmod 700 $CEDAR_HOME/cedar-admin-tools/dist/cedar-admin-tools.sh
+
 ###Build the whole project
 
     goparent
