@@ -21,11 +21,10 @@ Here are come example `curl` commands you can try to retrieve templates and inst
 
 You may want to experiment with a simple client application that talks with CEDAR’s REST calls.
 
-You can look [here](https://docs.google.com/document/d/1RBKJelye1-uaXCLgWlI1NFs3Ga8igUVzOeTNqDuTPNE) for documentation on the JSON Schema model that describes the structure of CEDAR templates. However, you should not need to understand that model to work with CEDAR. The metadata instances returned by CEDAR are much simpler in structure. 
+You can look [here](https://docs.google.com/document/d/1RBKJelye1-uaXCLgWlI1NFs3Ga8igUVzOeTNqDuTPNE) for documentation on the JSON Schema model that describes the structure of CEDAR templates. 
+
+However, you should not need to understand that model to work with CEDAR. The metadata instances returned by CEDAR are much simpler in structure. 
 
 You can examine instances that you create of an test templates to get a sense of their content. 
 
 Note that you can also look at the JSON representing CEDAR instances by opening an instance in the CEDAR tool and clicking on the circle icon on the top right of the screen. This will allow you to eyeball the representation of instances without going through the REST APIs.
-
-
-[1] [2] https://docs.google.com/document/d/1RBKJelye1-uaXCLgWlI1NFs3Ga8igUVzOeTNqDuTPNE/edit
