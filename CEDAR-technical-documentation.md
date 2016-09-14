@@ -3,6 +3,7 @@
 * [BioPortal API documentation](http://data.bioontology.org/documentation) CEDAR uses BioPortal for all terminology services
 * [CEDAR Project Proposal](http://metadatacenter.org/tools-training/outreach/cedar-proposal-text) 
 * [CEDAR Install Guide](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-Server-Install-Guide) Instructions for installing a CEDAR server from scratch
+* [Getting Started with CEDAR REST APIs](https://github.com/metadatacenter/cedar-docs/wiki/) Instructions for interacting with CEDAR REST services
 
 ## Tools
 
