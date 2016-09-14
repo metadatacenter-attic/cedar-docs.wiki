@@ -79,6 +79,11 @@ If things are not happening as they should, please always check if all the confi
   1. [[Import CEDAR Theme and Realm on OS X|Import CEDAR Theme and Realm on OS X]]
   1. [[Import CEDAR Theme and Realm on RHEL 6.6|Import CEDAR Theme and Realm on RHEL 6.6]]
   1. [[Create admin user for CEDAR realm|Create admin user for CEDAR realm]]
+1. Install Neo4j
+  1. [[Introduction|Install Neo4j]]
+  1. [[Install Neo4j on OS X|Install Neo4j on OS X]] 
+  1. [[Install Neo4j on RHEL 6.6|Install Neo4j on RHEL 6.6]]
+  1. [[Update environment variables with Neo4j values|Update environment variables with Neo4j values]]
 1. Configure HTTPS for Nginx to Keycloak Communication
   1. [[Introduction|Configure HTTPS for Keycloak]]
   1. [[Generate the certificate with keytool on RHEL 6.6|Generate the certificate with keytool on RHEL 6.6]]
