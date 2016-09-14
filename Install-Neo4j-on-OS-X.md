@@ -1,0 +1,1 @@
+Install the Neo4j server by opening the downloaded archive, and following the instructions.
