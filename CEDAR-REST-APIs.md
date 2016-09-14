@@ -1,12 +1,11 @@
-Instructions for Interacting with CEDAR REST APIs
 
-(1) Create an account on CEDAR at cedar.metadatacenter.net. I would recommend creating a LINCS user that can be used by all LINCS software that interacts with CEDAR. Each registered user gets an API key so having one central key will simplify your life.
+First create an account on CEDAR at `cedar.metadatacenter.net`. Each registered user will be assigned an API key. For a research group it may make sense to create a central project user and its API key for all CEDAR access.
 
-(2) Log in with this user and click on the person icon on the top right of the desktop and select the Profile option.
+To fins this API key log in and click on the person icon on the top right of the desktop and select the 'Profile' option.
 
-(3) Note the API key. This key is needed for all CEDAR REST calls.
+Note this API key. This key is needed for all CEDAR REST calls.
 
-(4) Initial documentation of our REST APIs can be found in [1]. This documentation is fragmentary at the moment but should be complete in a week or two. 
+nitial documentation of our REST APIs can be found in [1]. This documentation is fragmentary at the moment but should be complete in a week or two. 
 
 (5) Here are come example curl commands you can try to retrieve templates and instances:
 
