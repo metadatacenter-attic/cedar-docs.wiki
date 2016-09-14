@@ -1,11 +1,11 @@
 
 First create an account on CEDAR at `cedar.metadatacenter.net`. Each registered user will be assigned an API key. For a research group it may make sense to create a central project user and its API key for all CEDAR access.
 
-To fins this API key log in and click on the person icon on the top right of the desktop and select the 'Profile' option.
+To find this API key, log in to CEDAR at `cedar.metadatacenter.net` and click on the person icon on the top right of the desktop and select the 'Profile' option.
 
 Note this API key. This key is needed for all CEDAR REST calls.
 
-nitial documentation of our REST APIs can be found in [1]. This documentation is fragmentary at the moment but should be complete in a week or two. 
+Initial documentation of our REST APIs can be found in [1]. This documentation is fragmentary at the moment but should be complete in a week or two. 
 
 (5) Here are come example curl commands you can try to retrieve templates and instances:
 
