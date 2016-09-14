@@ -7,15 +7,18 @@ Note this API key. This key is needed for all CEDAR REST calls.
 
 Initial documentation of our REST APIs can be found in [1]. This documentation is fragmentary at the moment but should be complete in a week or two. 
 
-(5) Here are come example curl commands you can try to retrieve templates and instances:
+Here are come example `curl` commands you can try to retrieve templates and instances:
 
-curl -H "Content-Type: application/json" -H "Authorization: apiKey XXX" -X GET "https://resource.metadatacenter.net/search?q=*&resource_types=template
+    curl -H "Content-Type: application/json" -H "Authorization: apiKey XXX" 
+         -X GET "https://resource.metadatacenter.net/search?q=*&resource_types=template
 
-curl -H "Content-Type: application/json" -H "Authorization: apiKey XXX" -X GET "https://resource.metadatacenter.net/search?q=*&resource_types=element
+    curl -H "Content-Type: application/json" -H "Authorization: apiKey XXX" 
+         -X GET "https://resource.metadatacenter.net/search?q=*&resource_types=element
 
-curl -H "Content-Type: application/json" -H "Authorization: apiKey XXX" -X GET "https://resource.metadatacenter.net/search?q=*&resource_types=instance
+    curl -H "Content-Type: application/json" -H "Authorization: apiKey XXX" 
+         -X GET "https://resource.metadatacenter.net/search?q=*&resource_types=instance
 
-(6) You may want to experiment with a simple client application that talks with CEDAR’s REST calls.
+You may want to experiment with a simple client application that talks with CEDAR’s REST calls.
 
 (7) You can look at [2] for documentation on the JSON Schema model that describes the structure of CEDAR templates. However, you should not need to understand that model to work with CEDAR. The metadata instances returned by CEDAR are much simpler in structure. You should examine instances that you create of your LINCS templates to get a sense of their content. 
 
