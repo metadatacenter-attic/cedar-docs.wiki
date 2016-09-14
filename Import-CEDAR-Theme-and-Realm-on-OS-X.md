@@ -5,10 +5,13 @@ You can do this by pressing Ctrl-C in its console.
 
 ###Import CEDAR Theme
 
-Copy CEDAR theme:
+Set up CEDAR theme:
     
+    mkdir $KEYCLOAK_HOME/themes/cedar
+    cp -r $KEYCLOAK_HOME/themes/base/* $KEYCLOAK_HOME/themes/cedar/
+    cp -r $KEYCLOAK_HOME/themes/keycloak/* $KEYCLOAK_HOME/themes/cedar/
     goconf
-    cp -a keycloak/standalone/configuration/themes/* $KEYCLOAK_HOME/standalone/configuration/themes/
+    cp -r keycloak/themes/cedar/* $KEYCLOAK_HOME/themes/cedar/
 
 ###Import CEDAR Realm
 
