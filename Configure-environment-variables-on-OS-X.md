@@ -59,15 +59,6 @@ The other variables can be set as follows:
 
 **CEDAR_ADMIN_USER_PASSWORD** - it is the plain text password of the CEDAR realm admin user. This is not the same as the global Keycloak admin user. You should create this user after you set up the CEDAR Keycloak realm. Please leave the placeholder in the script file, you will replace that after Keycloak is set up.
 
-**CEDAR_NEO4J_TRANSACTION_URL** - this probably has the following form: ```http://localhost:7474/db/data/transaction/commit ```. 
+**CEDAR_NEO4J_TRANSACTION_URL** - this probably has the following form: ```http://localhost:7474/db/data/transaction/commit ```. Please leave the placeholder in the script file, you will replace that after Neo4j is set up.
 
-**CEDAR_NEO4J_AUTH_STRING** - this value can be found on the neo4j browser interface. It has the following form: *"Basic bbaassee6644"* where *bbaassee6644* is the base64 encoded version of the *username:password* string .
-
-Follow these steps to find this authorization string:
-
-* Open neo4j browser application. It should run on: http://localhost:7474/browser/
-* On the top of the page you will see a command prompt, with a blinking cursor. Type ```a``` there, and press the "Play" sign on the right of that row
-* An error will be presented, click on the ```<code>``` vertical tab on the left
-* Under ```Request``` you will see the ```Authorization``` string. Use this one in your environment
-* Under ```Response``` you will see the ```Location``` string. Use this as the transaction API URL, but replace the last number (the transaction id) with the string ```commit```
-
+**CEDAR_NEO4J_AUTH_STRING** - this value can be found on the neo4j browser interface. It has the following form: *"Basic bbaassee6644"* where *bbaassee6644* is the base64 encoded version of the *username:password* string. Please leave the placeholder in the script file, you will replace that after Neo4j is set up.
