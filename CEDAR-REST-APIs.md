@@ -23,7 +23,7 @@ Here are come example `curl` commands you can try to retrieve templates and inst
 
 You can look [here](https://docs.google.com/document/d/1RBKJelye1-uaXCLgWlI1NFs3Ga8igUVzOeTNqDuTPNE) for documentation on the JSON Schema model that describes the structure of CEDAR templates. 
 
-However, you should not need to understand that model to work with CEDAR. The metadata instances returned by CEDAR are much simpler in structure. You can find a description of these instances [here]().
+However, you should not need to understand that model to work with CEDAR. The metadata instances returned by CEDAR are much simpler in structure. You can find a description of these instances [here](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-Template-Instances).
 
 You can examine instances that you create of an test templates to get a sense of their content. 
 
