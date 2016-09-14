@@ -8,7 +8,7 @@ To find this API key, log in to CEDAR at `cedar.metadatacenter.net` and click on
 Note this API key. This key is needed for all CEDAR REST calls.
 
 Initial documentation of our REST APIs can be found [here](https://resource.metadatacenter.net/
-). This documentation is fragmentary at the moment but should be complete shortly. 
+). The overall documentation is fragmentary at the moment but should be complete shortly. However, the core REST search endpoint is fully documented [here](https://resource.metadatacenter.net/#!/search/GET_controllers_SearchController_search).
 
 Here are come example `curl` commands you can try to retrieve templates and instances:
 
@@ -21,11 +21,9 @@ Here are come example `curl` commands you can try to retrieve templates and inst
     curl -H "Content-Type: application/json" -H "Authorization: apiKey XXX" 
          -X GET "https://resource.metadatacenter.net/search?q=*&resource_types=instance
 
-You may want to experiment with a simple client application that talks with CEDAR’s REST calls.
-
 You can look [here](https://docs.google.com/document/d/1RBKJelye1-uaXCLgWlI1NFs3Ga8igUVzOeTNqDuTPNE) for documentation on the JSON Schema model that describes the structure of CEDAR templates. 
 
-However, you should not need to understand that model to work with CEDAR. The metadata instances returned by CEDAR are much simpler in structure. 
+However, you should not need to understand that model to work with CEDAR. The metadata instances returned by CEDAR are much simpler in structure. You can find a description of these instances [here]().
 
 You can examine instances that you create of an test templates to get a sense of their content. 
 
