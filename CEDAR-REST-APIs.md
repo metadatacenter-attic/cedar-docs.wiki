@@ -10,6 +10,8 @@ Note this API key. This key is needed for all CEDAR REST calls.
 Initial documentation of our REST APIs can be found [here](https://resource.metadatacenter.net/
 ). The overall documentation is fragmentary at the moment but should be complete shortly. However, the core REST search endpoint is fully documented [here](https://resource.metadatacenter.net/#!/search/GET_controllers_SearchController_search).
 
+You can try these endpoints interactively via the Swagger-generated pages, or you can use `curl`.
+
 Here are come example `curl` commands you can try to retrieve templates and instances:
 
     curl -H "Content-Type: application/json" -H "Authorization: apiKey XXX" 
