@@ -14,14 +14,50 @@ You can try these endpoints interactively via the Swagger-generated pages, or yo
 
 Here are some example `curl` commands you can try to retrieve templates and instances:
 
-    curl -H "Content-Type: application/json" -H "Authorization: apiKey XXX" 
-         -X GET "https://resource.metadatacenter.net/search?q=*&resource_types=template
+- Find **all resources** that match a search query. For 'q=*' all resources will be retrieved. 
 
-    curl -H "Content-Type: application/json" -H "Authorization: apiKey XXX" 
-         -X GET "https://resource.metadatacenter.net/search?q=*&resource_types=element
+	```
+	curl -H "Content-Type: application/json" -H "Authorization: apiKey <yourApiKey>" 
+-X GET "https://resource.metadatacenter.net/search?q=<searchQuery>"
+	```
+- Find **all resources of a particular type** that match a search query.
+	```
+	curl -H "Content-Type: application/json" -H "Authorization: apiKey <yourApiKey>" 
+-X GET "https://resource.metadatacenter.net/search?q=<searchQuery>&resource_types=<resourceTypes>"
+	```
+	where \<resourceTypes> is a comma-separated list of resource types. Possible values: {template|element|instance|folder}
 
-    curl -H "Content-Type: application/json" -H "Authorization: apiKey XXX" 
-         -X GET "https://resource.metadatacenter.net/search?q=*&resource_types=instance
+	*Example: retrieve all templates and elements:*
+	```
+	curl -H "Content-Type: application/json" -H "Authorization: apiKey <yourApiKey>" 
+-X GET "https://resource.metadatacenter.net/search?q=*&resource_types=template,element"
+	```
+- Find **all instances of a particular template**:
+	```
+	curl -H "Content-Type: application/json" -H "Authorization: apiKey <yourApiKey>" 
+-X GET "https://resource.metadatacenter.net/search?template_id=<templateId>"
+	```
+    where \<templateId> is the template identifier (@id field).
+    
+	*Example: find all instances of the template 'https://repo.metadatacenter.net/templates/c1199f96-dbd3-4476-8141-1f1fb13e1bca'*
+	```
+	curl -H "Content-Type: application/json" -H "Authorization: apiKey <yourApiKey>" 
+-X GET "https://resource.metadatacenter.net/search?q=*&template_id=https://repo.metadatacenter.net/templates/c1199f96-dbd3-4476-8141-1f1fb13e1bca"
+	```
+- Retrieve the content of a particular resource:
+	```
+	curl -H "Content-Type: application/json" -H "Authorization: apiKey 5d188fe8-d52f-4773-9750-698a4d2eb557" 
+-X GET --header 'Accept: application/json' 'https://resource.metadatacenter.net/<resourceType>/<resourceId>"
+	```
+	with:
+    - \<resourceType> = {templates|template_elements|template_instances}
+    - \<resourceId> is the resource identifier (@id field). Note that **the resource identifier must be encoded** (e.g., https%3A%2F%2Frepo.metadatacenter.net%2Ftemplate-instances%2F30e39969-1995-47c9-bb74-a086dddced8e). 
+
+	*Example: Retrieve the content of the template identified by 'https://repo.metadatacenter.net/templates/c1199f96-dbd3-4476-8141-1f1fb13e1bca'*
+	```
+	curl -H "Content-Type: application/json" -H "Authorization: apiKey 5d188fe8-d52f-4773-9750-698a4d2eb557" 
+-X GET --header 'Accept: application/json' 'https://resource.metadatacenter.net/templates/https%3A%2F%2Frepo.metadatacenter.net%2Ftemplates%2Fc1199f96-dbd3-4476-8141-1f1fb13e1bca"
+```
 
 You can look [here](https://docs.google.com/document/d/1RBKJelye1-uaXCLgWlI1NFs3Ga8igUVzOeTNqDuTPNE) for documentation on the JSON Schema model that describes the structure of CEDAR templates. 
 
