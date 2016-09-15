@@ -29,3 +29,5 @@ As described in the model document, field values are represented as objects and 
          "fullName": { "@value": "Dr. P.I" }
       }
     }
+
+Note that we have added JSON-LD `@context`, `@type`, `@id`, and `@value` fields to provide semantic markup. The `@context` field maps JSON properties to properties in controlled vocabularies; the `@type` field indicates the semantic type of the instance, which in the case above is the Study class in the Radiation Oncology Ontology; the `@id` field gives a unique identifier to the template instance; finally, as mentioned above, the `@value` field is used to store literal values.  
