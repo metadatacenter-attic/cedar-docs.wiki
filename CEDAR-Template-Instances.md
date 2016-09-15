@@ -13,7 +13,7 @@ For example, if we had a template representing a study containing a template fie
       "pi": { "fullName": { "@value": "Dr. P.I." } }
     }
 
-As described in the model document, field values are represented as objects and use the JSON-LD `@value` field to store values. JSON-LD is also used to add significant semantic content to instances. 
+As described in the model document, field values are represented as objects and use the JSON-LD `@value` field to store values. JSON-LD is also used to add significant semantic content to instances. For example, if we added semantic content to instances to add type information to the study template instance, the principal investigator element instances, and the study title and principal investigator fields the final instance could look as follows: 
 
     {
       "@type": "http://semantic-dicom.org/dcm#Study",
