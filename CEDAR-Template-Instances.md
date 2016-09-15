@@ -68,14 +68,12 @@ Here is an example of a complete CEDAR instance containing a complete context de
       "@context": {
         "pav": "http://purl.org/pav/",
         "oslc": "http://open-services.net/ns/core#",
-        "schema": "https://schema.org/"
+        "schema": "https://schema.org/",
+        "studyTitle": "https://schema.org/title",
+        "pi": "https://mschema.org/property/hasPI"
       },
       "@type": "http://semantic-dicom.org/dcm#Study",
       "@id": "https://repo.metadatacenter.org/template_instances/55417",
-       "@context": {
-         "studyTitle": "https://schema.org/title",
-         "pi": "https://mschema.org/property/hasPI"
-      },
       "studyTitle": { "@value": "Immune biomarkers study" },
       "pi": {
          "@type": "https://schema.org/Person",
