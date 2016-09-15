@@ -55,7 +55,7 @@ A JSON-LD `@context` field in an instance defines the `pav` and `oslc` prefixes 
       "oslc": "http://open-services.net/ns/core#"
     }
 
-Each template instance also contains a `schema:isBasedOn` field (where the schema prefix is define by the Schema.org namespace `https://schema.org/`). This field contains the IRI of the template used to specify the instance. A `@context` field must also define this prefix.
+Each template instance also contains a `schema:isBasedOn` field (where the schema prefix is defined by the Schema.org namespace `https://schema.org/`). This field contains the IRI of the template used to specify the instance. A `@context` field must also define this prefix.
 
 Finally, template instances contain a `schema:name` field and a `schema:description` field. These fields allow the user to specify a name and a description for each instance.
 
