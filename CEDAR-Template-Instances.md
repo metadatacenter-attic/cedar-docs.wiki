@@ -79,7 +79,7 @@ Here is an example of a complete CEDAR instance containing a complete context de
          "@type": "https://schema.org/Person",
          "@context": {"fullName": "https://schema.org/name" },
          "fullName": { "@value": "Dr. P.I" }
-      }
+      },
       "schema:isBasedOn": "https://repo.metadatacenter.org/template/4343",
       "pav:createdOn": "2016-06-29T10:58:26-0700",
       "pav:createdBy":  "https://repo.metadatacenter.net/users/6d21a887",
