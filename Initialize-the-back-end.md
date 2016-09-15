@@ -1,3 +1,13 @@
+##Start Infrastructural services##
+
+Issue the following command to start all infra services:
+
+    startinfra
+
+##Create admin user profile in MongoDB##
+
+    cedarat userProfile-createAll
+
 ##Cedar Admin Tool commands##
 
 You must run this commands to initialize the back end:
