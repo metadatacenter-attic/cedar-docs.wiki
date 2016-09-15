@@ -31,3 +31,28 @@ As described in the model document, field values are represented as objects and 
     }
 
 Note that we have added JSON-LD `@context`, `@type`, `@id`, and `@value` fields to provide semantic markup. The `@context` field maps JSON properties to properties in controlled vocabularies; the `@type` field indicates the semantic type of the instance, which in the case above is the Study class in the Radiation Oncology Ontology; the `@id` field gives a unique identifier to the template instance; finally, as mentioned above, the `@value` field is used to store literal values.  
+
+CEDAR instances also contain provenance information. At present, CEDAR defines four provenance fields. These fields are:
+
+`pav:createdOn` This is a [PAV](http://pav-ontology.github.io/pav/) field that specifies a datetime-encoded value indicating when the resource was created.
+
+`pav:createdBy` This is a PAV field that specifies a URI-encoded value indicating who created the resource.
+
+`pav:lastUpdatedOn` This is a PAV field that specifies a datetime-encoded value indicating when the resource was last updated.
+
+`oslc:modifiedBy` This is a URI-encoded field using an [Open Services for Lifecycle Collaboration ontology](http://open-services.net/) term that specifies who updated the resource last.
+
+A JSON-LD `@context` field in an instance defines the `pav` and `oslc` prefixes used by these fields:
+
+   "@context": {
+     "pav": "http://purl.org/pav/",
+     "oslc": "http://open-services.net/ns/core#"
+   }
+
+Here is an example of a set of CEDAR provenance fields:
+
+   "pav:createdOn": "2016-06-29T10:58:26-0700",
+   "pav:createdBy":  "https://repo.metadatacenter.net/users/6d21a887",
+   "pav:lastUpdatedOn": "2016-06-29T10:58:26-0700",
+   "oslc:modifiedBy": "https://repo.metadatacenter.net/users/6d21a887"
+
