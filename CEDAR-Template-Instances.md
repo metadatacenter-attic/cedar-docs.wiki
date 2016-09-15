@@ -1,14 +1,14 @@
 This page describes the structure of the JSON-based metadata instances returned by CEDAR's REST APIs.
 
-The [CEDAR Model](https://docs.google.com/document/d/1RBKJelye1-uaXCLgWlI1NFs3Ga8igUVzOeTNqDuTPNE) used JSON Schema describes the structure of templates, elements, and fields. In turn, the JSON Schema specification of templates, elements, and fields describes the structure of instances of these three resource types. 
+The [CEDAR Model](https://docs.google.com/document/d/1RBKJelye1-uaXCLgWlI1NFs3Ga8igUVzOeTNqDuTPNE) uses JSON Schema to describe the structure of templates, elements, and fields. In turn, the JSON Schema specification of templates, elements, and fields describes the structure of instances of these three resource types. 
 
 While the JSON Schema specification of these resources is relatively complex, the instances are designed to be as simple as possible to enable easy third party processing. 
 
 #### Basic Instances
 
-At the highest level, template instances, element instances, and field instances are represented as basic JSON objects. Nesting is handles using standard JSON fields. If a nested element or field instance is designed to hold multiple values then a standard JSON array is used.
+At the highest level, template instances, element instances, and field instances are represented as basic JSON objects. Nesting is handled using standard JSON fields. If a nested element or field instance is designed to hold multiple values then a standard JSON array is used.
 
-For example, if we had a template representing a study containing a template field with a study title and a nested template element describing a principal investigator a conforming instance could look as follows:
+For example, if we had a template representing a study containing a study title field and a nested template element describing a principal investigator, a conforming instance could look as follows:
 
     {
       "studyTitle": { "@value": "Immune Biomarkers"  },
@@ -17,12 +17,12 @@ For example, if we had a template representing a study containing a template fie
 
 #### Instances with JSON-LD
 
-As described in the model document, field values are represented as objects and use the JSON-LD `@value` field to store values. JSON-LD is also used to add significant semantic content to instances. For example, if we added semantic content to instances to add type information to the study template instance, the principal investigator element instances, and the study title and principal investigator fields the final instance could look as follows: 
+As described in the model document, field values are represented as objects and use the JSON-LD `@value` field to store values. JSON-LD is also used to add significant semantic content to instances. For example, if we added semantic content to instances to add type information to the study, the final instance could look as follows: 
 
     {
       "@type": "http://semantic-dicom.org/dcm#Study",
       "@id": "https://repo.metadatacenter.org/template_instances/55417",
-       "@context": {
+      "@context": {
          "studyTitle": "https://schema.org/title",
          "pi": "https://mschema.org/property/hasPI"
       },
@@ -50,19 +50,18 @@ CEDAR instances also contain provenance information. At present, CEDAR defines f
 
 A JSON-LD `@context` field in an instance defines the `pav` and `oslc` prefixes used by these fields:
 
-    
     "@context": {
       "pav": "http://purl.org/pav/",
       "oslc": "http://open-services.net/ns/core#"
     }
 
-Finally, each template instance contains a `schema:isBasedOn` field (where the schema prefix is define by the Schema.org namespace `https://schema.org/`). This field contains the IRI of the template used to specify the instance. A `@context` field must also define this prefix.
+Each template instance also contains a `schema:isBasedOn` field (where the schema prefix is define by the Schema.org namespace `https://schema.org/`). This field contains the IRI of the template used to specify the instance. A `@context` field must also define this prefix.
+
+Finally, template instances contain a `schema:name` field and a `schema:description` field. These fields allow the user to specify a name and a description for each instance.
 
 #### Example of Complete Instance 
 
 Here is an example of a complete CEDAR instance containing a complete context definition, the `schema:isBasedOn` field and the four CEDAR provenance fields:
-
-    
 
     {
       "@context": {
@@ -84,5 +83,7 @@ Here is an example of a complete CEDAR instance containing a complete context de
       "pav:createdOn": "2016-06-29T10:58:26-0700",
       "pav:createdBy":  "https://repo.metadatacenter.net/users/6d21a887",
       "pav:lastUpdatedOn": "2016-06-29T10:58:26-0700",
-      "oslc:modifiedBy": "https://repo.metadatacenter.net/users/6d21a887"
+      "oslc:modifiedBy": "https://repo.metadatacenter.net/users/6d21a887",
+      "schema:name": "Immune biomarkers",
+      "schema:description": "Basic metadata about an immune biomarkers study coordinated by Dr. P.I"
     }
