@@ -44,15 +44,16 @@ CEDAR instances also contain provenance information. At present, CEDAR defines f
 
 A JSON-LD `@context` field in an instance defines the `pav` and `oslc` prefixes used by these fields:
 
-   "@context": {
-     "pav": "http://purl.org/pav/",
-     "oslc": "http://open-services.net/ns/core#"
-   }
+    
+    "@context": {
+      "pav": "http://purl.org/pav/",
+      "oslc": "http://open-services.net/ns/core#"
+    }
 
 Here is an example of a set of CEDAR provenance fields:
 
-   "pav:createdOn": "2016-06-29T10:58:26-0700",
-   "pav:createdBy":  "https://repo.metadatacenter.net/users/6d21a887",
-   "pav:lastUpdatedOn": "2016-06-29T10:58:26-0700",
-   "oslc:modifiedBy": "https://repo.metadatacenter.net/users/6d21a887"
-
+    
+    "pav:createdOn": "2016-06-29T10:58:26-0700",
+    "pav:createdBy":  "https://repo.metadatacenter.net/users/6d21a887",
+    "pav:lastUpdatedOn": "2016-06-29T10:58:26-0700",
+    "oslc:modifiedBy": "https://repo.metadatacenter.net/users/6d21a887"
