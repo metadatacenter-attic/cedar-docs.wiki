@@ -8,6 +8,10 @@ Issue the following command to start all infra services:
 
     cedarat userProfile-createAll
 
+##Start all microservices##
+
+    startall
+
 ##Cedar Admin Tool commands##
 
 You must run this commands to initialize the back end:
