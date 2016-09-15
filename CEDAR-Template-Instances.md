@@ -4,6 +4,8 @@ The [CEDAR Model](https://docs.google.com/document/d/1RBKJelye1-uaXCLgWlI1NFs3Ga
 
 While the JSON Schema specification of these resources is relatively complex, the instances are designed to be as simple as possible to enable easy third party processing. 
 
+## Basic Instances
+
 At the highest level, template instances, element instances, and field instances are represented as basic JSON objects. Nesting is handles using standard JSON fields. If a nested element or field instance is designed to hold multiple values then a standard JSON array is used.
 
 For example, if we had a template representing a study containing a template field with a study title and a nested template element describing a principal investigator a conforming instance could look as follows:
@@ -12,6 +14,8 @@ For example, if we had a template representing a study containing a template fie
       "studyTitle": { "@value": "Immune Biomarkers"  },
       "pi": { "fullName": { "@value": "Dr. P.I." } }
     }
+
+## Instances with JSON-LD
 
 As described in the model document, field values are represented as objects and use the JSON-LD `@value` field to store values. JSON-LD is also used to add significant semantic content to instances. For example, if we added semantic content to instances to add type information to the study template instance, the principal investigator element instances, and the study title and principal investigator fields the final instance could look as follows: 
 
@@ -32,6 +36,8 @@ As described in the model document, field values are represented as objects and 
 
 Note that we have added JSON-LD `@context`, `@type`, `@id`, and `@value` fields to provide semantic markup. The `@context` field maps JSON properties to properties in controlled vocabularies; the `@type` field indicates the semantic type of the instance, which in the case above is the Study class in the Radiation Oncology Ontology; the `@id` field gives a unique identifier to the template instance; finally, as mentioned above, the `@value` field is used to store literal values.  
 
+# Instance Provenance Information
+
 CEDAR instances also contain provenance information. At present, CEDAR defines four provenance fields. These fields are:
 
 `pav:createdOn` This is a [PAV](http://pav-ontology.github.io/pav/) field that specifies a datetime-encoded value indicating when the resource was created.
@@ -51,6 +57,8 @@ A JSON-LD `@context` field in an instance defines the `pav` and `oslc` prefixes 
     }
 
 Finally, each template instance contains a `schema:isBasedOn` field (where the schema prefix is define by the Schema.org namespace `https://schema.org/`). This field contains the IRI of the template used to specify the instance. A `@context` field must also define this prefix.
+
+## Example of Complete Instance 
 
 Here is an example of a complete CEDAR instance containing a complete context definition, the `schema:isBasedOn` field and the four CEDAR provenance fields:
 
