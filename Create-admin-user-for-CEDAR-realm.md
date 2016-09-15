@@ -24,15 +24,15 @@ Start Keycloak if it is not running:
 * Click "View all users"
 * Click "Add user"
 * Create a user with the ```cedar-admin``` as username. Fill out the other fields as follows:
-** Email: a real email address that you have access to
-** First Name: CEDAR
-** Last Name: Admin
+    * Email: a real email address that you have access to
+    * First Name: CEDAR
+    * Last Name: Admin
 * Save the user
 * Set up a password for the newly created ```cedar-admin``` user
-** Go to the "Credentials" tab
-** Enter the password twice
-** Set the temporary to "Off"
-** Save the information
+    * Go to the "Credentials" tab
+    * Enter the password twice
+    * Set the temporary to "Off"
+* Save the information
 
 ###Set up roles for CEDAR admin user###
 We will need to add the ```view-users```, ```view-profile``` and ```manage-account``` role to the ```cedar-admin``` user to allow the access of profiles.
