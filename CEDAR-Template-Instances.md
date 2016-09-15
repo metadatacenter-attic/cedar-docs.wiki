@@ -50,10 +50,33 @@ A JSON-LD `@context` field in an instance defines the `pav` and `oslc` prefixes 
       "oslc": "http://open-services.net/ns/core#"
     }
 
-Here is an example of a set of CEDAR provenance fields:
+Finally, each template instance contains a `schema:isBasedOn` field (where the schema prefix is define by the Schema.org namespace `https://schema.org/`). This field contains the IRI of the template used to specify the instance. A `@context` field must also define this prefix.
+
+Here is an example of a complete CEDAR instance containing a complete context definition, the `schema:isBasedOn` field and the four CEDAR provenance fields:
 
     
-    "pav:createdOn": "2016-06-29T10:58:26-0700",
-    "pav:createdBy":  "https://repo.metadatacenter.net/users/6d21a887",
-    "pav:lastUpdatedOn": "2016-06-29T10:58:26-0700",
-    "oslc:modifiedBy": "https://repo.metadatacenter.net/users/6d21a887"
+
+    {
+      "@context": {
+        "pav": "http://purl.org/pav/",
+        "oslc": "http://open-services.net/ns/core#",
+        "schema": "https://schema.org/"
+      },
+      "@type": "http://semantic-dicom.org/dcm#Study",
+      "@id": "https://repo.metadatacenter.org/template_instances/55417",
+       "@context": {
+         "studyTitle": "https://schema.org/title",
+         "pi": "https://mschema.org/property/hasPI"
+      },
+      "studyTitle": { "@value": "Immune biomarkers study" },
+      "pi": {
+         "@type": "https://schema.org/Person",
+         "@context": {"fullName": "https://schema.org/name" },
+         "fullName": { "@value": "Dr. P.I" }
+      }
+      "schema:isBasedOn": "https://repo.metadatacenter.org/template/4343",
+      "pav:createdOn": "2016-06-29T10:58:26-0700",
+      "pav:createdBy":  "https://repo.metadatacenter.net/users/6d21a887",
+      "pav:lastUpdatedOn": "2016-06-29T10:58:26-0700",
+      "oslc:modifiedBy": "https://repo.metadatacenter.net/users/6d21a887"
+    }
