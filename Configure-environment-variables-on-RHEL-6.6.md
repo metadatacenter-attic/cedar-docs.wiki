@@ -27,6 +27,13 @@ Add the following lines:
     export CEDAR_ADMIN_USER_UUID="<CEDAR_ADMIN_USER_UUID>"
     #CEDAR Admin user Password
     export CEDAR_ADMIN_USER_PASSWORD="<CEDAR_ADMIN_USER_PASSWORD>"
+    #CEDAR Protractor test users
+    export CEDAR_TEST_USER1="<CEDAR_TEST_USER1>"
+    export CEDAR_TEST_USER1_PASSWORD="<CEDAR_TEST_USER1_PASSWORD>"
+    export CEDAR_TEST_USER2="<CEDAR_TEST_USER2>"
+    export CEDAR_TEST_USER2_PASSWORD="<CEDAR_TEST_USER2_PASSWORD>"
+    export CEDAR_TEST_USER3="<CEDAR_TEST_USER3>"
+    export CEDAR_TEST_USER3_PASSWORD="<CEDAR_TEST_USER3_PASSWORD>"
 
     #Include CEDAR aliases
     source $CEDAR_HOME/cedar-util/bin/profile_include.sh
