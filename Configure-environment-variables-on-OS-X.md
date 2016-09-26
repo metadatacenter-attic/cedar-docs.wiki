@@ -29,10 +29,13 @@ Add the following lines:
     export CEDAR_ADMIN_USER_UUID="<CEDAR_ADMIN_USER_UUID>"
     #CEDAR Admin user Password
     export CEDAR_ADMIN_USER_PASSWORD="<CEDAR_ADMIN_USER_PASSWORD>"
-    #CEDAR Protractor test user name
-    export CEDAR_TEST_USER="<CEDAR_TEST_USER>"
-    #CEDAR Protractor test user password
-    export CEDAR_TEST_PASSWORD="<CEDAR_TEST_PASSWORD>"
+    #CEDAR Protractor test user names and passwords
+    export CEDAR_TEST_USER1="<CEDAR_TEST_USER1>"
+    export CEDAR_TEST_USER1_PASSWORD="<CEDAR_TEST_USER1_PASSWORD>"
+    export CEDAR_TEST_USER2="<CEDAR_TEST_USER2>"
+    export CEDAR_TEST_USER2_PASSWORD="<CEDAR_TEST_USER2_PASSWORD>"
+    export CEDAR_TEST_USER3="<CEDAR_TEST_USER3>"
+    export CEDAR_TEST_USER3_PASSWORD="<CEDAR_TEST_USER3_PASSWORD>"
     #CEDAR Selenium server jar
     export CEDAR_SELENIUM_SERVER_JAR="2.50.1-server.jar"
     #CEDAR Chrome driver
