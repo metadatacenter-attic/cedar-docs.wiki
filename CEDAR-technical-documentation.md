@@ -1,5 +1,5 @@
 ## Documents
-* [CEDAR Model](https://docs.google.com/document/d/1RBKJelye1-uaXCLgWlI1NFs3Ga8igUVzOeTNqDuTPNE/edit?usp=sharing). The CEDAR repository model designed to represent all CEDAR artifacts, such as templates, elements, fields and their instances. A paper describing this model can be found [here](https://metadatacenter.org/open-repository-model-acquiring-knowledge-about-scientific-experiments_).
+* [CEDAR Model](https://docs.google.com/document/d/1RBKJelye1-uaXCLgWlI1NFs3Ga8igUVzOeTNqDuTPNE/edit?usp=sharing) The CEDAR repository model designed to represent all CEDAR artifacts, such as templates, elements, fields and their instances. A paper describing this model can be found [here](https://metadatacenter.org/open-repository-model-acquiring-knowledge-about-scientific-experiments_).
 * [CEDAR Template Instances](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-Template-Instances) Description of the format of metadata template instances in the CEDAR repository.
 * [Getting Started with CEDAR REST APIs](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-REST-APIs) Instructions for interacting with CEDAR REST services
 * [CEDAR Install Guide](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-Server-Install-Guide) Instructions for installing a CEDAR server from scratch
