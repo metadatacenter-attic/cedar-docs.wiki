@@ -48,7 +48,7 @@ Here are some example `curl` commands you can try to retrieve templates and inst
 - Retrieve the content of a particular resource:
 	```
 	curl -H "Content-Type: application/json" -H "Authorization: apiKey 5d188fe8-d52f-4773-9750-698a4d2eb557" \
--X GET --header 'Accept: application/json' 'https://resource.metadatacenter.net/<resourceType>/<resourceId>"
+-X GET --header 'Accept: application/json' "https://resource.metadatacenter.net/<resourceType>/<resourceId>"
 	```
 	with:
     - \<resourceType> = {templates|template_elements|template_instances}
