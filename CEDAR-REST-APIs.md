@@ -15,10 +15,12 @@ You can try these endpoints interactively via the Swagger-generated pages, or yo
 Here are some example `curl` commands you can try to retrieve templates and instances:
 
 - Find **all resources** that match a search query. For 'q=*' all resources will be retrieved. 
+
 	```
 	curl -H "Content-Type: application/json" -H "Authorization: apiKey <yourApiKey>" \
 -X GET "https://resource.metadatacenter.net/search?q=<searchQuery>"
 	```
+
 - Find **all resources of a particular type** that match a search query.
 	```
 	curl -H "Content-Type: application/json" -H "Authorization: apiKey <yourApiKey>" \
