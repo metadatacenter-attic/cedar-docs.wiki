@@ -93,3 +93,27 @@ Here is an example of a complete CEDAR instance containing a context definition,
       "pav:lastUpdatedOn": "2016-06-29T10:58:26-0700",
       "oslc:modifiedBy": "https://repo.metadatacenter.net/users/6d21a887"
     }
+
+Note that this JSON-LD representation can be automatically converted to an RDF representation. 
+Here, for example, is a Turtle representation of the above template instance:
+
+@prefix oslc: <http://open-services.net/ns/core#> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix schema: <https://schema.org/> .
+@prefix mschema: <https://mschema.org/property/> .
+
+    <https://repo.metadatacenter.org/template_instances/55417>
+      a <http://semantic-dicom.org/dcm#Study> ;
+      schema:name "Immune biomarkers"^^xsd:string ;
+      schema:description "Basic metadata about an immune biomarkers study coordinated by Dr. P.I"^^xsd:string ;
+      schema:isBasedOn <https://repo.metadatacenter.org/template/4343> ;
+      oslc:modifiedBy <https://repo.metadatacenter.net/users/6d21a887> ;
+      pav:createdBy <https://repo.metadatacenter.net/users/6d21a887> ;
+      pav:createdOn "2016-06-29T10:58:26-0700"^^xsd:dateTime ;
+      pav:lastUpdatedOn "2016-06-29T10:58:26-0700"^^xsd:dateTime ;
+      mschema:hasPI [
+        a <https://schema.org/Person> ;
+        schema:name "Dr. P.I"^^xsd:string
+      ] ; 
+      schema:title "Immune biomarkers study"^^xsd:string .
