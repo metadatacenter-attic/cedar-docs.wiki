@@ -1,7 +1,7 @@
 Documentation for CEDAR team members.
 
 ## Documents
-* [Relevant papers](https://stanfordmedicine.box.com/s/zp6dhoxidegay1wubmbfkrlfs644kfo2)
+* [Relevant papers](https://metadatacenter.org/research/publications)
 
 ## Team collaboration tools
 (Links are to our team's accounts.)
