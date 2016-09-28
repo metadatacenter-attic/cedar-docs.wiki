@@ -64,10 +64,6 @@ Finally, template instances contain a `schema:name` field and a `schema:descript
 Here is an example of a complete CEDAR instance containing a context definition, the `schema:isBasedOn`, `schema:name` and `schema:description` fields, and the four CEDAR provenance fields:
 
     {
-      "schema:name": "Immune biomarkers",
-      "schema:description": "Basic metadata about an immune biomarkers study coordinated by Dr. P.I",
-      "schema:isBasedOn": "https://repo.metadatacenter.org/template/4343",
-      "@id": "https://repo.metadatacenter.org/template_instances/55417",
       "@context": {
         "pav": "http://purl.org/pav/",
         "oslc": "http://open-services.net/ns/core#",
@@ -81,6 +77,10 @@ Here is an example of a complete CEDAR instance containing a context definition,
         "studyTitle": "https://schema.org/title",
         "pi": "https://mschema.org/property/hasPI",
       },
+      "schema:name": "Immune biomarkers",
+      "schema:description": "Basic metadata about an immune biomarkers study coordinated by Dr. P.I",
+      "schema:isBasedOn": "https://repo.metadatacenter.org/template/4343",
+      "@id": "https://repo.metadatacenter.org/template_instances/55417",
       "@type": "http://semantic-dicom.org/dcm#Study",
       "studyTitle": { "@value": "Immune biomarkers study" },
       "pi": {
