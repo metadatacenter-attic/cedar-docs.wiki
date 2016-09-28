@@ -48,11 +48,16 @@ CEDAR instances also contain provenance information. At present, CEDAR defines f
 
 `oslc:modifiedBy` This is a URI-encoded field using an [Open Services for Lifecycle Collaboration ontology](http://open-services.net/) term that specifies who updated the resource last.
 
-A JSON-LD `@context` field in an instance defines the `pav` and `oslc` prefixes used by these fields:
+A JSON-LD `@context` field in an instance defines the `pav` and `oslc` prefixes used by these fields and specified that the `pav:createdBy` and `oslc:modifiedBy` field value must be URIs and that the `pav:createdOn` and `pav:pastUpdatedOn` fields must by of type `xsd:dateTime`.
 
     "@context": {
       "pav": "http://purl.org/pav/",
-      "oslc": "http://open-services.net/ns/core#"
+      "oslc": "http://open-services.net/ns/core#",
+      "xsd": "http://www.w3.org/2001/XMLSchema#",
+      "pav:createdBy": { "@type": "@id" },
+      "oslc:modifiedBy": { "@type": "@id" },
+      "pav:createdOn": {  "@type": "xsd:dateTime" },
+      "pav:lastUpdatedOn": {  "@type": "xsd:dateTime" }
     }
 
 Each template instance also contains a `schema:isBasedOn` field (where the schema prefix is defined by the Schema.org namespace `https://schema.org/`). This field contains the IRI of the template used to specify the instance. A `@context` field must also define this prefix.
