@@ -64,6 +64,10 @@ Finally, template instances contain a `schema:name` field and a `schema:descript
 Here is an example of a complete CEDAR instance containing a complete context definition, the `schema:isBasedOn`, `schema:name` and `schema:description` fields, and the four CEDAR provenance fields:
 
     {
+      "schema:name": "Immune biomarkers",
+      "schema:description": "Basic metadata about an immune biomarkers study coordinated by Dr. P.I",
+      "schema:isBasedOn": "https://repo.metadatacenter.org/template/4343",
+      "@id": "https://repo.metadatacenter.org/template_instances/55417",
       "@context": {
         "pav": "http://purl.org/pav/",
         "oslc": "http://open-services.net/ns/core#",
@@ -72,18 +76,14 @@ Here is an example of a complete CEDAR instance containing a complete context de
         "pi": "https://mschema.org/property/hasPI"
       },
       "@type": "http://semantic-dicom.org/dcm#Study",
-      "@id": "https://repo.metadatacenter.org/template_instances/55417",
       "studyTitle": { "@value": "Immune biomarkers study" },
       "pi": {
          "@type": "https://schema.org/Person",
          "@context": {"fullName": "https://schema.org/name" },
          "fullName": { "@value": "Dr. P.I" }
       },
-      "schema:isBasedOn": "https://repo.metadatacenter.org/template/4343",
       "pav:createdOn": "2016-06-29T10:58:26-0700",
       "pav:createdBy":  "https://repo.metadatacenter.net/users/6d21a887",
       "pav:lastUpdatedOn": "2016-06-29T10:58:26-0700",
-      "oslc:modifiedBy": "https://repo.metadatacenter.net/users/6d21a887",
-      "schema:name": "Immune biomarkers",
-      "schema:description": "Basic metadata about an immune biomarkers study coordinated by Dr. P.I"
+      "oslc:modifiedBy": "https://repo.metadatacenter.net/users/6d21a887"
     }
