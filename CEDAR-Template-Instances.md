@@ -59,9 +59,9 @@ Each template instance also contains a `schema:isBasedOn` field (where the schem
 
 Finally, template instances contain a `schema:name` field and a `schema:description` field. These fields allow the user to specify a name and a description for each instance.
 
-#### Example of Complete Instance 
+#### Example of Complete Template Instance 
 
-Here is an example of a complete CEDAR instance containing a context definition, `@id` and `@type` fields, the `schema:isBasedOn`, `schema:name` and `schema:description` fields, and the four CEDAR provenance fields:
+Here is an example of a complete CEDAR template instance containing a context definition, `@id` and `@type` fields, the `schema:isBasedOn`, `schema:name` and `schema:description` fields, the four CEDAR provenance fields, and the nested user-defined `studyTitle` field and `pi` element:
 
     {
       "@context": {
@@ -91,7 +91,7 @@ Here is an example of a complete CEDAR instance containing a context definition,
          "@type": "https://schema.org/Person",
          "@context": { "fullName": "https://schema.org/name" },
          "fullName": { "@value": "Dr. P.I" }
-      },
+      }
     }
 
 Note that this JSON-LD representation can be automatically converted to an RDF representation. 
