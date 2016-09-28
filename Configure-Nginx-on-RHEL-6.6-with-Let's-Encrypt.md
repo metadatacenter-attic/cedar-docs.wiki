@@ -83,6 +83,8 @@ _Note: This content is included in the ```http``` block if the main configuratio
       ssl_protocols       TLSv1 TLSv1.1 TLSv1.2;
       ssl_ciphers         HIGH:!aNULL:!eNULL:!EXPORT:!DES:!MD5:!PSK:!RC4;
       location / {
+          allow           <HOST_IP>;
+          deny            all;
           proxy_pass      http://cedar-backend-template;
       }
     }
@@ -209,6 +211,8 @@ _Note: This content is included in the ```http``` block if the main configuratio
       ssl_protocols       TLSv1 TLSv1.1 TLSv1.2;
       ssl_ciphers         HIGH:!aNULL:!eNULL:!EXPORT:!DES:!MD5:!PSK:!RC4;
       location / {
+          allow           <HOST_IP>;
+          deny            all;
           proxy_pass      http://cedar-backend-folder;
       }
     }
