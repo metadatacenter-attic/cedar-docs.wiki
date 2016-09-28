@@ -1,4 +1,4 @@
-CEDAR artifacts are hosed on [BMIR's Nexus server](https://nexus.bmir.stanford.edu/).
+CEDAR artifacts are hosted on [BMIR's Nexus server](https://nexus.bmir.stanford.edu/).
 
 A user called <tt>cedar</tt> that has administrative access on this server. The password is in the CEDAR password stash.
 
