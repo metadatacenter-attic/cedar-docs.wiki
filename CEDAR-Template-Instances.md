@@ -97,12 +97,12 @@ Here is an example of a complete CEDAR instance containing a context definition,
 Note that this JSON-LD representation can be automatically converted to an RDF representation. 
 Here, for example, is a Turtle representation of the above template instance:
 
-@prefix oslc: <http://open-services.net/ns/core#> .
-@prefix pav: <http://purl.org/pav/> .
-@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-@prefix schema: <https://schema.org/> .
-@prefix mschema: <https://mschema.org/property/> .
-
+    @prefix oslc: <http://open-services.net/ns/core#> .
+    @prefix pav: <http://purl.org/pav/> .
+    @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+    @prefix schema: <https://schema.org/> .
+    @prefix mschema: <https://mschema.org/property/> .
+    
     <https://repo.metadatacenter.org/template_instances/55417>
       a <http://semantic-dicom.org/dcm#Study> ;
       schema:name "Immune biomarkers"^^xsd:string ;
