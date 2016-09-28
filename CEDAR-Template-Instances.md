@@ -72,8 +72,14 @@ Here is an example of a complete CEDAR instance containing a context definition,
         "pav": "http://purl.org/pav/",
         "oslc": "http://open-services.net/ns/core#",
         "schema": "https://schema.org/",
+        "xsd": "http://www.w3.org/2001/XMLSchema#",
+        "schema:isBasedOn": { "@type": "@id" },
+        "pav:createdBy": { "@type": "@id" }
+        "oslc:modifiedBy": { "@type": "@id" }
+        "pav:createdOn": {  "@type": "xsd:dateTime" },
+        "pav:lastUpdatedOn": {  "@type": "xsd:dateTime" },
         "studyTitle": "https://schema.org/title",
-        "pi": "https://mschema.org/property/hasPI"
+        "pi": "https://mschema.org/property/hasPI",
       },
       "@type": "http://semantic-dicom.org/dcm#Study",
       "studyTitle": { "@value": "Immune biomarkers study" },
