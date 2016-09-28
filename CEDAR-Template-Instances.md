@@ -79,7 +79,7 @@ Here is an example of a complete CEDAR instance containing a complete context de
       "studyTitle": { "@value": "Immune biomarkers study" },
       "pi": {
          "@type": "https://schema.org/Person",
-         "@context": {"fullName": "https://schema.org/name" },
+         "@context": { "fullName": "https://schema.org/name" },
          "fullName": { "@value": "Dr. P.I" }
       },
       "pav:createdOn": "2016-06-29T10:58:26-0700",
