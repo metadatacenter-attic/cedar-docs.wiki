@@ -75,7 +75,7 @@ Here is an example of a complete CEDAR instance containing a context definition,
         "pav:createdOn": {  "@type": "xsd:dateTime" },
         "pav:lastUpdatedOn": {  "@type": "xsd:dateTime" },
         "studyTitle": "https://schema.org/title",
-        "pi": "https://mschema.org/property/hasPI",
+        "pi": "https://mschema.org/property/hasPI"
       },
       "schema:name": "Immune biomarkers",
       "schema:description": "Basic metadata about an immune biomarkers study coordinated by Dr. P.I",
