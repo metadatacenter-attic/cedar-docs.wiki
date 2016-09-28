@@ -30,6 +30,11 @@ Copy keycloak.json file into folder server
 
     cp $CEDAR_HOME/keycloak.json $CEDAR_HOME/cedar-folder-server/cedar-folder-server-play/conf/.
 
+###Configure the repo server
+Copy keycloak.json file into repo server
+
+    cp $CEDAR_HOME/keycloak.json $CEDAR_HOME/cedar-repo-server/cedar-repo-server-play/conf/.
+
 ###Configure the admin tools
 Copy keycloak.json file into admin tools
 
