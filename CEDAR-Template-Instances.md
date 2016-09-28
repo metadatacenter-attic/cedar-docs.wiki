@@ -61,7 +61,7 @@ Finally, template instances contain a `schema:name` field and a `schema:descript
 
 #### Example of Complete Instance 
 
-Here is an example of a complete CEDAR instance containing a complete context definition, the `schema:isBasedOn` field and the four CEDAR provenance fields:
+Here is an example of a complete CEDAR instance containing a complete context definition, the `schema:isBasedOn` field, and the four CEDAR provenance fields:
 
     {
       "@context": {
