@@ -1,4 +1,6 @@
-First built the current snapshot version of the parent and all project repos:
+First [https://github.com/metadatacenter/cedar-docs/wiki/Configuring-Maven-to-use-the-CEDAR-Nexus-Server configure Maven to use the CEDAR Nexus server].
+
+Then build the current snapshot version of the parent and all project repos:
 
   cd cedar-parent
   mcit
