@@ -99,6 +99,8 @@ Here is an example of a complete CEDAR template instance containing a context de
       }
     }
 
+#### Representing Template Instances as RDF
+
 Note that this JSON-LD representation can be automatically converted to an RDF representation. 
 Here, for example, is a Turtle representation of the above template instance:
 
