@@ -74,8 +74,8 @@ Here is an example of a complete CEDAR instance containing a context definition,
         "schema": "https://schema.org/",
         "xsd": "http://www.w3.org/2001/XMLSchema#",
         "schema:isBasedOn": { "@type": "@id" },
-        "pav:createdBy": { "@type": "@id" }
-        "oslc:modifiedBy": { "@type": "@id" }
+        "pav:createdBy": { "@type": "@id" },
+        "oslc:modifiedBy": { "@type": "@id" },
         "pav:createdOn": {  "@type": "xsd:dateTime" },
         "pav:lastUpdatedOn": {  "@type": "xsd:dateTime" },
         "studyTitle": "https://schema.org/title",
