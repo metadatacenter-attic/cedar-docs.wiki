@@ -42,9 +42,9 @@ CEDAR instances also contain provenance information. At present, CEDAR defines f
 
 `pav:createdOn` This is a [PAV](http://pav-ontology.github.io/pav/) field that specifies a datetime-encoded value indicating when the resource was created.
 
-`pav:createdBy` This is a PAV](http://pav-ontology.github.io/pav/) field that specifies a URI-encoded value indicating who created the resource.
+`pav:createdBy` This is a [PAV](http://pav-ontology.github.io/pav/) field that specifies a URI-encoded value indicating who created the resource.
 
-`pav:lastUpdatedOn` This is a PAV](http://pav-ontology.github.io/pav/) field that specifies a datetime-encoded value indicating when the resource was last updated.
+`pav:lastUpdatedOn` This is a [PAV](http://pav-ontology.github.io/pav/) field that specifies a datetime-encoded value indicating when the resource was last updated.
 
 `oslc:modifiedBy` This is a URI-encoded field using an [Open Services for Lifecycle Collaboration ontology](http://open-services.net/) term that specifies who updated the resource last.
 
