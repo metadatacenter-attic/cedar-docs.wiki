@@ -6,9 +6,9 @@ While the JSON Schema specification of these resources is relatively complex, th
 
 #### Basic Instances
 
-At the highest level, template instances, element instances, and field instances are represented as basic JSON objects. Nesting is handled using standard JSON fields. If a nested element or field instance is designed to hold multiple values then a standard JSON array is used.
+Template instances, element instances, and field instances are represented as JSON objects. Element and field nesting is handled using standard JSON fields. If a nested element or field instance is designed to hold multiple values then a JSON array is used.
 
-For example, if we had a template representing a study containing a study title field and a nested template element describing a principal investigator, a conforming instance could look as follows:
+For example, if we have a template representing a study containing a study title field and a nested template element describing a principal investigator, a conforming instance could look as follows:
 
     {
       "studyTitle": { "@value": "Immune Biomarkers"  },
@@ -17,7 +17,7 @@ For example, if we had a template representing a study containing a study title 
 
 #### Instances with JSON-LD
 
-As described in the model document, field values are represented as objects and use the JSON-LD `@value` field to store values. JSON-LD is also used to add significant semantic content to instances. For example, if we added semantic content to instances to add type information to the study, the enhanced instance could look as follows: 
+As described in the model document, field values are represented as JSON objects and use the JSON-LD `@value` field to store values. JSON-LD is also used to add significant semantic content to instances. For example, if we added semantic content to instances to add type information to the study, the enhanced instance could look as follows: 
 
     {
       "@type": "http://semantic-dicom.org/dcm#Study",
