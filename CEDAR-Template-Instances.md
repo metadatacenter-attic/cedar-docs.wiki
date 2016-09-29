@@ -34,7 +34,7 @@ As described in the model document, field values are represented as JSON objects
       }
     }
 
-Note that we have added JSON-LD `@context`, `@type`, `@id`, and `@value` fields to provide semantic markup. The `@context` field maps JSON properties to properties in controlled vocabularies; the `@type` field indicates the semantic type of the instance, which in the case above is the Study class in the Radiation Oncology Ontology; the `@id` field gives a unique identifier to the template instance; finally, as mentioned above, the `@value` field is used to store literal values.  
+Here we have added JSON-LD `@context`, `@type`, `@id`, and `@value` fields to provide semantic markup. The `@context` field maps JSON properties to properties in controlled vocabularies; the `@type` field indicates the semantic type of the instance, which in the case above is the Study class in the Radiation Oncology Ontology; the `@id` field gives a unique identifier to the template instance; finally, as mentioned above, the `@value` field is used to store literal values.  
 
 #### Instance Provenance Information
 
@@ -42,13 +42,13 @@ CEDAR instances also contain provenance information. At present, CEDAR defines f
 
 `pav:createdOn` This is a [PAV](http://pav-ontology.github.io/pav/) field that specifies a datetime-encoded value indicating when the resource was created.
 
-`pav:createdBy` This is a PAV field that specifies a URI-encoded value indicating who created the resource.
+`pav:createdBy` This is a PAV](http://pav-ontology.github.io/pav/) field that specifies a URI-encoded value indicating who created the resource.
 
-`pav:lastUpdatedOn` This is a PAV field that specifies a datetime-encoded value indicating when the resource was last updated.
+`pav:lastUpdatedOn` This is a PAV](http://pav-ontology.github.io/pav/) field that specifies a datetime-encoded value indicating when the resource was last updated.
 
 `oslc:modifiedBy` This is a URI-encoded field using an [Open Services for Lifecycle Collaboration ontology](http://open-services.net/) term that specifies who updated the resource last.
 
-A JSON-LD `@context` field in an instance defines the `pav` and `oslc` prefixes used by these fields and specified that the `pav:createdBy` and `oslc:modifiedBy` field value must be URIs and that the `pav:createdOn` and `pav:pastUpdatedOn` fields must by of type `xsd:dateTime`.
+A JSON-LD `@context` field in an instance defines the `pav` and `oslc` prefixes used by these fields and specified that the `pav:createdBy` and `oslc:modifiedBy` field value must be URIs and that the `pav:createdOn` and `pav:pastUpdatedOn` fields must by of type `xsd:dateTime`. The `xsd` prefix is also defined for the [XML Schema](https://www.w3.org/TR/xmlschema-2/) namespace.
 
     "@context": {
       "pav": "http://purl.org/pav/",
