@@ -85,7 +85,7 @@ Here is an example of a complete CEDAR template instance containing a context de
       "@id": "https://repo.metadatacenter.org/template_instances/55417",
       "@type": "http://semantic-dicom.org/dcm#Study",
       "schema:name": "Immune biomarkers",
-      "schema:description": "Basic metadata about an immune biomarkers study coordinated by Dr. P.I",
+      "schema:description": "Metadata about an immune biomarkers study",
       "schema:isBasedOn": "https://repo.metadatacenter.org/template/4343",
       "pav:createdOn": "2016-06-29T10:58:26-0700",
       "pav:createdBy":  "https://repo.metadatacenter.net/users/6d21a887",
@@ -102,6 +102,8 @@ Here is an example of a complete CEDAR template instance containing a context de
 Note that the JSON-LD markup and CEDAR-specific fields can often be ignored by third party software. In the case of the example above, the relevant raw data is as follows:
 
     {
+      "schema:name": "Immune biomarkers",
+      "schema:description": "Metadata about an immune biomarkers study",
       "studyTitle": { "@value": "Immune biomarkers study" },
       "pi": { "fullName": { "@value": "Dr. P.I" } }
     }
@@ -120,7 +122,7 @@ Here, for example, is a Turtle representation of the above template instance:
     <https://repo.metadatacenter.org/template_instances/55417>
       a <http://semantic-dicom.org/dcm#Study> ;
       schema:name "Immune biomarkers"^^xsd:string ;
-      schema:description "Basic metadata about an immune biomarkers study coordinated by Dr. P.I"^^xsd:string ;
+      schema:description "Metadata about an immune biomarkers study"^^xsd:string ;
       schema:isBasedOn <https://repo.metadatacenter.org/template/4343> ;
       oslc:modifiedBy <https://repo.metadatacenter.net/users/6d21a887> ;
       pav:createdBy <https://repo.metadatacenter.net/users/6d21a887> ;
