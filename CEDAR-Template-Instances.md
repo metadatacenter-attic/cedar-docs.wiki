@@ -99,7 +99,11 @@ Here is an example of a complete CEDAR template instance containing a context de
       }
     }
 
-Note that the JSON-LD markup and CEDAR-specific fields can often be ignored by third party software. In the case of the example above, the relevant raw data is as follows:
+#### Processing Template Instances
+
+Note that the JSON-LD markup and CEDAR-specific fields can optionally be ignored by third party software. If the JSON-LD `@context`, `@type` and `@id` fields, plus the CEDAR `schema:name`, `schema:description`, `schema:isBasedOn`, `pav:createdOn`,  `pav:createdBy`, `pav:lastUpdatedOn`, and `oslc:modifiedBy` fields are (recursively) removed from instances then the raw data payload remains.
+
+In the case of the example above, the relevant raw data is as follows:
 
     {
       "studyTitle": { "@value": "Immune biomarkers study" },
