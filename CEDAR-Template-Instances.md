@@ -102,8 +102,6 @@ Here is an example of a complete CEDAR template instance containing a context de
 Note that the JSON-LD markup and CEDAR-specific fields can often be ignored by third party software. In the case of the example above, the relevant raw data is as follows:
 
     {
-      "schema:name": "Immune biomarkers",
-      "schema:description": "Metadata about an immune biomarkers study",
       "studyTitle": { "@value": "Immune biomarkers study" },
       "pi": { "fullName": { "@value": "Dr. P.I" } }
     }
