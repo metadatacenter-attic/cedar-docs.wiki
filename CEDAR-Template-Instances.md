@@ -47,13 +47,40 @@ Here we have added JSON-LD `@context`, `@type`, and `@id` fields to provide sema
 
 CEDAR instances also contain provenance information. At present, CEDAR defines four provenance fields. These fields are:
 
-`pav:createdOn` This is a [PAV](http://pav-ontology.github.io/pav/) field that specifies a datetime-encoded value indicating when the resource was created.
-
-`pav:createdBy` This is a [PAV](http://pav-ontology.github.io/pav/) field that specifies a URI-encoded value indicating who created the resource.
-
-`pav:lastUpdatedOn` This is a [PAV](http://pav-ontology.github.io/pav/) field that specifies a datetime-encoded value indicating when the resource was last updated.
-
-`oslc:modifiedBy` This is a URI-encoded field using an [Open Services for Lifecycle Collaboration ontology](http://open-services.net/) term that specifies who updated the resource last.
+<table>
+<tr>
+<td>
+pav:createdOn
+</td>
+<td>
+This is a Provenance and Versioning Ontology(PAV) field that specifies a datetime-encoded value indicating when the resource was created.
+</td>
+</tr>
+<tr>
+<td>
+pav:createdBy
+</td>
+<td>
+This is a PAV field that specifies a URI-encoded value indicating who created the resource.
+</td>
+</tr>
+<tr>
+<td>
+pav:lastUpdatedOn
+</td>
+<td>
+This is a PAV field that specifies a datetime-encoded value indicating when the resource was last updated.
+</td>
+</tr>
+<tr>
+<td>
+oslc:modifiedBy
+</td>
+<td>
+This is a URI-encoded field using an Open Services for Lifecycle Collaboration ontology (OSLC) term that specifies who updated the resource last.
+</td>
+</tr>
+</table>
 
 Each template instance also contains a `schema:isBasedOn` field (where the schema prefix is defined by the Schema.org namespace `https://schema.org/`). This field contains the IRI of the template used to specify the instance. A `@context` field must also define this prefix.
 
