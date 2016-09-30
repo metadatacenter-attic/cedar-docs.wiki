@@ -12,7 +12,10 @@ For example, if we have a template representing a study containing a study title
 
     {
       "studyTitle": { "@value": "Immune Biomarkers"  },
-      "pi": { "fullName": { "@value": "Dr. P.I." } }
+      "pi": { 
+        "fullName": { "@value": "Dr. P.I." }, 
+        "address": { "@value": "Stanford, CA 94305, USA" } 
+      }
     }
 
 ### Instances with JSON-LD
@@ -23,14 +26,18 @@ As described in the model document, field values are represented as JSON objects
       "@type": "http://semantic-dicom.org/dcm#Study",
       "@id": "https://repo.metadatacenter.org/template_instances/55417",
       "@context": {
-         "studyTitle": "https://schema.org/title",
-         "pi": "https://mschema.org/property/hasPI"
+         "studyTitle": "https://myschema.org/property/hasStudyTitle",
+         "pi": "https://myschema.org/property/hasPI"
       },
       "studyTitle": { "@value": "Immune biomarkers study" },
       "pi": {
          "@type": "https://schema.org/Person",
-         "@context": {"fullName": "https://schema.org/name" },
-         "fullName": { "@value": "Dr. P.I" }
+         "@context": { 
+            "fullName": "https://schema.org/name" 
+            "address": "https://schema.org/address" 
+          },
+         "fullName": { "@value": "Dr. P.I" },
+         "address": { "@value": "Stanford, CA 94305, USA" } 
       }
     }
 
@@ -48,21 +55,23 @@ CEDAR instances also contain provenance information. At present, CEDAR defines f
 
 `oslc:modifiedBy` This is a URI-encoded field using an [Open Services for Lifecycle Collaboration ontology](http://open-services.net/) term that specifies who updated the resource last.
 
-A JSON-LD `@context` field in an instance defines the `pav` and `oslc` prefixes used by these fields and specified that the `pav:createdBy` and `oslc:modifiedBy` field value must be URIs and that the `pav:createdOn` and `pav:pastUpdatedOn` fields must by of type `xsd:dateTime`. The `xsd` prefix is also defined for the [XML Schema](https://www.w3.org/TR/xmlschema-2/) namespace.
+Each template instance also contains a `schema:isBasedOn` field (where the schema prefix is defined by the Schema.org namespace `https://schema.org/`). This field contains the IRI of the template used to specify the instance. A `@context` field must also define this prefix.
+
+Finally, template instances contain a `schema:name` field and a `schema:description` field. These fields allow the user to specify a name and a description for each instance.
+
+A JSON-LD `@context` field in an instance defines the `pav`, `oslc` and `schema` prefixes used by these fields. It also specifies that the `pav:createdBy`, `oslc:modifiedBy`, and `schema:isBasedOn` field value must be URIs, that the `pav:createdOn` and `pav:pastUpdatedOn` fields must by of type `xsd:dateTime`. The `xsd` prefix is also defined for the [XML Schema](https://www.w3.org/TR/xmlschema-2/) namespace.
 
     "@context": {
       "pav": "http://purl.org/pav/",
       "oslc": "http://open-services.net/ns/core#",
+      "schema": "https://schema.org/",
       "xsd": "http://www.w3.org/2001/XMLSchema#",
-      "pav:createdBy": { "@type": "@id" },
       "oslc:modifiedBy": { "@type": "@id" },
       "pav:createdOn": {  "@type": "xsd:dateTime" },
       "pav:lastUpdatedOn": {  "@type": "xsd:dateTime" }
+      "pav:createdBy": { "@type": "@id" },
+      "schema:isBasedOn": { "@type": "@id" }
     }
-
-Each template instance also contains a `schema:isBasedOn` field (where the schema prefix is defined by the Schema.org namespace `https://schema.org/`). This field contains the IRI of the template used to specify the instance. A `@context` field must also define this prefix.
-
-Finally, template instances contain a `schema:name` field and a `schema:description` field. These fields allow the user to specify a name and a description for each instance.
 
 ### Example of Complete Template Instance 
 
@@ -74,13 +83,13 @@ Here is an example of a complete CEDAR template instance containing a context de
         "oslc": "http://open-services.net/ns/core#",
         "schema": "https://schema.org/",
         "xsd": "http://www.w3.org/2001/XMLSchema#",
-        "schema:isBasedOn": { "@type": "@id" },
-        "pav:createdBy": { "@type": "@id" },
         "oslc:modifiedBy": { "@type": "@id" },
         "pav:createdOn": {  "@type": "xsd:dateTime" },
-        "pav:lastUpdatedOn": {  "@type": "xsd:dateTime" },
-        "studyTitle": "https://schema.org/title",
-        "pi": "https://mschema.org/property/hasPI"
+        "pav:lastUpdatedOn": {  "@type": "xsd:dateTime" }
+        "pav:createdBy": { "@type": "@id" },
+        "schema:isBasedOn": { "@type": "@id" },
+        "studyTitle": "https://myschema.org/property/hasStudyTitle",
+        "pi": "https://myschema.org/property/hasPI"
       },
       "@id": "https://repo.metadatacenter.org/template_instances/55417",
       "@type": "http://semantic-dicom.org/dcm#Study",
@@ -94,8 +103,12 @@ Here is an example of a complete CEDAR template instance containing a context de
       "studyTitle": { "@value": "Immune biomarkers study" },
       "pi": {
          "@type": "https://schema.org/Person",
-         "@context": { "fullName": "https://schema.org/name" },
-         "fullName": { "@value": "Dr. P.I" }
+         "@context": { 
+            "fullName": "https://schema.org/name",
+            "address": "https://schema.org/address"
+         },
+         "fullName": { "@value": "Dr. P.I" },
+         "address": { "@value": "Stanford, CA 94305, USA" }
       }
     }
 
@@ -107,7 +120,9 @@ In the case of the example above, the relevant raw data is as follows:
 
     {
       "studyTitle": { "@value": "Immune biomarkers study" },
-      "pi": { "fullName": { "@value": "Dr. P.I" } }
+      "pi": { 
+        "fullName": { "@value": "Dr. P.I" },
+        "address": { "@value": "Stanford, CA 94305, USA" }
     }
 
 ### Representing Template Instances as RDF
@@ -119,7 +134,7 @@ Here, for example, is a Turtle representation of the above template instance:
     @prefix pav: <http://purl.org/pav/> .
     @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
     @prefix schema: <https://schema.org/> .
-    @prefix mschema: <https://mschema.org/property/> .
+    @prefix myschema: <https://myschema.org/property/> .
     
     <https://repo.metadatacenter.org/template_instances/55417>
       a <http://semantic-dicom.org/dcm#Study> ;
@@ -130,8 +145,9 @@ Here, for example, is a Turtle representation of the above template instance:
       pav:createdBy <https://repo.metadatacenter.net/users/6d21a887> ;
       pav:createdOn "2016-06-29T10:58:26-0700"^^xsd:dateTime ;
       pav:lastUpdatedOn "2016-06-29T10:58:26-0700"^^xsd:dateTime ;
-      schema:title "Immune biomarkers study"^^xsd:string ;
-      mschema:hasPI [
+      myschema:hasStudyTitle "Immune biomarkers study"^^xsd:string ;
+      myschema:hasPI [
         a <https://schema.org/Person> ;
-        schema:name "Dr. P.I"^^xsd:string
+        schema:name "Dr. P.I"^^xsd:string,
+        schema:address "Stanford, CA 94305, USA"^^xsd:string
       ] .
