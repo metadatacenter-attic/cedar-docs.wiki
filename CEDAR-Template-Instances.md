@@ -165,16 +165,16 @@ Here, for example, is a Turtle representation of the above template instance:
     
     <https://repo.metadatacenter.org/template_instances/55417>
       a <http://semantic-dicom.org/dcm#Study> ;
-      schema:name "Immune biomarkers"^^xsd:string ;
+      schema:name "Immune biomarkers" ;
       schema:description "Metadata about an immune biomarkers study"^^xsd:string ;
       schema:isBasedOn <https://repo.metadatacenter.org/template/4343> ;
       oslc:modifiedBy <https://repo.metadatacenter.net/users/6d21a887> ;
       pav:createdBy <https://repo.metadatacenter.net/users/6d21a887> ;
       pav:createdOn "2016-06-29T10:58:26-0700"^^xsd:dateTime ;
       pav:lastUpdatedOn "2016-06-29T10:58:26-0700"^^xsd:dateTime ;
-      myschema:hasStudyTitle "Immune biomarkers study"^^xsd:string ;
+      myschema:hasStudyTitle "Immune biomarkers study" ;
       myschema:hasPI [
         a <https://schema.org/Person> ;
-        schema:name "Dr. P.I"^^xsd:string,
-        schema:address "Stanford, CA 94305, USA"^^xsd:string
+        schema:name "Dr. P.I",
+        schema:address "Stanford, CA 94305, USA"
       ] .
