@@ -18,7 +18,7 @@ For example, if we have a template representing a study containing a study title
       }
     }
 
-### Instances enhanced with JSON-LD
+### Enhancing Instances with JSON-LD
 
 As described in the model document, field values are represented as JSON objects and use the JSON-LD `@value` field to store values. JSON-LD is also used to add significant semantic content to instances. For example, if we added semantic content to instances to add type information to the study, the enhanced instance could look as follows: 
 
