@@ -4,7 +4,7 @@ The [CEDAR Model](https://docs.google.com/document/d/1RBKJelye1-uaXCLgWlI1NFs3Ga
 
 While the specification of templates, elements, and fields is relatively complex, the instances are designed to be very simple to process. 
 
-### Basic Instances
+### Basic Template, Element, and Field Instances
 
 Template instances, element instances, and field instances are represented as JSON objects. Element and field nesting is handled using standard JSON fields. If a nested element or field instance is designed to hold multiple values then a JSON array is used. Field values are stored in a `@value` field inside the field object.
 
