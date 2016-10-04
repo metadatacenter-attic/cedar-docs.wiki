@@ -4,7 +4,7 @@ The [CEDAR Model](https://docs.google.com/document/d/1RBKJelye1-uaXCLgWlI1NFs3Ga
 
 While the specification of templates, elements, and fields is relatively complex, the instances are designed to be very simple to process. 
 
-### Basic Instances
+### Basic Template Instances
 
 Template instances, element instances, and field instances are represented as JSON objects. Element and field nesting is handled using standard JSON fields. If a nested element or field instance is designed to hold multiple values then a JSON array is used. Field values are stored in a `@value` field inside the field object.
 
@@ -18,7 +18,7 @@ For example, if we have a template representing a study containing a study title
       }
     }
 
-### Enhancing Instances with JSON-LD
+### Enhancing Template Instances with JSON-LD
 
 As described in the model document, field values are represented as JSON objects and use the JSON-LD `@value` field to store values. JSON-LD is also used to add significant semantic content to instances. For example, if we added semantic content to instances to add type information to the study, the enhanced instance could look as follows: 
 
@@ -43,7 +43,7 @@ As described in the model document, field values are represented as JSON objects
 
 Here we have added JSON-LD `@context`, `@type`, and `@id` fields to provide semantic markup. The `@context` field maps JSON properties to properties in controlled vocabularies; the `@type` field indicates the semantic type of the instance, which in the case above is the Study class in the Radiation Oncology Ontology; the `@id` field gives a unique identifier to the template instance; finally, as mentioned above, the `@value` field is used to store literal values.  
 
-### Instance Provenance Information
+### Template Instance Provenance Information
 
 CEDAR instances also contain provenance information. At present, CEDAR defines four provenance fields. These fields are:
 
