@@ -1,7 +1,7 @@
 Documentation for CEDAR team members.
 
 ## Documents
-* [Relevant papers](https://metadatacenter.org/research/publications)
+* [CEDAR Publications](https://metadatacenter.org/research/publications)
 
 ## Team collaboration tools
 (Links are to our team's accounts.)
