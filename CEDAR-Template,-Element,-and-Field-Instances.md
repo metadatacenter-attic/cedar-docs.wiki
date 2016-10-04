@@ -1,6 +1,6 @@
 This page describes the structure of CEDAR's JSON-based metadata instances.
 
-The CEDAR Model specifies the structure of the three core CEDAR structural artifacts: templates, elements, and fields. (A paper describing this model can be found [here](https://metadatacenter.org/open-repository-model-acquiring-knowledge-about-scientific-experiments); a full specification of the model is available [here](https://metadatacenter.org/tools-training/outreach/cedar-template-model-v10). In turn, these artifacts - which are represented using JSON Schema - specify the structure of instances derived from them. 
+The CEDAR Model specifies the structure of the three core CEDAR structural artifacts: templates, elements, and fields. (A paper describing this model can be found [here](https://metadatacenter.org/open-repository-model-acquiring-knowledge-about-scientific-experiments); a full specification of the model is available [here](https://metadatacenter.org/tools-training/outreach/cedar-template-model-v10)). In turn, these artifacts - which are represented using JSON Schema - specify the structure of instances derived from them. 
 
 While the specification of templates, elements, and fields is relatively complex, the instances are designed to be very simple to process. 
 
