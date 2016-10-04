@@ -6,7 +6,7 @@ While the specification of templates, elements, and fields is relatively complex
 
 ### Basic Template, Element, and Field Instances
 
-Template instances, element instances, and field instances are represented as JSON objects. Element and field nesting is handled using standard JSON fields. If a nested element or field instance is designed to hold multiple values then a JSON array is used. Field values are stored in a `@value` field inside the field object.
+Template instances, element instances, and field instances are represented as JSON objects. Element and field nesting is handled using standard JSON object and field nesting. If a nested element or field instance is designed to hold multiple values then a JSON array is used. Field values are stored in a `@value` field inside the field object.
 
 For example, if we have a template representing a study containing a study title field and a nested template element describing a principal investigator, a conforming instance could look as follows:
 
