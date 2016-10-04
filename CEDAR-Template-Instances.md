@@ -1,8 +1,8 @@
 This page describes the structure of the JSON-based metadata instances returned by CEDAR's REST APIs.
 
-The [CEDAR Model](https://docs.google.com/document/d/1RBKJelye1-uaXCLgWlI1NFs3Ga8igUVzOeTNqDuTPNE) uses JSON Schema to describe the structure of templates, elements, and fields. In turn, the JSON Schema specification of templates, elements, and fields describes the structure of instances of these three resource types. 
+The [CEDAR Model](https://docs.google.com/document/d/1RBKJelye1-uaXCLgWlI1NFs3Ga8igUVzOeTNqDuTPNE) specifies the structure of the three core CEDAR structural artifacts: templates, elements, and fields. In turn, these artifacts, which are represented using JSON Schema, specify the structure of instances derived from them. 
 
-While the JSON Schema specification of these resources is relatively complex, the instances are designed to be very simple to process. 
+While the specification of templates, elements, and fields is relatively complex, the instances are designed to be very simple to process. 
 
 ### Basic Instances
 
