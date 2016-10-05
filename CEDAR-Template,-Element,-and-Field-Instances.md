@@ -20,7 +20,7 @@ For example, if we have a template representing a study containing a study title
 
 ### Enhancing Instances with JSON-LD
 
-As described in the model document, JSON-LD is used to add significant semantic content to instances. For example, if we added semantic content to instances to add type information to the study object above, the enhanced instance could look as follows: 
+As described in the model document, JSON-LD is used to add semantic content to instances. For example, if we added semantic content to instances to add type information to the study object above, the enhanced instance could look as follows: 
 
     {
       "@type": "http://semantic-dicom.org/dcm#Study",
