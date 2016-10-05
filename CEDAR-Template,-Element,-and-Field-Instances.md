@@ -20,7 +20,7 @@ For example, if we have a template representing a study containing a study title
 
 ### Enhancing Instances with JSON-LD
 
-As described in the model document, JSON-LD is used to add semantic content to instances. For example, if we added semantic content to instances to add type information to the study object above, the enhanced instance could look as follows: 
+As described in the model document, JSON-LD is used to add semantic content to instances. For example, the above instance enhanced with JSON-LD could look as follows: 
 
     {
       "@type": "http://semantic-dicom.org/dcm#Study",
@@ -41,7 +41,9 @@ As described in the model document, JSON-LD is used to add semantic content to i
       }
     }
 
-Here we have added JSON-LD `@context`, `@type`, and `@id` fields to provide semantic markup. The `@context` field maps JSON properties to properties in controlled vocabularies; the `@type` field indicates the semantic type of the instance, which in the case above is the Study class in the Radiation Oncology Ontology; the `@id` field gives a unique identifier to the template instance; finally, as mentioned above, the `@value` field is used to store literal values.  
+Here we have added JSON-LD `@context`, `@type`, and `@id` fields to provide semantic markup. The `@context` field maps JSON properties to properties in controlled vocabularies; the `@type` field indicates the semantic type of each instance; the `@id` field gives a unique identifier to the template instance; finally, as mentioned above, the `@value` field is used to store literal values.  
+
+Essentially, we can add type information to each template, element and field instance and can also associate the JSON fields that link them with types. Here, the template instance is typed using Study class in the Radiation Oncology Ontology and the principal investigator instance is types using the `Person` class in the Schema.org terminology. The `fullName` and `address` fields are also typed using terms from the Schema.org ontology - in this case using the `name` and `address` properties; the `studyTitle` and `pi` fields are types using custom IRIs from a user-defined terminology.
 
 ### Instance Provenance Information
 
