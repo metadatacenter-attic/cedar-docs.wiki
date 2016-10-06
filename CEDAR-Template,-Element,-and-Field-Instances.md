@@ -15,7 +15,7 @@ For example, if we have a template representing a study containing a study title
       "pi": { 
         "fullName": { "@value": "Dr. P.I." }, 
         "address": { "@value": "Stanford, CA 94305, USA" },
-        "age": 32
+        "age": { "@value": 32 } 
       }
     }
 
