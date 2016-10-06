@@ -36,7 +36,7 @@ As described in the model document, JSON-LD is used to add semantic content to i
          "@context": { 
             "fullName": "https://schema.org/name" 
             "address": "https://schema.org/address" 
-            "hasAge": "https://myschema.org/property/hasAge"
+            "age": "https://myschema.org/property/hasAge"
           },
          "fullName": { "@value": "Dr. P.I" },
          "address": { "@value": "Stanford, CA 94305, USA" },
@@ -46,7 +46,9 @@ As described in the model document, JSON-LD is used to add semantic content to i
 
 Here we have added JSON-LD `@context`, `@type`, and `@id` fields to provide semantic markup. The `@context` field maps JSON properties to properties in controlled vocabularies; the `@type` field indicates the semantic type of each instance; the `@id` field gives a unique identifier to the template instance; finally, as mentioned above, the `@value` field is used to store literal values.  
 
-Essentially, we use JSON-LD to add type information to each template, element and field instance and to the JSON fields that they contain. In this example, the template instance is typed using the `Study` class in the [Radiation Oncology Ontology](https://bioportal.bioontology.org/ontologies/ROO) and the principal investigator instance is typed using the `Person` class in the [Schema.org](http://schema.org/) terminology. The `fullName` and `address` fields are also typed using terms from the Schema.org terminology - in this case using the `name` and `address` properties. Finally, the `studyTitle`, `pi`, and `age` fields are types using custom IRIs from a user-defined terminology.  
+Essentially, we use JSON-LD to add type information to each template, element and field instance and to the JSON fields that they contain. In this example, the template instance is typed using the `Study` class in the [Radiation Oncology Ontology](https://bioportal.bioontology.org/ontologies/ROO) and the principal investigator instance is typed using the `Person` class in the [Schema.org](http://schema.org/) terminology. The `fullName` and `address` fields are also typed using terms from the Schema.org terminology - in this case using the `name` and `address` properties. Finally, the `studyTitle`, `pi`, and `age` fields are typed using custom IRIs from a user-defined terminology.  
+
+Note that JSON-LD also allows us to add datatype information to literal values. While we have not explicitly added datatype information to the string-based fields `studyTitle`, `fullName`, and `address` or to the numeric `age` field, the types are implied here by convention. String-based fields default to the [XML Schema](https://www.w3.org/TR/xmlschema-2/) `string` datatype and numeric fields default to the `decimal` datatype. Datatypes can be explicitly specified if desired by adding a JSON-LD `@type` field inside the field object.
 
 ### Instance Provenance Information
 
@@ -138,9 +140,11 @@ Here is an example of a complete CEDAR template instance containing a context de
          "@context": { 
             "fullName": "https://schema.org/name",
             "address": "https://schema.org/address"
+            "age": "https://myschema.org/property/hasAge"
          },
          "fullName": { "@value": "Dr. P.I" },
-         "address": { "@value": "Stanford, CA 94305, USA" }
+         "address": { "@value": "Stanford, CA 94305, USA" },
+         "age": { "@value": 32 }
       }
     }
 
@@ -154,7 +158,8 @@ In the case of the example above, the relevant raw data are:
       "studyTitle": { "@value": "Immune biomarkers study" },
       "pi": { 
         "fullName": { "@value": "Dr. P.I" },
-        "address": { "@value": "Stanford, CA 94305, USA" }
+        "address": { "@value": "Stanford, CA 94305, USA" },
+        "age": { "@value": 32 }
     }
 
 ### Representing Template Instances as RDF
@@ -181,5 +186,6 @@ Here, for example, is a Turtle representation of the above template instance:
       myschema:hasPI [
         a <https://schema.org/Person> ;
         schema:name "Dr. P.I",
-        schema:address "Stanford, CA 94305, USA"
+        schema:address "Stanford, CA 94305, USA",
+        myschema:hasAge 32
       ] .
