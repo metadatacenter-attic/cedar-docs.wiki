@@ -176,7 +176,7 @@ Here, for example, is a Turtle representation of the above template instance:
     <https://repo.metadatacenter.org/template_instances/55417>
       a <http://semantic-dicom.org/dcm#Study> ;
       schema:name "Immune biomarkers" ;
-      schema:description "Metadata about an immune biomarkers study"^^xsd:string ;
+      schema:description "Metadata about an immune biomarkers study" ;
       schema:isBasedOn <https://repo.metadatacenter.org/template/4343> ;
       oslc:modifiedBy <https://repo.metadatacenter.net/users/6d21a887> ;
       pav:createdBy <https://repo.metadatacenter.net/users/6d21a887> ;
@@ -185,7 +185,7 @@ Here, for example, is a Turtle representation of the above template instance:
       myschema:hasStudyTitle "Immune biomarkers study" ;
       myschema:hasPI [
         a <https://schema.org/Person> ;
-        schema:name "Dr. P.I",
-        schema:address "Stanford, CA 94305, USA",
+        schema:name "Dr. P.I" ;
+        schema:address "Stanford, CA 94305, USA" ;
         myschema:hasAge 32
       ] .
