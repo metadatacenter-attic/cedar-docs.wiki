@@ -3,4 +3,4 @@ This approach can obviate the need to directly process CEDAR metadata instances 
 
 [jsonschema2pojo](https://github.com/joelittlejohn/jsonschema2pojo/wiki) is one of most popular JSON Schema-based code generation tools for Java. It produces Java classes from JSON Schema documents that can be used to read and write instances conforming to that schema.
 
-An example project that shows how this library can be used to read CEDAR template instances can be found [here](https://github.com/metadatacenter/cedar-archetype-instance-reader).
+An example project that shows how this library can be used to read CEDAR template instances can be found [here](https://github.com/metadatacenter/cedar-archetype-instance-reader). A project that shows the analogous process for writing CEDAR templates instances can be found [here](https://github.com/metadatacenter/cedar-archetype-instance-writer). 
