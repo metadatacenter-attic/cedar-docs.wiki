@@ -43,7 +43,7 @@ As described in the model document, JSON-LD is used to add semantic content to i
 
 Here we have added JSON-LD `@context`, `@type`, and `@id` fields to provide semantic markup. The `@context` field maps JSON properties to properties in controlled vocabularies; the `@type` field indicates the semantic type of each instance; the `@id` field gives a unique identifier to the template instance; finally, as mentioned above, the `@value` field is used to store literal values.  
 
-Essentially, we use JSON-LD to add type information to each template, element and field instance and to the JSON fields that link them. In this example, the template instance is typed using the `Study` class in the Radiation Oncology Ontology and the principal investigator instance is typed using the `Person` class in the Schema.org terminology. The `fullName` and `address` fields are also typed using terms from the Schema.org terminology - in this case using the `name` and `address` properties. Finally, the `studyTitle` and `pi` fields are types using custom IRIs from a user-defined terminology. Note that we can also 
+Essentially, we use JSON-LD to add type information to each template, element and field instance and to the JSON fields that they contain. In this example, the template instance is typed using the `Study` class in the Radiation Oncology Ontology and the principal investigator instance is typed using the `Person` class in the Schema.org terminology. The `fullName` and `address` fields are also typed using terms from the Schema.org terminology - in this case using the `name` and `address` properties. Finally, the `studyTitle` and `pi` fields are types using custom IRIs from a user-defined terminology. Note that we can also 
 
 ### Instance Provenance Information
 
