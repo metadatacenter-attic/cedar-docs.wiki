@@ -11,12 +11,12 @@ Note this API key. This key is needed for all CEDAR REST calls.
 
 ### Format of CEDAR Repository Resources
 
-CEDAR templates, elements, and fields are represented using (JSON Schema](http://json-schema.org/).
+CEDAR templates, elements, and fields are represented using [JSON Schema](http://json-schema.org/).
 Instances are represented using [JSON-LD](http://json-ld.org/).
 
 The [CEDAR Repository Model](https://metadatacenter.org/tools-training/outreach/cedar-template-model) defines the representation of these entities. A paper describing this model can be found [here](https://metadatacenter.org/open-repository-model-acquiring-knowledge-about-scientific-experiments). A full description of the model can be found [here](https://metadatacenter.org/tools-training/outreach/cedar-template-model). A description of the format of metadata instances in the CEDAR repository can be found [here](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-Template,-Element,-and-Field-Instances).
 
-Note that you can also look at the JSON representing CEDAR instances by opening an instance in the CEDAR tool and clicking on the circle icon on the top right of the screen. This will allow you to eyeball the representation of instances without going through the REST APIs.
+Note that you can also look at the JSON representing CEDAR resources by opening the resource in the CEDAR tool and clicking on the circle icons on the top right of the screen. These will allow you to eyeball the representation of resources without going through the REST APIs.
 
 ### Invoking the REST Endpoints
 
