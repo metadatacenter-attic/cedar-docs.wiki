@@ -119,7 +119,7 @@ Here is an example of a complete CEDAR template instance containing a context de
         "xsd": "http://www.w3.org/2001/XMLSchema#",
         "oslc:modifiedBy": { "@type": "@id" },
         "pav:createdOn": {  "@type": "xsd:dateTime" },
-        "pav:lastUpdatedOn": {  "@type": "xsd:dateTime" }
+        "pav:lastUpdatedOn": {  "@type": "xsd:dateTime" },
         "pav:createdBy": { "@type": "@id" },
         "schema:isBasedOn": { "@type": "@id" },
         "studyTitle": "https://myschema.org/property/hasStudyTitle",
@@ -139,7 +139,7 @@ Here is an example of a complete CEDAR template instance containing a context de
          "@type": "https://schema.org/Person",
          "@context": { 
             "fullName": "https://schema.org/name",
-            "address": "https://schema.org/address"
+            "address": "https://schema.org/address",
             "age": "https://myschema.org/property/hasAge"
          },
          "fullName": { "@value": "Dr. P.I" },
@@ -189,3 +189,5 @@ Here, for example, is a Turtle representation of the above template instance:
         schema:address "Stanford, CA 94305, USA" ;
         myschema:hasAge 32
       ] .
+
+Useful tools to perform this conversion include [JSON-LD Playground](http://json-ld.org/playground/) and 
