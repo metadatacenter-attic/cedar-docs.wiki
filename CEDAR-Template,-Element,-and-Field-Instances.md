@@ -190,4 +190,4 @@ Here, for example, is a Turtle representation of the above template instance:
         myschema:hasAge 32
       ] .
 
-Useful tools to perform this conversion include [JSON-LD Playground](http://json-ld.org/playground/) and 
+Useful online tools to perform this conversion include [JSON-LD Playground](http://json-ld.org/playground/) and the [EasyRDF Converter](http://www.easyrdf.org/converter).
