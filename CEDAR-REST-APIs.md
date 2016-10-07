@@ -9,6 +9,15 @@ To find this API key, log in to CEDAR at `cedar.metadatacenter.net` and click on
 
 Note this API key. This key is needed for all CEDAR REST calls.
 
+### Format of CEDAR Repository Resources
+
+CEDAR templates, elements, and fields are represented using (JSON Schema](http://json-schema.org/).
+Instances are represented using [JSON-LD](http://json-ld.org/).
+
+The [CEDAR Repository Model](https://metadatacenter.org/tools-training/outreach/cedar-template-model) defines the representation of these entities. A paper describing this model can be found [here](https://metadatacenter.org/open-repository-model-acquiring-knowledge-about-scientific-experiments). A full description of the model can be found [here](https://metadatacenter.org/tools-training/outreach/cedar-template-model). A description of the format of metadata instances in the CEDAR repository can be found [here](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-Template,-Element,-and-Field-Instances).
+
+Note that you can also look at the JSON representing CEDAR instances by opening an instance in the CEDAR tool and clicking on the circle icon on the top right of the screen. This will allow you to eyeball the representation of instances without going through the REST APIs.
+
 ### Invoking the REST Endpoints
 
 Initial documentation of our REST APIs can be found [here](https://resource.metadatacenter.net/
@@ -63,13 +72,7 @@ This query will return all templates, elements, fields, instances or folders tha
 -X GET --header 'Accept: application/json' 'https://resource.metadatacenter.net/templates/https%3A%2F%2Frepo.metadatacenter.net%2Ftemplates%2Fc1199f96-dbd3-4476-8141-1f1fb13e1bca"
 ```
 
-You can look [here](https://docs.google.com/document/d/1RBKJelye1-uaXCLgWlI1NFs3Ga8igUVzOeTNqDuTPNE) for documentation on the JSON Schema model that describes the structure of CEDAR templates. 
-
-However, you should not need to understand that model to work with CEDAR. The metadata instances returned by CEDAR are much simpler in structure. You can find a description of these instances [here](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-Template-Instances).
-
-You can examine instances that you create of a test templates to get a sense of their content. 
-
-Note that you can also look at the JSON representing CEDAR instances by opening an instance in the CEDAR tool and clicking on the circle icon on the top right of the screen. This will allow you to eyeball the representation of instances without going through the REST APIs.
+### Support
 
 If you have questions about these APIs, please subscribe to the [CEDAR Developer Support
 mailing list](https://mailman.stanford.edu/mailman/listinfo/cedar-developers).
