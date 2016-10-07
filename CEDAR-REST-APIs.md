@@ -73,7 +73,7 @@ This query will return all templates, elements, fields, instances or folders tha
     - \<resourceType> = {templates|template_elements|template_instances}
     - \<resourceId> is the resource identifier (@id field). Note that **the resource identifier must be encoded** (e.g., https%3A%2F%2Frepo.metadatacenter.net%2Ftemplate-instances%2F30e39969-1995-47c9-bb74-a086dddced8e). 
 
-	Retrieve the content of the template with the ID `https://repo.metadatacenter.net/templates/c1199f96-dbd3-4476-8141-1f1fb13e1bca`:
+- Retrieve the content of the template with the ID `https://repo.metadatacenter.net/templates/c1199f96-dbd3-4476-8141-1f1fb13e1bca`:
 
 	```
 	curl -H "Content-Type: application/json" -H "Authorization: apiKey 5d188fe8-d52f-4773-9750-698a4d2eb557" \
