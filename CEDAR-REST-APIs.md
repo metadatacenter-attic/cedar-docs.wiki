@@ -1,11 +1,15 @@
 
 This page provides an informal guide to help you quickly get working with CEDAR REST APIs.
 
+### Getting a CEDAR API Key
+
 First create an account on CEDAR at `cedar.metadatacenter.net`. Each registered user will be assigned an API key. For a research group it may make sense to create a central project user and use the user's API key for all CEDAR access.
 
 To find this API key, log in to CEDAR at `cedar.metadatacenter.net` and click on the person icon on the top right of the desktop and select the 'Profile' option.
 
 Note this API key. This key is needed for all CEDAR REST calls.
+
+### Invoking the REST Endpoints
 
 Initial documentation of our REST APIs can be found [here](https://resource.metadatacenter.net/
 ). The overall documentation is fragmentary at the moment but should be complete shortly. However, the core REST search endpoint is fully documented [here](https://resource.metadatacenter.net/#!/search/GET_controllers_SearchController_search).
@@ -14,33 +18,32 @@ You can try these endpoints interactively via the Swagger-generated pages, or yo
 
 Here are some example `curl` commands you can try to retrieve templates and instances:
 
-- Find **all resources** that match a search query. For 'q=*' all resources will be retrieved. 
+- Find all resources that match a search query. For `q=*` all resources will be retrieved. 
 
 	```
 	curl -H "Content-Type: application/json" -H "Authorization: apiKey <yourApiKey>" \
 -X GET "https://resource.metadatacenter.net/search?q=<searchQuery>"
 	```
 
-- Find **all resources of a particular type** that match a search query.
+This query will return all templates, elements, fields, instances or folders that match the query.
+
+- To find all resources of a particular type use the `resource_types` parameter followed by one or more comma-separated types. Possible values are `template`, `element`, `instance` and `folder`.
 	```
 	curl -H "Content-Type: application/json" -H "Authorization: apiKey <yourApiKey>" \
 -X GET "https://resource.metadatacenter.net/search?q=<searchQuery>&resource_types=<resourceTypes>"
 	```
-	where \<resourceTypes> is a comma-separated list of resource types. Possible values: {template|element|instance|folder}
-
-	*Example: retrieve all templates and elements:*
+	Retrieve all templates and elements:
 	```
 	curl -H "Content-Type: application/json" -H "Authorization: apiKey <yourApiKey>" \
 -X GET "https://resource.metadatacenter.net/search?q=*&resource_types=template,element"
 	```
-- Find **all instances of a particular template**:
+- To find all instances of a particular template use the `template_id` field to identify the template:
 	```
 	curl -H "Content-Type: application/json" -H "Authorization: apiKey <yourApiKey>" \
 -X GET "https://resource.metadatacenter.net/search?template_id=<templateId>"
 	```
-    where \<templateId> is the template identifier (@id field).
     
-	*Example: find all instances of the template with the ID `https://repo.metadatacenter.net/templates/c1199f96-dbd3-4476-8141-1f1fb13e1bca`*
+	Find all instances of the template with the ID `https://repo.metadatacenter.net/templates/c1199f96-dbd3-4476-8141-1f1fb13e1bca`
 	```
 	curl -H "Content-Type: application/json" -H "Authorization: apiKey <yourApiKey>" \
 -X GET "https://resource.metadatacenter.net/search?q=*&template_id=https://repo.metadatacenter.net/templates/c1199f96-dbd3-4476-8141-1f1fb13e1bca"
@@ -48,7 +51,7 @@ Here are some example `curl` commands you can try to retrieve templates and inst
 - Retrieve the content of a particular resource:
 	```
 	curl -H "Content-Type: application/json" -H "Authorization: apiKey 5d188fe8-d52f-4773-9750-698a4d2eb557" \
--X GET --header 'Accept: application/json' "https://resource.metadatacenter.net/<resourceType>/<resourceId>"
+-X GET --header "Accept: application/json" "https://resource.metadatacenter.net/<resourceType>/<resourceId>"
 	```
 	with:
     - \<resourceType> = {templates|template_elements|template_instances}
