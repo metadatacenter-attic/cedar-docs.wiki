@@ -22,7 +22,7 @@ Export the repos:
     svn export https://github.com/metadatacenter/cedar-repo-server/trunk cedar-repo-server
     svn export https://github.com/metadatacenter/cedar-resource-server/trunk cedar-resource-server
     svn export https://github.com/metadatacenter/cedar-schema-server/trunk cedar-schema-server
-    svn export https://github.com/metadatacenter/cedar-server-utils/trunk cedar-server-utils
+    svn export https://github.com/metadatacenter/cedar-server-core-library/trunk cedar-server-core-library
     svn export https://github.com/metadatacenter/cedar-template-editor/trunk cedar-template-editor
     svn export https://github.com/metadatacenter/cedar-template-server/trunk cedar-template-server
     svn export https://github.com/metadatacenter/cedar-terminology-server/trunk cedar-terminology-server
