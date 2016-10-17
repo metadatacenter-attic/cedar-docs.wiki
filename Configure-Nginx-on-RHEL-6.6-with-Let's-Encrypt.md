@@ -46,6 +46,10 @@ _Note: This content is included in the ```http``` block if the main configuratio
       server 127.0.0.1:9008;
     }
 
+    upstream cedar-backend-group {
+      server 127.0.0.1:9009;
+    }
+
     upstream cedar-backend-auth-https {
       server 127.0.0.1:8543;
     }
@@ -214,6 +218,26 @@ _Note: This content is included in the ```http``` block if the main configuratio
           allow           <HOST_IP>;
           deny            all;
           proxy_pass      http://cedar-backend-folder;
+      }
+    }
+
+    server {
+      listen              80;
+      server_name         group.<HOSTNAME>;
+      return              301 https://$server_name$request_uri;
+    }
+
+    server {
+      listen              443 ssl;
+      server_name         group.<HOSTNAME>;
+      ssl_certificate     <LETS_ENCRYPT_PEM_PATH>/fullchain.pem;
+      ssl_certificate_key <LETS_ENCRYPT_PEM_PATH>/privkey.pem;
+      ssl_protocols       TLSv1 TLSv1.1 TLSv1.2;
+      ssl_ciphers         HIGH:!aNULL:!eNULL:!EXPORT:!DES:!MD5:!PSK:!RC4;
+      location / {
+          allow           <HOST_IP>;
+          deny            all;
+          proxy_pass      http://cedar-backend-group;
       }
     }
 
