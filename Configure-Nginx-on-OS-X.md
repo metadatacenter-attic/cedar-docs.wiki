@@ -49,6 +49,10 @@ Add the content inside the HTTP block:
         server 127.0.0.1:9008;
       }
 
+      upstream cedar-backend-group {
+        server 127.0.0.1:9009;
+      }
+
       upstream cedar-backend-auth-https {
         server 127.0.0.1:8543;
       }
@@ -194,6 +198,22 @@ Add the content inside the HTTP block:
         ssl_certificate_key /usr/local/etc/nginx/ssl/cedar.metadatacenter.orgx.key;
         location / {
             proxy_pass      http://cedar-backend-folder;
+        }
+      }
+
+      server {
+        listen              80;
+        server_name         group.metadatacenter.orgx;
+        return              301 https://$server_name$request_uri;
+      }
+
+      server {
+        listen              443 ssl;
+        server_name         group.metadatacenter.orgx;
+        ssl_certificate     /usr/local/etc/nginx/ssl/cedar.metadatacenter.orgx.crt;
+        ssl_certificate_key /usr/local/etc/nginx/ssl/cedar.metadatacenter.orgx.key;
+        location / {
+            proxy_pass      http://cedar-backend-group;
         }
       }
 
