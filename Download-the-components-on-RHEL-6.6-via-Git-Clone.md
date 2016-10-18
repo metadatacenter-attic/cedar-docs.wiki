@@ -30,7 +30,7 @@ git clone git@github.com:metadatacenter/cedar-project.git
 git clone git@github.com:metadatacenter/cedar-repo-server.git
 git clone git@github.com:metadatacenter/cedar-resource-server.git
 git clone git@github.com:metadatacenter/cedar-schema-server.git
-git clone git@github.com:metadatacenter/cedar-server-utils.git
+git clone git@github.com:metadatacenter/cedar-server-core-library.git
 git clone git@github.com:metadatacenter/cedar-template-editor.git
 git clone git@github.com:metadatacenter/cedar-template-server.git
 git clone git@github.com:metadatacenter/cedar-terminology-server.git
