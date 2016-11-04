@@ -7,6 +7,7 @@ The following repos form the server code.
 * https://github.com/metadatacenter/cedar-docs.git - documentation, not needed for build
 * https://github.com/metadatacenter/cedar-folder-server.git
 * https://github.com/metadatacenter/cedar-group-server.git
+* https://github.com/metadatacenter/cedar-keycloak-event-listener.git
 * https://github.com/metadatacenter/cedar-parent.git
 * https://github.com/metadatacenter/cedar-project.git
 * https://github.com/metadatacenter/cedar-repo-server.git
