@@ -25,6 +25,7 @@ git clone git@github.com:metadatacenter/cedar-docs.git
 git clone git@github.com:metadatacenter/cedar-folder-server.git
 git clone git@github.com:metadatacenter/cedar-group-server.git
 git clone git@github.com:metadatacenter/cedar-model.git
+git clone git@github.com/metadatacenter/cedar-keycloak-event-listener.git
 git clone git@github.com:metadatacenter/cedar-parent.git
 git clone git@github.com:metadatacenter/cedar-project.git
 git clone git@github.com:metadatacenter/cedar-repo-server.git
