@@ -8,9 +8,7 @@ You can do this by pressing Ctrl-C in its console.
 Set up CEDAR theme:
     
     mkdir $KEYCLOAK_HOME/themes/cedar
-    cp -r $KEYCLOAK_HOME/themes/base/* $KEYCLOAK_HOME/themes/cedar/
-    cp -r $KEYCLOAK_HOME/themes/keycloak/* $KEYCLOAK_HOME/themes/cedar/
-    goconf
+    goutil
     cp -r keycloak/themes/cedar/* $KEYCLOAK_HOME/themes/cedar/
 
 ###Import CEDAR Realm
