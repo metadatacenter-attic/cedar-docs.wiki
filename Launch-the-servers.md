@@ -7,6 +7,8 @@ The following commands can be used to start each service:
 
     startfolder
 
+    startgroup
+
     startrepo
 
     startresource
@@ -28,6 +30,8 @@ Terminology service will load ontology data in the background, and logging infor
 From the browser, open these pages:
 
 http://folder.metadatacenter.orgx or http://folder.metadatacenter.net
+
+http://group.metadatacenter.orgx or http://group.metadatacenter.net
 
 http://repo.metadatacenter.orgx or http://repo.metadatacenter.net
 
