@@ -105,6 +105,7 @@ If things are not happening as they should, please always check if all the confi
   1. [[Configure Maven global settings|Configure Maven global settings]]
 1. Build an launch the back end
   1. [[Build the code|Build the code]]
+  1. [[Add Keycloak event listener|Add Keycloak event listener]]
   1. [[Initialize the back end|Initialize the back end]]
   1. [[Launch the servers|Launch the servers]]
 1. Build and launch the front end
