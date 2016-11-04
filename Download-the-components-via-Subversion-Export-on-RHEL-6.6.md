@@ -17,6 +17,7 @@ Export the repos:
     svn export https://github.com/metadatacenter/cedar-folder-server/trunk cedar-folder-server
     svn export https://github.com/metadatacenter/cedar-group-server/trunk cedar-group-server
     svn export https://github.com/metadatacenter/cedar-model/trunk cedar-model
+    svn export https://github.com/metadatacenter/cedar-keycloak-event-listener/trunk cedar-keycloak-event-listener
     svn export https://github.com/metadatacenter/cedar-parent/trunk cedar-parent
     svn export https://github.com/metadatacenter/cedar-project/trunk cedar-project
     svn export https://github.com/metadatacenter/cedar-repo-server/trunk cedar-repo-server
