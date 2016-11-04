@@ -29,6 +29,12 @@ Add the following lines:
     export CEDAR_ADMIN_USER_UUID="<CEDAR_ADMIN_USER_UUID>"
     #CEDAR Admin user Password
     export CEDAR_ADMIN_USER_PASSWORD="<CEDAR_ADMIN_USER_PASSWORD>"
+    #CEDAR Admin user API Key
+    export CEDAR_ADMIN_USER_API_KEY="<CEDAR_ADMIN_USER_API_KEY>"
+    #CEDAR Resource Server User Creation Callback
+    export CEDAR_RESOURCE_SERVER_USER_CREATION_URL="<CEDAR_RESOURCE_SERVER_USER_CREATION_URL>"
+    #CEDAR Keycloak Client ID
+    export CEDAR_KEYCLOAK_CLIENT_ID="cedar-angular-app"
     #CEDAR Protractor test user names and passwords
     export CEDAR_TEST_USER1="<CEDAR_TEST_USER1>"
     export CEDAR_TEST_USER1_PASSWORD="<CEDAR_TEST_USER1_PASSWORD>"
@@ -65,3 +71,7 @@ The other variables can be set as follows:
 **CEDAR_NEO4J_TRANSACTION_URL** - this probably has the following form: ```http://localhost:7474/db/data/transaction/commit ```. Please leave the placeholder in the script file, you will replace that after Neo4j is set up.
 
 **CEDAR_NEO4J_AUTH_STRING** - this value can be found on the neo4j browser interface. It has the following form: *"Basic bbaassee6644"* where *bbaassee6644* is the base64 encoded version of the *username:password* string. Please leave the placeholder in the script file, you will replace that after Neo4j is set up.
+
+**CEDAR_ADMIN_USER_API_KEY** - the value is the API KEY in UUID form for the ```cedar-admin``` user. This can be found in the MongoDB, or on the CEDAR application user profile page after logging in with ```cedar-admin```.
+
+**CEDAR_RESOURCE_SERVER_USER_CREATION_URL** - the value of the resource server keycloak event listener endpoint. This will be ```https://resource.metadatacenter.orgx/command/auth-user-created``` on a developer machine.
