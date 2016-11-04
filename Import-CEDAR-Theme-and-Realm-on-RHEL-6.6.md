@@ -7,7 +7,7 @@ You can kill Keycloak with the alias ```killkk```.
 
 Copy the CEDAR theme from the CEDAR configuration directory to the Keycloak themes directory as follows:
     
-    goconf
+    goutil
     cp -a keycloak/standalone/configuration/themes/* $KEYCLOAK_HOME/standalone/configuration/themes/
 
 ###Import CEDAR Realm
