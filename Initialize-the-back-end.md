@@ -22,7 +22,7 @@ If you are doing a server code upgrade, and you want to get rid of the old data,
 
 The command ```cedarat userProfile-get-admin``` can be used to test if the tool is able to read the profile of ```cedar-admin``` user from Keycloak. This is necessary to execute the Neo4J related operations.
 
-##Get Admin User API KEY, Update bash profile, restart Keycloak##
+##Get Admin User API KEY, Update bash profile##
 Run the following command
 
     cedarat userProfile-get-admin
@@ -30,11 +30,6 @@ Run the following command
 Copy the value from the line: "First active API KEY". Put this value into your ```.bash_profile``` replacing the placeholder: ```<CEDAR_ADMIN_USER_API_KEY>```
 
 Source your profile, or log out and in again
-
-Stop Keycloak, and start it again:
-
-    killkk
-    startkk
 
 ##Notes on stopping services##
 
