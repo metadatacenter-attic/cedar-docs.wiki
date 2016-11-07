@@ -33,3 +33,15 @@ Stop Keycloak, and start it again:
 
     killkk
     startkk
+
+##Notes on stopping services##
+
+In order to stop all the microservices use the command:
+
+    killall
+
+To stop the infrastructure services use the command:
+
+    stopinfra
+
+Note that the last script invokes the `stop*` scripts for each infrastructure service, i.e., `killkk` (Keycloak), `stopmongo` (MongoDB), `stopnginx` (Nginx), `stopkibana` (Kibana), and `stopelastic` (Elastic Search).
