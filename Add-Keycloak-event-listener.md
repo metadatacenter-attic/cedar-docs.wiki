@@ -27,4 +27,18 @@ Add a new spi after the ```publicKeyStorage```
 
 ##Find the admin user API KEY##
 Run:
+
     cedarat userProfile-get-admin
+
+Take the value from ````First active API KEY```` and put it into your .bash_profile
+
+Source your profile, or log out and log back
+
+Verify your environment variables with
+
+    cedarenv
+
+Stop and restart keycloak
+
+    killkk
+    startkk
