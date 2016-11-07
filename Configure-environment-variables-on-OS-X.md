@@ -29,10 +29,12 @@ Add the following lines:
     export CEDAR_ADMIN_USER_UUID="<CEDAR_ADMIN_USER_UUID>"
     #CEDAR Admin user Password
     export CEDAR_ADMIN_USER_PASSWORD="<CEDAR_ADMIN_USER_PASSWORD>"
-    #CEDAR Admin user API Key
+    CEDAR Admin user API Key
     export CEDAR_ADMIN_USER_API_KEY="<CEDAR_ADMIN_USER_API_KEY>"
-    #CEDAR Resource Server User Creation Callback
-    export CEDAR_RESOURCE_SERVER_USER_CREATION_URL="<CEDAR_RESOURCE_SERVER_USER_CREATION_URL>"
+    #CEDAR Resource Server User Event Callback
+    export CEDAR_RESOURCE_SERVER_USER_CALLBACK_URL="<CEDAR_RESOURCE_SERVER_USER_CALLBACK_URL>"
+    #CEDAR Resource Server Admin Operation Callback
+    export CEDAR_RESOURCE_SERVER_ADMIN_CALLBACK_URL="<CEDAR_RESOURCE_SERVER_ADMIN_CALLBACK_URL>"
     #CEDAR Keycloak Client ID
     export CEDAR_KEYCLOAK_CLIENT_ID="cedar-angular-app"
     #CEDAR Protractor test user names and passwords
@@ -74,4 +76,6 @@ The other variables can be set as follows:
 
 **CEDAR_ADMIN_USER_API_KEY** - the value is the API KEY in UUID form for the ```cedar-admin``` user. This can be found in the MongoDB, or on the CEDAR application user profile page after logging in with ```cedar-admin```.
 
-**CEDAR_RESOURCE_SERVER_USER_CREATION_URL** - the value of the resource server keycloak event listener endpoint. This will be ```https://resource.metadatacenter.orgx/command/auth-user-created``` on a developer machine.
+**CEDAR_RESOURCE_SERVER_USER_CALLBACK_URL** - the value of the resource server keycloak event listener endpoint on user events. This will be ```https://resource.metadatacenter.orgx/command/auth-user-callback``` on a developer machine.
+
+**CEDAR_RESOURCE_SERVER_ADMIN_CALLBACK_URL** - the value of the resource server keycloak event listener endpoint on admin events. This will be ```https://resource.metadatacenter.orgx/command/auth-admin-callback``` on a developer machine.
