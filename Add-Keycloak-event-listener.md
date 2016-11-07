@@ -1,5 +1,9 @@
 ##Copy the event listener under Keycloak##
 
+Stop keycloak
+
+    killkk
+
     cp $CEDAR_HOME/cedar-keycloak-event-listener/target/cedar-keycloak-event-listener-jar-with-dependencies.jar $KEYCLOAK_HOME/providers/.
 
 
@@ -25,3 +29,6 @@ Add a new spi after the ```publicKeyStorage```
                 </provider>
             </spi>
 
+Start keycloak
+
+    startkk
