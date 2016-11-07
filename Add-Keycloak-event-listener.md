@@ -32,3 +32,17 @@ Add a new spi after the ```publicKeyStorage```
 Start keycloak
 
     startkk
+
+##Activate the event listener##
+Log in to Keycloak admin console with the administrator user
+
+https://auth.metadatacenter.orgx
+
+Pick the CEDAR domain
+Pick Manage => Events
+Switch to Config
+
+Click into the first input, labeled "Event Listeners"
+Pick CEDAR-event-listener
+
+Save the changes.
