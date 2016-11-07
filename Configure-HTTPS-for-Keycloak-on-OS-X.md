@@ -19,10 +19,6 @@ Locate the _&lt;security-realms&gt;_ element, and add the content below to that 
       </server-identities>
     </security-realm>
 
-Locate the _&lt;server name="default-server"&gt;_ element and add a HTTPS listener to the default HTTP listener as follows:
-
-    <https-listener name="https" socket-binding="https" security-realm="UndertowRealm"/>
-
 Locate the _socket-binding-group_ element and change the HTTPS port in the _socket-binding_ subelement to 8543 as follows:
 
     <socket-binding name="https" port="${jboss.https.port:8543}"/>
