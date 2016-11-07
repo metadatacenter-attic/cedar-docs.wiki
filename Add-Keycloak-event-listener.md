@@ -15,8 +15,10 @@ Add a new spi after the ```publicKeyStorage```
             <spi name="eventsListener">
                 <provider name="CEDAR-event-listener" enabled="true">
                     <properties>
-                        <property name="eventList" value="[&quot;CLIENT_REGISTER&quot;, &quot;REGISTER&quot;, &quot;UPDATE_PROFILE&quot;, &quot;IDENTITY_PROVIDER_FIRST_LOGIN&quot;]"/>
-                        <property name="callbackURL" value="${env.CEDAR_RESOURCE_SERVER_USER_CREATION_URL}"/>
+                        <property name="userEventList" value="[&quot;LOGIN&quot;]"/>
+                        <property name="userEventCallbackURL" value="${env.CEDAR_RESOURCE_SERVER_USER_CALLBACK_URL}"/>
+                        <property name="adminResourceList" value="[&quot;USER&quot;]"/>
+                        <property name="adminResourceCallbackURL" value="${env.CEDAR_RESOURCE_SERVER_ADMIN_CALLBACK_URL}"/>
                         <property name="apiKey" value="${env.CEDAR_ADMIN_USER_API_KEY}"/>
                         <property name="clientId" value="${env.CEDAR_KEYCLOAK_CLIENT_ID}"/>
                     </properties>
