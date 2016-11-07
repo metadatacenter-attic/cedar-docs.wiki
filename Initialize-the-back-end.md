@@ -29,6 +29,8 @@ Run the following command
 
 Copy the value from the line: "First active API KEY". Put this value into your ```.bash_profile``` replacing the placeholder: ```<CEDAR_ADMIN_USER_API_KEY>```
 
+Source your profile, or log out and in again
+
 Stop Keycloak, and start it again:
 
     killkk
