@@ -24,3 +24,7 @@ Add a new spi after the ```publicKeyStorage```
                     </properties>
                 </provider>
             </spi>
+
+##Find the admin user API KEY##
+Run:
+    cedarat userProfile-get-admin
