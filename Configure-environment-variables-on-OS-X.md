@@ -45,9 +45,9 @@ Add the following lines:
     export CEDAR_TEST_USER3="<CEDAR_TEST_USER3>"
     export CEDAR_TEST_USER3_PASSWORD="<CEDAR_TEST_USER3_PASSWORD>"
     #CEDAR Selenium server jar
-    export CEDAR_SELENIUM_SERVER_JAR="2.50.1-server.jar"
+    export CEDAR_SELENIUM_SERVER_JAR="2.53.1-server.jar"
     #CEDAR Chrome driver
-    export CEDAR_CHROME_DRIVER="2.21-x64-chromedriver"
+    export CEDAR_CHROME_DRIVER="2.25-x64-chromedriver"
 
 
     #Include CEDAR aliases
