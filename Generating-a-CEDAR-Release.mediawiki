@@ -1,5 +1,7 @@
 These steps assume that Maven has been [https://github.com/metadatacenter/cedar-docs/wiki/Configuring-Maven-to-use-the-CEDAR-configured to use the CEDAR Nexus-Server].
 
+First, pull all the latest code of all of the servers.
+
 Then build the current snapshot version of the parent and all project repos:
 
   cd cedar-parent
