@@ -1,6 +1,6 @@
 These steps assume that Maven has been [https://github.com/metadatacenter/cedar-docs/wiki/Configuring-Maven-to-use-the-CEDAR-configured configured to use the CEDAR Nexus-Server].
 
-First, pull all the latest code for the `cedar-parent`, the `cedar-project`, and of all of the servers.
+First, pull all the latest code for the <tt>cedar-parent</tt>, the <tt>cedar-project</tt>, and of all of the servers.
 
 Empty the local Maven cache.
 
@@ -15,9 +15,6 @@ Set the release version as follows:
 
   export CEDAR_RELEASE_VERSION=XXX
   export CEDAR_RELEASE_TAG=release-${CEDAR_RELEASE_VERSION}
-
-
-where <tt>XXX</tt> is something like 1.2.3.
 
 First release the <tt>cedar-parent</tt> as follows:
 
