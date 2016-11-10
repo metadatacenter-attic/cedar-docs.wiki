@@ -2,6 +2,8 @@ These steps assume that Maven has been [https://github.com/metadatacenter/cedar-
 
 First, pull all the latest code of all of the servers.
 
+Empty the local Maven cache.
+
 Then build the current snapshot version of the parent and all project repos:
 
   cd cedar-parent
