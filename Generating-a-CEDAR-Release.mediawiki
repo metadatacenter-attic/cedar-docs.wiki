@@ -4,7 +4,7 @@ First, pull all the latest code for the <tt>cedar-parent</tt>, the <tt>cedar-pro
 
 Empty the local Maven cache.
 
-Then build the current snapshot version of the parent and all project repos:
+Then build the current snapshot version of the parent and the project repo. The project repo POM will build all CEDAR server components:
 
   cd cedar-parent
   mcit
