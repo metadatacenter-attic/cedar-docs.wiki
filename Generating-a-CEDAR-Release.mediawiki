@@ -1,6 +1,6 @@
 These steps assume that Maven has been [https://github.com/metadatacenter/cedar-docs/wiki/Configuring-Maven-to-use-the-CEDAR-configured configured to use the CEDAR Nexus-Server].
 
-First, pull all the latest code of all of the servers.
+First, pull all the latest code for the `cedar-parent`, the `cedar-project`, and of all of the servers.
 
 Empty the local Maven cache.
 
