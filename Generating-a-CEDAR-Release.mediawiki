@@ -93,7 +93,7 @@ Then release the following projects:
     cedar-conf
     cedar-util
     cadsr2cedar
-    geo-reader
+    cedar-biosample-exporter
     cedar-docs
 
     
