@@ -94,6 +94,7 @@ Then release the following projects:
     cedar-util
     cadsr2cedar
     cedar-biosample-exporter
+    cedar-biosample-server
     cedar-docs
 
     
