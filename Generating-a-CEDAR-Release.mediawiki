@@ -51,6 +51,7 @@ Then release the following repos in sequence:
    cedar-value-recommender-server
    cedar-group-server
    cedar-keycloak-event-listener
+   cedar-biosample-server * temporary
 
 
 For each of the above repos perform the following steps:
@@ -94,7 +95,6 @@ Then release the following projects:
     cedar-util
     cadsr2cedar
     cedar-biosample-exporter
-    cedar-biosample-server
     cedar-docs
 
     
