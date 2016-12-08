@@ -1,5 +1,5 @@
 
-This page provides an informal guide to help you quickly get working with CEDAR REST APIs.
+This page provides an informal guide to help you quickly get working with CEDAR REST APIs. For a broad overview of the APIs and quick access to their documentation, visit https://metadatacenter.org/tools-training/cedar-api. 
 
 ### Getting a CEDAR API Key
 
