@@ -2,7 +2,6 @@
 The following repos form the server code.
 
 * https://github.com/metadatacenter/cedar-admin-tools.git
-* https://github.com/metadatacenter/cedar-auth.git
 * https://github.com/metadatacenter/cedar-conf.git - configuration data
 * https://github.com/metadatacenter/cedar-docs.git - documentation, not needed for build
 * https://github.com/metadatacenter/cedar-folder-server.git
