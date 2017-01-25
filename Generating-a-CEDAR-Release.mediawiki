@@ -19,8 +19,11 @@ Set the release version as follows:
 First release the <tt>cedar-parent</tt> as follows:
 
    
-   # Perform a release using the Maven Releases Plugin and tag it
    git checkout develop
+
+   MANUALLY update <tt>cedar.version</tt> to release version.
+
+   # Perform a release using the Maven Releases Plugin and tag it
    mvn --batch-mode -Dtag=$CEDAR_RELEASE_TAG -DreleaseVersion=$CEDAR_RELEASE_VERSION -DscmCommentPrefix="[ci skip] " release:clean release:prepare
    mvn release:perform
    git push origin develop
