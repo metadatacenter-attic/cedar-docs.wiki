@@ -12,7 +12,7 @@ Export the repos:
 
     svn export https://github.com/metadatacenter/cedar-conf/trunk cedar-conf
 
-    svn export https://github.com/metadatacenter/cedar-admin-tools/trunk cedar-admin-tools
+    svn export https://github.com/metadatacenter/cedar-admin-tool/trunk cedar-admin-tool
     svn export https://github.com/metadatacenter/cedar-docs/trunk cedar-docs
     svn export https://github.com/metadatacenter/cedar-folder-server/trunk cedar-folder-server
     svn export https://github.com/metadatacenter/cedar-group-server/trunk cedar-group-server
