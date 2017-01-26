@@ -19,7 +19,7 @@ Clone all the CEDAR repositories:
 ```
 cd /srv/cedar
 
-git clone git@github.com:metadatacenter/cedar-admin-tools.git
+git clone git@github.com:metadatacenter/cedar-admin-tool.git
 git clone git@github.com:metadatacenter/cedar-conf.git
 git clone git@github.com:metadatacenter/cedar-docs.git
 git clone git@github.com:metadatacenter/cedar-folder-server.git
