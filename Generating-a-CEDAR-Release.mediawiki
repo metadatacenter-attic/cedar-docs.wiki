@@ -98,10 +98,9 @@ For each of the above repos perform the following steps:
 Then release the following projects:
 
     cedar-project
-    cedar-util
+    cedar-docs
     cadsr2cedar
     cedar-biosample-exporter
-    cedar-docs
 
     
     # Update to next release version and push a release tag
