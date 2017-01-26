@@ -99,8 +99,6 @@ Then release the following projects:
 
     cedar-project
     cedar-docs
-    cadsr2cedar
-    cedar-biosample-exporter
 
     
     # Update to next release version and push a release tag
@@ -125,7 +123,7 @@ Then release the following projects:
     git commit -a -m "Update to next development version"
     git push origin develop
 
-Finally release the <tt>cedar-template-editor</tt> and the the <tt>cedar-model</tt> projects:
+Release the <tt>cedar-template-editor</tt> and the the <tt>cedar-model</tt> projects:
 
     
     # Tag the latest development version
@@ -142,3 +140,9 @@ Finally release the <tt>cedar-template-editor</tt> and the the <tt>cedar-model</
     
     # Return to develop branch 
     git checkout develop
+
+Other projects can also be released as above:
+
+    cadsr2cedar
+    cedar-biosample-exporter
+    cedar-biosample-server
