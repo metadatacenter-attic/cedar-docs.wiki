@@ -47,7 +47,7 @@ Then release the following repos in sequence:
 
    
    cedar-server-core-library 
-   cedar-admin-tools
+   cedar-admin-tool
    cedar-user-server
    cedar-folder-server
    cedar-template-server
