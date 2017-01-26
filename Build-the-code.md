@@ -40,14 +40,14 @@ Copy keycloak.json file into repo server
 
     cp $CEDAR_HOME/keycloak.json $CEDAR_HOME/cedar-repo-server/cedar-repo-server-play/conf/.
 
-###Configure the admin tools
+###Configure the admin tool
 Copy keycloak.json file into admin tools
 
-    cp $CEDAR_HOME/keycloak.json $CEDAR_HOME/cedar-admin-tools/src/main/resources/.
+    cp $CEDAR_HOME/keycloak.json $CEDAR_HOME/cedar-admin-tool/src/main/resources/.
 
 Make the shell script executable
 
-    chmod 700 $CEDAR_HOME/cedar-admin-tools/dist/cedar-admin-tools.sh
+    chmod 700 $CEDAR_HOME/cedar-admin-tool/dist/cedar-admin-tool.sh
 
 ###Build the whole project
 
