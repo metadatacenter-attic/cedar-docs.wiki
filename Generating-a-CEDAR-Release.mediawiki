@@ -98,6 +98,7 @@ For each of the above repos perform the following steps:
 Then release the following projects:
 
     cedar-project
+    cadar-util
     cedar-docs
 
     
