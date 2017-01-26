@@ -7,7 +7,7 @@ The first repo is private, you will need to provide your github username and pas
 
     git clone https://github.com/metadatacenter/cedar-conf.git
 
-    git clone https://github.com/metadatacenter/cedar-admin-tools.git
+    git clone https://github.com/metadatacenter/cedar-admin-tool.git
     git clone https://github.com/metadatacenter/cedar-docs.git
     git clone https://github.com/metadatacenter/cedar-folder-server.git
     git clone https://github.com/metadatacenter/cedar-group-server.git
