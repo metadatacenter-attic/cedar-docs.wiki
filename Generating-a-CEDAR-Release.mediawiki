@@ -47,6 +47,7 @@ Then release the following repos in sequence:
 
    
    cedar-server-core-library 
+   cedar-util
    cedar-admin-tool
    cedar-user-server
    cedar-folder-server
@@ -98,7 +99,6 @@ For each of the above repos perform the following steps:
 Then release the following projects:
 
     cedar-project
-    cadar-util
     cedar-docs
 
     
