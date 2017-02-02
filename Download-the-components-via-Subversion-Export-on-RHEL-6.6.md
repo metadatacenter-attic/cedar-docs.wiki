@@ -24,12 +24,14 @@ Export the repos:
     svn export https://github.com/metadatacenter/cedar-resource-server/trunk cedar-resource-server
     svn export https://github.com/metadatacenter/cedar-schema-server/trunk cedar-schema-server
     svn export https://github.com/metadatacenter/cedar-server-core-library/trunk cedar-server-core-library
+    svn export https://github.com/metadatacenter/cedar-submission-server/trunk cedar-submission-server
     svn export https://github.com/metadatacenter/cedar-template-editor/trunk cedar-template-editor
     svn export https://github.com/metadatacenter/cedar-template-server/trunk cedar-template-server
     svn export https://github.com/metadatacenter/cedar-terminology-server/trunk cedar-terminology-server
     svn export https://github.com/metadatacenter/cedar-user-server/trunk cedar-user-server
     svn export https://github.com/metadatacenter/cedar-util/trunk cedar-util
     svn export https://github.com/metadatacenter/cedar-valuerecommender-server/trunk cedar-valuerecommender-server
+    svn export https://github.com/metadatacenter/cedar-worker-server/trunk cedar-worker-server
 
 
 **Note**: The _cedar-conf_ repo is private, you will need to provide a user and password in order to download
