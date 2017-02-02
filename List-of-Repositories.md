@@ -13,9 +13,11 @@ The following repos form the server code.
 * https://github.com/metadatacenter/cedar-resource-server.git
 * https://github.com/metadatacenter/cedar-schema-server.git
 * https://github.com/metadatacenter/cedar-server-core-library.git
+* https://github.com/metadatacenter/cedar-submission-server.git
 * https://github.com/metadatacenter/cedar-template-editor.git
 * https://github.com/metadatacenter/cedar-template-server.git
 * https://github.com/metadatacenter/cedar-terminology-server.git
 * https://github.com/metadatacenter/cedar-user-server.git
 * https://github.com/metadatacenter/cedar-util.git
 * https://github.com/metadatacenter/cedar-valuerecommender-server.git
+* https://github.com/metadatacenter/cedar-worker-server.git
