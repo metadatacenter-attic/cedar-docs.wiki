@@ -32,10 +32,12 @@ git clone git@github.com:metadatacenter/cedar-repo-server.git
 git clone git@github.com:metadatacenter/cedar-resource-server.git
 git clone git@github.com:metadatacenter/cedar-schema-server.git
 git clone git@github.com:metadatacenter/cedar-server-core-library.git
+git clone git@github.com:metadatacenter/cedar-submission-server.git
 git clone git@github.com:metadatacenter/cedar-template-editor.git
 git clone git@github.com:metadatacenter/cedar-template-server.git
 git clone git@github.com:metadatacenter/cedar-terminology-server.git
 git clone git@github.com:metadatacenter/cedar-user-server.git
 git clone git@github.com:metadatacenter/cedar-util.git
 git clone git@github.com:metadatacenter/cedar-valuerecommender-server.git
+git clone git@github.com:metadatacenter/cedar-worker-server.git
 ```
