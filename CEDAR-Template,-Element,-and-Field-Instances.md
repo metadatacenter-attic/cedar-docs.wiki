@@ -160,6 +160,7 @@ In the case of the example above, the relevant raw data are:
         "fullName": { "@value": "Dr. P.I" },
         "address": { "@value": "Stanford, CA 94305, USA" },
         "age": { "@value": 32 }
+      }
     }
 
 ### Representing Template Instances as RDF
