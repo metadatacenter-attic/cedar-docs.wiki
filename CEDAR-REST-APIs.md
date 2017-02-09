@@ -66,7 +66,7 @@ This query will return all templates, elements, fields, instances or folders tha
 - Retrieve the content of a particular resource:
 
 	```
-	curl -H "Content-Type: application/json" -H "Authorization: apiKey 5d188fe8-d52f-4773-9750-698a4d2eb557" \
+	curl -H "Content-Type: application/json" -H "Authorization: apiKey <yourApiKey>" \
 -X GET --header "Accept: application/json" "https://resource.metadatacenter.net/<resourceType>/<resourceId>"
 	```
 	with:
@@ -76,9 +76,20 @@ This query will return all templates, elements, fields, instances or folders tha
 - Retrieve the content of the template with the ID `https://repo.metadatacenter.net/templates/c1199f96-dbd3-4476-8141-1f1fb13e1bca`:
 
 	```
-	curl -H "Content-Type: application/json" -H "Authorization: apiKey 5d188fe8-d52f-4773-9750-698a4d2eb557" \
+	curl -H "Content-Type: application/json" -H "Authorization: apiKey <yourApiKey>" \
 -X GET --header 'Accept: application/json' 'https://resource.metadatacenter.net/templates/https%3A%2F%2Frepo.metadatacenter.net%2Ftemplates%2Fc1199f96-dbd3-4476-8141-1f1fb13e1bca'
 ```
+
+- Create a new resource:
+
+	```
+	curl -H "Content-Type: application/json" -H "Authorization: apiKey <yourApiKey>" \
+-X POST --data-binary @resource.json https://resource.metadatacenter.net/<resourceType>?folder_id=<folderId>
+	```
+	with:
+    - \<resource.json> = JSON file with the resource (i.e., template, element, or instance) that will be created.
+    - \<resourceType> = {templates|template-elements|template-instances}.
+    - \<folderId> is the identifier of the folder that will contain the resource. It can be found on the CEDAR Workbench, as part of the URL. It must be encoded (e.g., https:%2F%2Frepo.metadatacenter.net%2Ffolders%2F23640714-f371-40f1-b2e6-ed2819ccc5e6). 
 
 ### Support
 
