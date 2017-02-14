@@ -45,6 +45,8 @@ Add the following lines:
     export CEDAR_TEST_USER3="<CEDAR_TEST_USER3>"
     export CEDAR_TEST_USER3_PASSWORD="<CEDAR_TEST_USER3_PASSWORD>"
     export CEDAR_TEST_USER3_UUID="<CEDAR_TEST_USER3_UUID>"
+    # FTP password for NCBI FTP server; in CEDAR password stash
+    CEDAR_NCBI_SRA_FTP_PASSWORD="<CEDAR_NCBI_SRA_FTP_PASSWORD>"
 
     #Include CEDAR aliases
     source $CEDAR_HOME/cedar-util/bin/profile_include.sh
