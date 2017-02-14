@@ -51,8 +51,8 @@ Add the following lines:
     export CEDAR_SELENIUM_SERVER_JAR="2.53.1-server.jar"
     #CEDAR Chrome driver
     export CEDAR_CHROME_DRIVER="2.25-x64-chromedriver"
-
-
+    # FTP password for NCBI FTP server; in CEDAR password stash
+    CEDAR_NCBI_SRA_FTP_PASSWORD="<CEDAR_NCBI_SRA_FTP_PASSWORD>"
     #Include CEDAR aliases
     source $CEDAR_HOME/cedar-util/bin/profile_include.sh
 
