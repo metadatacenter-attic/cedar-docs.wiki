@@ -59,6 +59,10 @@ If things are not happening as they should, please always check if all the confi
   1. [[Introduction|Install Nginx]]
   1. [[Install Nginx on OS X|Install Nginx on OS X]]
   1. [[Install Nginx on RHEL 6.6|Install Nginx on RHEL 6.6]]
+1. Install Redis
+  1. [[Introduction|Install Redis]]
+  1. [[Install Redis on OS X|Install Redis on OS X]]
+  1. [[Install Redis on RHEL 6.6|Install Redis on RHEL 6.6]]
 1. Configure host names
   1. [[Configure host names|Configure host names]]
   1. [[Configure host names on OS X|Configure host names on OS X]]
