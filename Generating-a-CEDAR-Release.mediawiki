@@ -48,6 +48,7 @@ Then release the following repos in sequence:
    
    cedar-server-core-library 
    cedar-model-validation-library
+   cedar-keycloak-event-listener
    cedar-util
    cedar-admin-tool
    cedar-user-server
@@ -59,7 +60,6 @@ Then release the following repos in sequence:
    cedar-terminology-server  
    cedar-value-recommender-server
    cedar-group-server
-   cedar-keycloak-event-listener
    cedar-submission-server
    cedar-worker-server
 
@@ -126,10 +126,11 @@ Then release the following projects:
     git commit -a -m "Update to next development version"
     git push origin develop
 
-Release the <tt>cedar-template-editor</tt> and the the <tt>cedar-model</tt> projects:
+Release the <tt>cedar-template-editor</tt> project:
 
     
     # Tag the latest development version
+    MANUALLY update to release version in app/index.html TODO Script this!
     git checkout develop
     git pull origin develop
     git tag $CEDAR_RELEASE_TAG
@@ -142,10 +143,5 @@ Release the <tt>cedar-template-editor</tt> and the the <tt>cedar-model</tt> proj
     git push origin master
     
     # Return to develop branch 
+    MANUALLY update to next development version in app/index.html TODO Script this!
     git checkout develop
-
-Other projects can also be released as above:
-
-    cadsr2cedar
-    cedar-biosample-exporter
-    cedar-biosample-server
