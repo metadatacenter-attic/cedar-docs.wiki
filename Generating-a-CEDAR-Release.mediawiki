@@ -47,6 +47,7 @@ Then release the following repos in sequence:
 
    
    cedar-server-core-library 
+   cedar-model-validation-library
    cedar-util
    cedar-admin-tool
    cedar-user-server
@@ -59,7 +60,8 @@ Then release the following repos in sequence:
    cedar-value-recommender-server
    cedar-group-server
    cedar-keycloak-event-listener
-   cedar-biosample-server * temporary
+   cedar-submission-server
+   cedar-worker-server
 
 
 For each of the above repos perform the following steps:
