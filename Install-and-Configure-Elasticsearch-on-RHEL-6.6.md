@@ -11,6 +11,10 @@ Install the Elasticsearch search server, preferably using Homebrew:
 Modify the ```elasticsearch.yml``` file in ```/etc/elasticsearch``` to start Elasticsearch on the ```elasticsearch_cedar``` cluster:
 
     cluster.name: elasticsearch_cedar
+
+Add or change the below line to enable script execution:
+
+    script.engine.groovy.inline.search: on
     
 Start Elasticsearch:
 
