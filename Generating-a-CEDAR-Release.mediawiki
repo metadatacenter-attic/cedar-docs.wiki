@@ -32,7 +32,7 @@ First release the <tt>cedar-parent</tt> as follows:
    # Make the master branch reflect the released version
    git checkout master
    git pull origin master 
-   git merge --no-ff -m "$CEDAR_RELEASE_VERSION" $CEDAR_RELEASE_TAG
+   git merge -X theirs --no-ff -m "$CEDAR_RELEASE_VERSION" $CEDAR_RELEASE_TAG
    git push origin master
    mvn clean install # install released artifact locally
    
