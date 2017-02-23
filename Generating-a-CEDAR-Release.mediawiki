@@ -85,7 +85,7 @@ For each of the above repos perform the following steps:
    git push origin develop
    git checkout master
    git pull origin master
-   git merge --no-ff -m "Release $CEDAR_RELEASE_VERSION" $CEDAR_RELEASE_TAG
+   git merge -X theirs --no-ff -m "Release $CEDAR_RELEASE_VERSION" $CEDAR_RELEASE_TAG
    git push origin master    
    mvn -DskipTests=true clean install # install release artifact locally
    
