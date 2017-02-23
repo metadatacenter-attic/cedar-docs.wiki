@@ -1,6 +1,26 @@
 These steps assume that Maven has been [https://github.com/metadatacenter/cedar-docs/wiki/Configuring-Maven-to-use-the-CEDAR-configured configured to use the CEDAR Nexus-Server].
 
-First, pull all the latest code for the <tt>cedar-parent</tt>, the <tt>cedar-project</tt>, and of all of the servers.
+First, pull all the latest code for the following CEDAR repos.
+
+   cedar-server-core-library 
+   cedar-model-validation-library
+   cedar-keycloak-event-listener
+   cedar-util
+   cedar-admin-tool
+   cedar-user-server
+   cedar-folder-server
+   cedar-template-server
+   cedar-repo-server
+   cedar-schema-server
+   cedar-resource-server
+   cedar-terminology-server  
+   cedar-value-recommender-server
+   cedar-group-server
+   cedar-submission-server
+   cedar-worker-server
+   cedar-project
+   cedar-docs
+   cedar-template-editor
 
 Empty the local Maven cache.
 
