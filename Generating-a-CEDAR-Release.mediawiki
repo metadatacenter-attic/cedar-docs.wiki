@@ -133,9 +133,11 @@ Release the <tt>cedar-template-editor</tt> project:
 
     
     # Tag the latest development version
-    MANUALLY update to release version in app/index.html TODO Script this!
     git checkout develop
     git pull origin develop
+    MANUALLY update to release version in app/index.html TODO Script this!
+    git commit -a -m "Updated to next development version"
+    git push origin develop
     git tag $CEDAR_RELEASE_TAG
     git push origin $CEDAR_RELEASE_TAG
     
@@ -146,5 +148,7 @@ Release the <tt>cedar-template-editor</tt> project:
     git push origin master
     
     # Return to develop branch 
-    MANUALLY update to next development version in app/index.html TODO Script this!
     git checkout develop
+    MANUALLY update to next development version in app/index.html TODO Script this!
+    git commit -a -m "Updated to next development version"
+    git push origin develop
