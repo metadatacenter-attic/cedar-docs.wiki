@@ -142,7 +142,7 @@ Release the <tt>cedar-template-editor</tt> project:
     # Make the master branch reflect the release tag
     git checkout master
     git pull origin master
-    git merge --no-ff -m "Release $CEDAR_RELEASE_VERSION" $CEDAR_RELEASE_TAG
+    git merge -X theirs --no-ff -m "Release $CEDAR_RELEASE_VERSION" $CEDAR_RELEASE_TAG
     git push origin master
     
     # Return to develop branch 
