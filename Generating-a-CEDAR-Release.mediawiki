@@ -2,6 +2,8 @@ These steps assume that Maven has been [https://github.com/metadatacenter/cedar-
 
 First, pull all the latest code for the following CEDAR repos.
 
+   cedar-parent
+   cedar-project
    cedar-server-core-library 
    cedar-model-validation-library
    cedar-keycloak-event-listener
@@ -18,7 +20,6 @@ First, pull all the latest code for the following CEDAR repos.
    cedar-group-server
    cedar-submission-server
    cedar-worker-server
-   cedar-project
    cedar-docs
    cedar-template-editor
 
