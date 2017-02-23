@@ -124,8 +124,6 @@ For each of the above repos perform the following steps:
 Then release the following projects:
 
     cedar-project
-    cedar-docs
-
     
     # Update to next release version and push a release tag
     git checkout develop
@@ -150,7 +148,7 @@ Then release the following projects:
     git push origin develop
     
 
-Release the <tt>cedar-template-editor</tt> project:
+Release the <tt>cedar-template-editor</tt> and <tt>cedar-docs</tt> projects:
 
     
     # Tag the latest development version
