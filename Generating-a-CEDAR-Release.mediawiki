@@ -9,6 +9,8 @@ First, pull all the latest code for the following CEDAR repos.
    cedar-keycloak-event-listener
    cedar-util
    cedar-admin-tool
+   cedar-docs
+   cedar-template-editor
    cedar-user-server
    cedar-folder-server
    cedar-template-server
@@ -20,8 +22,6 @@ First, pull all the latest code for the following CEDAR repos.
    cedar-group-server
    cedar-submission-server
    cedar-worker-server
-   cedar-docs
-   cedar-template-editor
 
 Empty the local Maven cache.
 
