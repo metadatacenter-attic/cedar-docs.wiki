@@ -147,7 +147,7 @@ Then release the <tt>cedar-project</tt> project:
     git push origin develop
     
 
-Release the <tt>cedar-template-editor</tt> and <tt>cedar-docs</tt> projects:
+Release the <tt>cedar-template-editor</tt>, <tt>cedar-docs</tt>, <tt>cedar-swagger-ui</tt> projects:
 
     
     # Tag the latest development version
