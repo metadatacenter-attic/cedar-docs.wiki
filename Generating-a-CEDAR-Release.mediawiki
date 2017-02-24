@@ -42,7 +42,7 @@ First release the <tt>cedar-parent</tt> as follows:
 
    
    git checkout develop
-   MANUALLY update <tt>cedar.version</tt> to release version.
+   sed -i '' 's/<cedar.version>.*<\/cedar.version>/<cedar.version>'${CEDAR_RELEASE_VERSION}'<\/cedar.version>/g' pom.xml 
    git commit -a -m "Updated cedar.version to release version"
    git push origin develop
    
@@ -60,7 +60,7 @@ First release the <tt>cedar-parent</tt> as follows:
    
    # Return to develop branch and deploy latest development version
    git checkout develop
-   MANUALLY update <tt>cedar.version</tt> to next development version.
+   sed -i '' 's/<cedar.version>.*<\/cedar.version>/<cedar.version>'${CEDAR_NEXT_DEVELOPMENT_VERSION}'<\/cedar.version>/g' pom.xml 
    git commit -a -m "Updated cedar.version to next development version"
    git push origin develop
    mvn clean deploy # deploy development artifact
