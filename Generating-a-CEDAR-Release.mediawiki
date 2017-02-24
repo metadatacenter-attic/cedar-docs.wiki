@@ -154,7 +154,7 @@ Release the <tt>cedar-template-editor</tt>, <tt>cedar-docs</tt>, <tt>cedar-swagg
     # Tag the latest development version
     git checkout develop
     git pull origin develop
-    MANUALLY update to release version in app/index.html TODO Script this!
+    sed -i '' 's/window.cedarVersion=\".*\"/window.cedarVersion=\"'${CEDAR_RELEASE_VERSION}'\"/g' app/index.html
     git commit -a -m "Updated to next development version"
     git push origin develop
     git tag $CEDAR_RELEASE_TAG
@@ -168,6 +168,6 @@ Release the <tt>cedar-template-editor</tt>, <tt>cedar-docs</tt>, <tt>cedar-swagg
     
     # Return to develop branch 
     git checkout develop
-    MANUALLY update to next development version in app/index.html TODO Script this!
+    sed -i '' 's/window.cedarVersion=\".*\"/window.cedarVersion=\"'${CEDAR_NEXT_DEVELOPMENT_VERSION}'\"/g' app/index.html
     git commit -a -m "Updated to next development version"
     git push origin develop
