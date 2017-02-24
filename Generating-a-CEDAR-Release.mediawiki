@@ -123,8 +123,9 @@ For each of the above repos perform the following steps:
 
 Then release the following projects:
 
-    cedar-project
     
+    cedar-project
+ 
     # Update to next release version and push a release tag
     git checkout develop
     git pull origin develop
