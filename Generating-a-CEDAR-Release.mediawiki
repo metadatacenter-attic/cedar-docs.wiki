@@ -59,7 +59,7 @@ First release the <tt>cedar-parent</tt> as follows:
    
    # Return to develop branch and deploy latest development version
    git checkout develop
-   MANUALLY update <tt>cedar.version</tt> to next production version.
+   MANUALLY update <tt>cedar.version</tt> to next development version.
    git commit -a -m "Updated cedar.version to next development version"
    git push origin develop
    mvn clean deploy # deploy development artifact
