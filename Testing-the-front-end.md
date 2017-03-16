@@ -25,9 +25,9 @@ e2e tests use Protractor.  To run them, make sure you are on node version 6. The
 
     $ npm install
 
-    $ npm gulp -g
+    $ npm install gulp -g
 
-    $ npm protractor -g
+    $ npm install protractor -g
 
     $ webdriver-manager update
 
