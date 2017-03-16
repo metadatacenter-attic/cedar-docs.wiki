@@ -43,3 +43,9 @@ Then you can run the e2e tests from gulp:
 
     $ gulp e2e
 
+Take a look at the following links for more information about writing tests for Protractor:
+
+http://ramonvictor.github.io/protractor/slides/#/1
+
+http://www.protractortest.org/#/
+
