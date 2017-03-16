@@ -48,6 +48,7 @@ Add the following lines:
     export CEDAR_TEST_USER3_PASSWORD="<CEDAR_TEST_USER3_PASSWORD>"
     export CEDAR_TEST_USER3_NAME="Test User 3"
     export CEDAR_TEST_USER3_UUID="<CEDAR_TEST_USER3_UUID>"
+    export CEDAR_EVERYBODY_GROUP="Everybody"
     # FTP password for NCBI FTP server; in CEDAR password stash
     CEDAR_NCBI_SRA_FTP_PASSWORD="<CEDAR_NCBI_SRA_FTP_PASSWORD>"
 
