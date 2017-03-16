@@ -19,15 +19,21 @@ To have karma watch for changes:
 
 ### End-to-end (e2e) Tests
 
-e2e tests use Protractor.  To run them, first install selenium:
+e2e tests use Protractor.  To run them, make sure you are on node version 6. If you need to install it:
+    $ nvm node 6
 
+Now install dependencies:
     $ npm install
-    $ ./node_modules/selenium-standalone/bin/selenium-standalone install
+    $ npm gulp -g
+    $ npm protractor -g
+    $ webdriver-manager update
 
-Take note of the versions install for the selenium jar and chrome driver.  Update ```tests/env.js``` with the filename information as shown in ```tests/env.sample.js```.
+To run the tests:
+    $ webdriver-manager start
+
+Now open another terminal window.  Make sure you gulp first before running e2e the first time.  
+    $ gulp
 
 Then you can run the e2e tests from gulp:
-
     $ gulp e2e
 
-This will start the selenium server, run the tests, then stop the selenium server.
