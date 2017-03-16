@@ -19,7 +19,7 @@ To have karma watch for changes:
 
 ### End-to-end (e2e) Tests
 
-e2e tests use Protractor.  To run them, make sure you are on node version 6. If you need to install it first.  Then install dependencies:
+e2e tests use Protractor.  To run them, make sure you are on node version 6. Then install dependencies:
 
     $ nvm node 6    (if you need to update it)
 
