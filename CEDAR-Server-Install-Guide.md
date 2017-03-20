@@ -1,4 +1,4 @@
-###Introduction
+### Introduction
 
 The application is composed from several micro services. All services need to be installed, configured, and run separately.
 
@@ -6,28 +6,29 @@ The process is similar for all Unix-based operating systems, with small differen
 
 We present how to set up a development environment on OS X, and a production environment on Red Hat.
 
-###Versions
+### Versions
 For the versions of the different components, see the [CEDAR parent POM](https://github.com/metadatacenter/cedar-parent/blob/develop/pom.xml).
 
-###Special remarks for Red Hat
+### Special remarks for Red Hat
 * The commands are executed with a dedicated user, _cedar_, who has sudo privileges.
 * **Nothing should be installed with root unless explicitly specified!**
 
-####Important note for RHEL #1
+#### Important note for RHEL #1
 If you log in to the server with your own account, and want to switch to the _cedar_ service account, but you do not know its password, use the following line to switch user:
 
     sudo su - cedar
 
-####Important note for RHEL #2
+#### Important note for RHEL #2
 If you see commands in this guide that should be executed using _sudo_, but you do not know the password of _cedar_ user, you should log out from the _cedar_ session and log in using your own user, execute the _sudo_-prefixed command there, and switch back to the _cedar_ user. Be careful, because working directories change when switching users.
 
-###General note for all systems
+### General note for all systems
 If things are not happening as they should, please always check if all the configuration changes are applied to the services. Please stop and start the servers that you suspect are behaving strangely. The two likely culprits are:
 
 * Nginx
 * Keycloak
 
-###The steps
+### The steps
+
 
 1. Create a home directory for the project
   1. [[Introduction|Create home directory for the project]]
