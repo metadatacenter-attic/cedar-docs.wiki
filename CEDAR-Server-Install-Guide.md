@@ -124,17 +124,17 @@ If things are not happening as they should, please always check if all the confi
 1. iTerm2 + zsh + oh-my-zsh on OS X
    1. [[iTerm2 + zsh + oh-my-zsh on OS X|iTerm2 + zsh + oh-my-zsh on OS X]]
 1. Using a Self-Signed Certificate when Configuring Nginx for SSL
-  1. [[Introduction|Generate Self-Signed Certificate]] 
-  1. Generate self-signed certificate for Nginx
-    1. [[Introduction|Generate certificate for NginX]]
-    1. [[Generate certificate for NginX on OS X|Generate certificate for NginX on OS X]]
-    1. [[Generate certificate for NginX on RHEL 6.6|Generate certificate for NginX on RHEL 6.6]]
-  1. Configure NginX with self-signed certificate
-    1. [[Introduction|Configure NginX]]
-    1. [[Configure NginX on RHEL 6.6|Configure NginX on RHEL 6.6]]
-  1. Import ca.crt as a trusted certificate
-    1. [[Import ca.crt as a trusted certificate|Import ca.crt as a trusted certificate]]
-    1. [[Import ca.crt as a trusted certificate on OS X|Import ca.crt as a trusted certificate on OS X]]
-    1. [[Import ca.crt as a trusted certificate on RHEL 6.6|Import ca.crt as a trusted certificate on RHEL 6.6]]
-  1. Install Root CA certificate
-    1. [[Install Root CA certificate|Install Root CA certificate]]
+   1. [[Introduction|Generate Self-Signed Certificate]] 
+   1. Generate self-signed certificate for Nginx
+      1. [[Introduction|Generate certificate for NginX]]
+      1. [[Generate certificate for NginX on OS X|Generate certificate for NginX on OS X]]
+      1. [[Generate certificate for NginX on RHEL 6.6|Generate certificate for NginX on RHEL 6.6]]
+   1. Configure NginX with self-signed certificate
+      1. [[Introduction|Configure NginX]]
+      1. [[Configure NginX on RHEL 6.6|Configure NginX on RHEL 6.6]]
+   1. Import ca.crt as a trusted certificate
+      1. [[Import ca.crt as a trusted certificate|Import ca.crt as a trusted certificate]]
+      1. [[Import ca.crt as a trusted certificate on OS X|Import ca.crt as a trusted certificate on OS X]]
+      1. [[Import ca.crt as a trusted certificate on RHEL 6.6|Import ca.crt as a trusted certificate on RHEL 6.6]]
+   1. Install Root CA certificate
+      1. [[Install Root CA certificate|Install Root CA certificate]]
