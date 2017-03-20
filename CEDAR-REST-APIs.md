@@ -14,14 +14,14 @@ Note this API key. This key is needed for all CEDAR REST calls.
 CEDAR templates, elements, and fields are represented using [JSON Schema](http://json-schema.org/).
 Instances are represented using [JSON-LD](http://json-ld.org/).
 
-The [CEDAR Repository Model](https://metadatacenter.org/tools-training/outreach/cedar-template-model) defines the representation of these entities. A paper describing this model can be found [here](https://metadatacenter.org/open-repository-model-acquiring-knowledge-about-scientific-experiments). A full description of the model can be found [here](https://metadatacenter.org/tools-training/outreach/cedar-template-model). A description of the format of metadata instances in the CEDAR repository can be found [here](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-Template,-Element,-and-Field-Instances).
+The [CEDAR Repository Model](https://metadatacenter.org/tools-training/outreach/cedar-template-model) defines the representation of these entities. You can access [a paper describing this model](https://metadatacenter.org/open-repository-model-acquiring-knowledge-about-scientific-experiments), [a full description of the model](https://metadatacenter.org/tools-training/outreach/cedar-template-model), or [a description of the format of metadata instances in the CEDAR repository](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-Template,-Element,-and-Field-Instances).
 
-Note that you can also look at the JSON representing CEDAR resources by opening the resource in the CEDAR tool and clicking on the circle icons on the top right of the screen. These will allow you to eyeball the representation of resources without going through the REST APIs.
+Note that you can also look at the JSON representing CEDAR resources by opening the resource in the CEDAR tool and clicking on the circle icons on the top right of the screen. (The left-hand icon shows template JSON, the right-hand icon shows instance JSON.) These will allow you to eyeball the representation of resources without going through the REST APIs.
 
 ### Invoking the REST Endpoints
 
-Initial documentation of our REST APIs can be found [here](https://resource.metadatacenter.net/
-). The overall documentation is fragmentary at the moment but should be complete shortly. However, the core REST search endpoint is fully documented [here](https://resource.metadatacenter.net/#!/search/GET_controllers_SearchController_search).
+We've used Swagger to create our online REST API documentation](https://resource.metadatacenter.net/api
+). The overall documentation of the user-facing services should be complete and fully accessible. (Click on a row topic to see all the API calls available for that topic; click on an individual call to see details about the call.)
 
 You can try these endpoints interactively via the Swagger-generated pages, or you can use `curl`.
 
@@ -93,6 +93,6 @@ This query will return all templates, elements, fields, instances or folders tha
 
 ### Support
 
-If you have questions about these APIs, please subscribe to the [CEDAR Developer Support
-mailing list](https://mailman.stanford.edu/mailman/listinfo/cedar-developers).
-After subscribing, send messages to `cedar-developers` at `lists.stanford.edu`.
+If you have questions about these APIs, please subscribe to the [CEDAR Users Support
+mailing list](https://mailman.stanford.edu/mailman/listinfo/cedar-users).
+After subscribing, send messages to `cedar-users` at `lists.stanford.edu`.
