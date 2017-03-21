@@ -22,7 +22,7 @@ export CEDAR_HOST=metadatacenter.orgx
 
 # CEDAR BioPortal API Key
 export CEDAR_BIOPORTAL_API_KEY="<CEDAR_BIOPORTAL_API_KEY>"
-#  Google Analytics Key
+#  CEDAR Google Analytics Key
 export CEDAR_ANALYTICS_KEY="<CEDAR_ANALYTICS_KEY>"
 
 # Neo4J Transaction REST API URL
@@ -54,6 +54,9 @@ export CEDAR_MONGO_USER_PASSWORD="<CEDAR_MONGO_USER_PASSWORD>"
 
 # Random salt for API keys
 export CEDAR_SALT_API_KEY="<CEDAR_SALT_API_KEY>"
+
+# Linked Data base for users
+export CEDAR_LD_USER_BASE="https://metadatacenter.org/users/"
 
 # Display name of the special group "EVERYBODY"
 export CEDAR_EVERYBODY_GROUP="Everybody" 
