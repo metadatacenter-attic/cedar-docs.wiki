@@ -14,7 +14,7 @@ export KEYCLOAK_HOME=$CEDAR_HOME/keycloak/
 # NginX home
 export NGINX_HOME=/usr/local/etc/nginx/
 
-# CEDAR Maven/gulp profile
+# CEDAR gulp profile
 export CEDAR_PROFILE=local
 
 # CEDAR hostname
