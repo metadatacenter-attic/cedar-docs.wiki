@@ -1,7 +1,8 @@
+**HOST_NAME** - Set to the name of the host
+
 **CEDAR_BIOPORTAL_API_KEY** - BioPortal API key for CEDAR system
 
 **CEDAR_ANALYTICS_KEY** - if you want to disable the inclusion of the tracking code, set this value to the *false* literal
-
 
 **CEDAR_ADMIN_USER_UUID** - it is the Keycloak internal id (UUID) of the CEDAR realm admin user. This is not the same as the global Keycloak admin user. You should create this user after you set up the CEDAR Keycloak realm. Please leave the placeholder in the script file, you will replace that after Keycloak is set up.
 
