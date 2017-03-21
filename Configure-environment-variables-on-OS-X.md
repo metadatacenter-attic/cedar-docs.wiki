@@ -24,6 +24,8 @@ export CEDAR_HOST=metadatacenter.orgx
 export CEDAR_BIOPORTAL_API_KEY="<CEDAR_BIOPORTAL_API_KEY>"
 #  CEDAR Google Analytics Key
 export CEDAR_ANALYTICS_KEY="<CEDAR_ANALYTICS_KEY>"
+# FTP password for NCBI FTP server; in CEDAR password stash
+CEDAR_NCBI_SRA_FTP_PASSWORD="<CEDAR_NCBI_SRA_FTP_PASSWORD>"
 
 # Neo4J Transaction REST API URL
 export CEDAR_NEO4J_TRANSACTION_URL="<CEDAR_NEO4J_TRANSACTION_URL>"
@@ -44,9 +46,6 @@ export CEDAR_RESOURCE_SERVER_ADMIN_CALLBACK_URL="<CEDAR_RESOURCE_SERVER_ADMIN_CA
 # Keycloak Client ID
 export CEDAR_KEYCLOAK_CLIENT_ID="cedar-angular-app"
 
-# FTP password for NCBI FTP server; in CEDAR password stash
-CEDAR_NCBI_SRA_FTP_PASSWORD="<CEDAR_NCBI_SRA_FTP_PASSWORD>"
-
 # MongoDB user name
 export CEDAR_MONGO_USER_NAME="<CEDAR_MONGO_USER_NAME>"
 # MongoDB user password
@@ -57,6 +56,11 @@ export CEDAR_SALT_API_KEY="<CEDAR_SALT_API_KEY>"
 
 # Linked Data base for users
 export CEDAR_LD_USER_BASE="https://metadatacenter.org/users/"
+
+# Selenium server jar
+export CEDAR_SELENIUM_SERVER_JAR="2.53.1-server.jar"
+# Chrome driver
+export CEDAR_CHROME_DRIVER="2.27-x64-chromedriver"
 
 # Display name of the special group "EVERYBODY"
 export CEDAR_EVERYBODY_GROUP="Everybody" 
