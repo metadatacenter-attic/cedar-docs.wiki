@@ -4,56 +4,76 @@ Edit
 
 Add the following lines:
 
-    #CEDAR home
-    export CEDAR_HOME=/srv/cedar/
-    #Keycloak home
-    export KEYCLOAK_HOME=$CEDAR_HOME/keycloak/
-    #NginX home
-    export NGINX_HOME=/etc/nginx/
+````
+# CEDAR home
+export CEDAR_HOME=/srv/cedar/
+# Keycloak home
+export KEYCLOAK_HOME=$CEDAR_HOME/keycloak/
+# NginX home
+export NGINX_HOME=/etc/nginx/
 
-    #CEDAR Maven/gulp profile
-    export CEDAR_PROFILE=server
-    #CEDAR hostname
-    export CEDAR_HOST="<HOSTNAME>"
-    #CEDAR BioPortal API Key
-    export CEDAR_BIOPORTAL_API_KEY="<CEDAR_BIOPORTAL_API_KEY>"
-    #CEDAR Google Analytics Key
-    export CEDAR_ANALYTICS_KEY="<CEDAR_ANALYTICS_KEY>"
-    #CEDAR Neo4J Transaction REST API URL
-    export CEDAR_NEO4J_TRANSACTION_URL="<CEDAR_NEO4J_TRANSACTION_URL>"
-    #CEDAR Auth String for Neo4J
-    export CEDAR_NEO4J_AUTH_STRING="<CEDAR_NEO4J_AUTH_STRING>"
-    #CEDAR Admin user UUID
-    export CEDAR_ADMIN_USER_UUID="<CEDAR_ADMIN_USER_UUID>"
-    #CEDAR Admin user Password
-    export CEDAR_ADMIN_USER_PASSWORD="<CEDAR_ADMIN_USER_PASSWORD>"
-    CEDAR Admin user API Key
-    export CEDAR_ADMIN_USER_API_KEY="<CEDAR_ADMIN_USER_API_KEY>"
-    #CEDAR Resource Server User Event Callback
-    export CEDAR_RESOURCE_SERVER_USER_CALLBACK_URL="<CEDAR_RESOURCE_SERVER_USER_CALLBACK_URL>"
-    #CEDAR Resource Server Admin Operation Callback
-    export CEDAR_RESOURCE_SERVER_ADMIN_CALLBACK_URL="<CEDAR_RESOURCE_SERVER_ADMIN_CALLBACK_URL>"
-    #CEDAR Keycloak Client ID
-    export CEDAR_KEYCLOAK_CLIENT_ID="cedar-angular-app"
-    #CEDAR Protractor test users
-    export CEDAR_TEST_USER1="<CEDAR_TEST_USER1>"
-    export CEDAR_TEST_USER1_PASSWORD="<CEDAR_TEST_USER1_PASSWORD>"
-    export CEDAR_TEST_USER1_NAME="Test User 1"
-    export CEDAR_TEST_USER1_UUID="<CEDAR_TEST_USER1_UUID>"
-    export CEDAR_TEST_USER2="<CEDAR_TEST_USER2>"
-    export CEDAR_TEST_USER2_PASSWORD="<CEDAR_TEST_USER2_PASSWORD>"
-    export CEDAR_TEST_USER2_NAME="Test User 2"
-    export CEDAR_TEST_USER2_UUID="<CEDAR_TEST_USER2_UUID>"
-    export CEDAR_TEST_USER3="<CEDAR_TEST_USER3>"
-    export CEDAR_TEST_USER3_PASSWORD="<CEDAR_TEST_USER3_PASSWORD>"
-    export CEDAR_TEST_USER3_NAME="Test User 3"
-    export CEDAR_TEST_USER3_UUID="<CEDAR_TEST_USER3_UUID>"
-    export CEDAR_EVERYBODY_GROUP="Everybody"
-    # FTP password for NCBI FTP server; in CEDAR password stash
-    CEDAR_NCBI_SRA_FTP_PASSWORD="<CEDAR_NCBI_SRA_FTP_PASSWORD>"
+# CEDAR gulp profile
+export CEDAR_PROFILE=server
 
-    #Include CEDAR aliases
-    source $CEDAR_HOME/cedar-util/bin/profile_include.sh
+# CEDAR hostname
+export CEDAR_HOST="<HOSTNAME>"
+
+# CEDAR BioPortal API Key
+export CEDAR_BIOPORTAL_API_KEY="<CEDAR_BIOPORTAL_API_KEY>"
+# CEDAR Google Analytics Key
+export CEDAR_ANALYTICS_KEY="<CEDAR_ANALYTICS_KEY>"
+
+# Neo4J Transaction REST API URL
+export CEDAR_NEO4J_TRANSACTION_URL="<CEDAR_NEO4J_TRANSACTION_URL>"
+# Auth String for Neo4J
+export CEDAR_NEO4J_AUTH_STRING="<CEDAR_NEO4J_AUTH_STRING>"
+
+# CEDAR Admin user UUID
+export CEDAR_ADMIN_USER_UUID="<CEDAR_ADMIN_USER_UUID>"
+# CEDAR Admin user Password
+export CEDAR_ADMIN_USER_PASSWORD="<CEDAR_ADMIN_USER_PASSWORD>"
+# CEDAR Admin user API Key
+export CEDAR_ADMIN_USER_API_KEY="<CEDAR_ADMIN_USER_API_KEY>"
+
+# Resource Server User Event Callback
+export CEDAR_RESOURCE_SERVER_USER_CALLBACK_URL="<CEDAR_RESOURCE_SERVER_USER_CALLBACK_URL>"
+# Resource Server Admin Operation Callback
+export CEDAR_RESOURCE_SERVER_ADMIN_CALLBACK_URL="<CEDAR_RESOURCE_SERVER_ADMIN_CALLBACK_URL>"
+# Keycloak Client ID
+export CEDAR_KEYCLOAK_CLIENT_ID="cedar-angular-app"
+
+# FTP password for NCBI FTP server; in CEDAR password stash
+CEDAR_NCBI_SRA_FTP_PASSWORD="<CEDAR_NCBI_SRA_FTP_PASSWORD>"
+
+# MongoDB user name
+export CEDAR_MONGO_USER_NAME="<CEDAR_MONGO_USER_NAME>"
+# MongoDB user password
+export CEDAR_MONGO_USER_PASSWORD="<CEDAR_MONGO_USER_PASSWORD>"
+
+# Random salt for API keys
+export CEDAR_SALT_API_KEY="<CEDAR_SALT_API_KEY>"
+
+# Linked Data base for users
+export CEDAR_LD_USER_BASE="https://metadatacenter.org/users/"
+
+# Display name of the special group "EVERYBODY"
+export CEDAR_EVERYBODY_GROUP="Everybody" 
+
+# Test user 1 data
+export CEDAR_TEST_USER1="<CEDAR_TEST_USER1>"
+export CEDAR_TEST_USER1_PASSWORD="<CEDAR_TEST_USER1_PASSWORD>"
+export CEDAR_TEST_USER1_NAME="Test User 1"
+export CEDAR_TEST_USER1_UUID="<CEDAR_TEST_USER1_UUID>"
+
+# Test user 2 data
+export CEDAR_TEST_USER2="<CEDAR_TEST_USER2>"
+export CEDAR_TEST_USER2_PASSWORD="<CEDAR_TEST_USER2_PASSWORD>"
+export CEDAR_TEST_USER2_NAME="Test User 2"
+export CEDAR_TEST_USER2_UUID="<CEDAR_TEST_USER2_UUID>"
+
+#Include CEDAR aliases
+source $CEDAR_HOME/cedar-util/bin/profile_include.sh
+````
 
 After completion you can set these variables in the current session as follows:
 
