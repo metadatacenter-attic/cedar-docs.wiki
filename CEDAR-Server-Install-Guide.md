@@ -42,6 +42,7 @@ If things are not happening as they should, please always check if all the confi
 1. Configure environment variables and aliases
    1. [[Configure environment variables on OS X|Configure environment variables on OS X]]
    1. [[Configure environment variables on RHEL 6.6|Configure environment variables on RHEL 6.6]]
+   1. [[Environment variable values|Environment variable values]]
 1. Install JDK
    1. [[Install JDK on OS X|Install JDK on OS X]]
    1. [[Install JDK on RHEL 6.6|Install JDK on RHEL 6.6]]
