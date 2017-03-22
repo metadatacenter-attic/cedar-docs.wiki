@@ -12,7 +12,7 @@
 
 **CEDAR_ADMIN_USER_PASSWORD** - it is the plain text password of the CEDAR realm admin user. This is not the same as the global Keycloak admin user. You should create this user after you set up the CEDAR Keycloak realm. Please leave the placeholder in the script file, you will replace that after Keycloak is set up.
 
-**CEDAR_ADMIN_USER_API_KEY** - the value is the API KEY in UUID form for the ```cedar-admin``` user. This can be found in the MongoDB, or on the CEDAR application user profile page after logging in with ```cedar-admin```.
+**CEDAR_ADMIN_USER_API_KEY** - the value is the API KEY in UUID form for the ```cedar-admin``` user. This can be found in the MongoDB, or on the CEDAR application user profile page after logging in with ```cedar-admin```. For now, you can leave it empty
 
 **CEDAR_RESOURCE_SERVER_USER_CALLBACK_URL** - the value of the resource server keycloak event listener endpoint on user events. This will be ```https://resource.metadatacenter.orgx/command/auth-user-callback``` on a developer machine.
 
