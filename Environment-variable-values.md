@@ -10,7 +10,7 @@
 
 **CEDAR_NEO4J_TRANSACTION_URL** - this probably has the following form: ```http://localhost:7474/db/data/transaction/commit ```. Please leave the placeholder in the script file, you will replace that after Neo4j is set up.
 
-**CEDAR_NEO4J_AUTH_STRING** - this value can be found on the neo4j browser interface. It has the following form: *"Basic bbaassee6644"* where *bbaassee6644* is the base64 encoded version of the *username:password* string. Please leave the placeholder in the script file, you will replace that after Neo4j is set up.
+**CEDAR_NEO4J_AUTH_STRING** - this value can be easily found on the neo4j browser interface. It has the following form: *"Basic bbaassee6644"* where *bbaassee6644* is the base64 encoded version of the *username:password* string. Please leave the placeholder in the script file, you will replace that after Neo4j is set up.
 
 **CEDAR_ADMIN_USER_API_KEY** - the value is the API KEY in UUID form for the ```cedar-admin``` user. This can be found in the MongoDB, or on the CEDAR application user profile page after logging in with ```cedar-admin```.
 
