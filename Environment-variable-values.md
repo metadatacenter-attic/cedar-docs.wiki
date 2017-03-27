@@ -1,3 +1,7 @@
+**CEDAR_VERSION** - put the version of CEDAR system here, e.g. "1.0.1-SNAPSHOT"
+
+**CEDAR_VERSION_MODIFIER** - You should leave this empty. During development you can change this to random strings in order to force the loading of JavaScript and JSON files
+
 **HOST_NAME** - Set to the name of the host
 
 **CEDAR_BIOPORTAL_API_KEY** - BioPortal API key for CEDAR system
