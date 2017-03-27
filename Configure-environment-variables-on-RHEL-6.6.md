@@ -5,6 +5,11 @@ Edit
 Add the following lines:
 
 ````
+# CEDAR version
+export CEDAR_VERSION="<CEDAR_VERSION>"
+# CEDAR version modifier
+export CEDAR_VERSION_MODIFIER=""
+
 # CEDAR home
 export CEDAR_HOME=/srv/cedar/
 # Keycloak home
