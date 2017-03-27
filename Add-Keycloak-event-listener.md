@@ -23,6 +23,7 @@ Add a new spi after the ```publicKeyStorage```
                         <property name="userEventCallbackURL" value="${env.CEDAR_RESOURCE_SERVER_USER_CALLBACK_URL}"/>
                         <property name="adminResourceList" value="[&quot;USER&quot;]"/>
                         <property name="adminResourceCallbackURL" value="${env.CEDAR_RESOURCE_SERVER_ADMIN_CALLBACK_URL}"/>
+                        <property name="linkedDataUserBase" value="${env.CEDAR_LD_USER_BASE}"/>
                         <property name="apiKey" value="${env.CEDAR_ADMIN_USER_API_KEY}"/>
                         <property name="clientId" value="${env.CEDAR_KEYCLOAK_CLIENT_ID}"/>
                     </properties>
