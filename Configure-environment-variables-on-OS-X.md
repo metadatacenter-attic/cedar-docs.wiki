@@ -25,14 +25,14 @@ export CEDAR_HOST=metadatacenter.orgx
 
 # CEDAR BioPortal API Key
 export CEDAR_BIOPORTAL_API_KEY="<CEDAR_BIOPORTAL_API_KEY>"
-#  CEDAR Google Analytics Key
+# CEDAR Google Analytics Key
 export CEDAR_ANALYTICS_KEY="<CEDAR_ANALYTICS_KEY>"
 # FTP password for NCBI FTP server; in CEDAR password stash
 CEDAR_NCBI_SRA_FTP_PASSWORD="<CEDAR_NCBI_SRA_FTP_PASSWORD>"
 
 # Neo4J Transaction REST API URL
 export CEDAR_NEO4J_TRANSACTION_URL="<CEDAR_NEO4J_TRANSACTION_URL>"
-#  Auth String for Neo4J
+# Auth String for Neo4J
 export CEDAR_NEO4J_AUTH_STRING="<CEDAR_NEO4J_AUTH_STRING>"
 
 # CEDAR Admin user UUID
