@@ -1,5 +1,3 @@
-###Configure environment variables
-
 Edit
 
     ~/.bash_profile
