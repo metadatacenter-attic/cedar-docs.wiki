@@ -7,6 +7,11 @@ Edit
 Add the following lines:
 
 ````
+# CEDAR version
+export CEDAR_VERSION="<CEDAR_VERSION>"
+# CEDAR version modifier
+export CEDAR_VERSION_MODIFIER=""
+
 # CEDAR home
 export CEDAR_HOME=~/Development/git_repos/CEDAR/
 # Keycloak home
