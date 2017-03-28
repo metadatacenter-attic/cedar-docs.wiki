@@ -60,11 +60,6 @@ export CEDAR_SALT_API_KEY="<CEDAR_SALT_API_KEY>"
 # Linked Data base for users
 export CEDAR_LD_USER_BASE="https://metadatacenter.org/users/"
 
-# Selenium server jar
-export CEDAR_SELENIUM_SERVER_JAR="2.53.1-server.jar"
-# Chrome driver
-export CEDAR_CHROME_DRIVER="2.27-x64-chromedriver"
-
 # Display name of the special group "EVERYBODY"
 export CEDAR_EVERYBODY_GROUP="Everybody" 
 
