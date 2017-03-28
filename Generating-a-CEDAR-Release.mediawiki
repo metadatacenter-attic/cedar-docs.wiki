@@ -154,7 +154,7 @@ Release the <tt>cedar-template-editor</tt>:
     # Tag the latest development version
     git checkout develop
     git pull origin develop
-    sed -i '' 's/window.cedarVersion.*=.*\".*\"/window.cedarVersion=\"'${CEDAR_RELEASE_VERSION}'\"/g' app/index.html
+    sed -i '' 's/- CEDAR_VERSION\s*=.*\".*\"/- CEDAR_VERSION=\"'${CEDAR_RELEASE_VERSION}'\"/g' .travis.yml
     git commit -a -m "Updated to next development version"
     git push origin develop
     git tag $CEDAR_RELEASE_TAG
@@ -168,7 +168,7 @@ Release the <tt>cedar-template-editor</tt>:
     
     # Return to develop branch 
     git checkout develop
-    sed -i '' 's/window.cedarVersion.*=.*\".*\"/window.cedarVersion=\"'${CEDAR_NEXT_DEVELOPMENT_VERSION}'\"/g' app/index.html
+    sed -i '' 's/- CEDAR_VERSION\s*=.*\".*\"/- CEDAR_VERSION=\"'${CEDAR_NEXT_DEVELOPMENT_VERSION}'\"/g' .travis.yml
     git commit -a -m "Updated to next development version"
     git push origin develop
 
