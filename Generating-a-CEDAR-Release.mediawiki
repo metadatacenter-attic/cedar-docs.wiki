@@ -23,7 +23,9 @@ First, pull all the latest code for the following CEDAR repos.
    cedar-submission-server
    cedar-worker-server
 
-Empty the local Maven cache.
+Empty the local Maven cache:
+
+  rm -rf ~/.m2/repository/org/metadatacenter
 
 Then build the current snapshot version of the parent and the project repo. The project repo POM will build all CEDAR server components:
 
