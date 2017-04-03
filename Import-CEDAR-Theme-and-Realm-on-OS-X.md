@@ -1,9 +1,8 @@
-
-###Stop Keycloak
+### Stop Keycloak
 
 You can do this by pressing Ctrl-C in its console.
 
-###Import CEDAR Theme
+### Import CEDAR Theme
 
 Set up CEDAR theme:
     
@@ -11,7 +10,7 @@ Set up CEDAR theme:
     goutil
     cp -r keycloak/themes/cedar/* $KEYCLOAK_HOME/themes/cedar/
 
-###Import CEDAR Realm
+### Import CEDAR Realm
 
 Go to the directory where the config data is located:
 
