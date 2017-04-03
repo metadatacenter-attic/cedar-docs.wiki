@@ -1,4 +1,4 @@
-##Copy the event listener under Keycloak##
+## Copy the event listener under Keycloak##
 
 Stop keycloak
 
@@ -7,7 +7,7 @@ Stop keycloak
     cp $CEDAR_HOME/cedar-keycloak-event-listener/target/cedar-keycloak-event-listener-jar-with-dependencies.jar $KEYCLOAK_HOME/providers/.
 
 
-##Add provider info to Keycloak config##
+## Add provider info to Keycloak config##
 
 Modify the file:
     $KEYCLOAK_HOME/standalone/configuration/standalone.xml
@@ -34,7 +34,7 @@ Start keycloak
 
     startkk
 
-##Activate the event listener##
+## Activate the event listener##
 * Log in to Keycloak admin console with the administrator user
 ** https://auth.metadatacenter.orgx
 * Pick the CEDAR domain
