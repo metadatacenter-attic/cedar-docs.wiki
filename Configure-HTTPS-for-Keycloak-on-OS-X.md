@@ -1,10 +1,10 @@
 
-###Make the Keystore accessible to Keycloak
+### Make the Keystore accessible to Keycloak
 
     goconf
     cp keycloak/keystore/keycloak.jks $KEYCLOAK_HOME/standalone/configuration/
 
-###Modify Keycloak configuration
+### Modify Keycloak configuration
 
     cd $KEYCLOAK_HOME/standalone/configuration/
     vi standalone.xml
@@ -27,7 +27,7 @@ Locate the _socket-binding-group_ element and change the HTTPS port in the _sock
 
     <socket-binding name="https" port="${jboss.https.port:8543}"/>
 
-###Verify the configuration
+### Verify the configuration
 
 Stop the server if it is running and restart it as follows:
 
