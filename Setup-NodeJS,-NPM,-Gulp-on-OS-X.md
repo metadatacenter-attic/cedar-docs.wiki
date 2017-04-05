@@ -7,7 +7,7 @@ We are currently using 5.1.0, but the newer version should also work. The list o
 
 https://nodejs.org/en/download/releases/
 
-# Install bower and gulp
+### Install bower and gulp
 
     mkdir -p /usr/local/lib/node_modules
     sudo chown `whoami` /usr/local/lib/node_modules
