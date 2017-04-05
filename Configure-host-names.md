@@ -11,7 +11,9 @@ The application needs several subdomains in order to work properly. If we suppos
 * **template**.metadatacenter.org
 * **terminology**.metadatacenter.org
 * **user**.metadatacenter.org
+* **submission**.metadatacenter.org
 * **valuerecommender**.metadatacenter.org
+* **worker**.metadatacenter.org
 
 
 For developer machines we will use the domain _metadatacenter.**orgx**_ in order to be different from the live site.
