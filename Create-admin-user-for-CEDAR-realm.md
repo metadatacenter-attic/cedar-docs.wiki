@@ -1,4 +1,4 @@
-###Introduction###
+### Introduction
 
 CEDAR stores provenance information for all resources that it manages. There are some resources, that should be already present in an "empty" system. These include:
 
@@ -7,7 +7,7 @@ CEDAR stores provenance information for all resources that it manages. There are
 
 We want theses resources to have provenance information, but we don't want to tie them to real users. The realm-level admin user will own these "bootstrap" resources.
 
-###Create admin user for CEDAR realm###
+### Create admin user for CEDAR realm
 We created a global Keycloak admin user at one of the previous steps.
 
 We will need a CEDAR realm admin user for administrative purposes. In order to create this, follow the below steps:
@@ -33,7 +33,7 @@ Start Keycloak if it is not running:
     * Set the temporary to "Off"
 * Save the information
 
-###Set up roles for CEDAR admin user###
+### Set up roles for CEDAR admin user
 We will need to add the ```view-users```, ```view-profile``` and ```manage-account``` role to the ```cedar-admin``` user to allow the access of profiles.
 
 * Select CEDAR realm from the left menu
@@ -48,7 +48,7 @@ We will need to add the ```view-users```, ```view-profile``` and ```manage-accou
 
 
 
-###Update .bash_profile with domain admin user UUID###
+### Update .bash_profile with domain admin user UUID
 
 Take the value of ```ID``` field. This will be the "Keycloak Cedar realm admin user internal ID" that you will need to put into your ```.bash_profile``` file:
 
@@ -62,7 +62,7 @@ with the ID of the admin user. The line should look something like this:
 
     export CEDAR_ADMIN_USER_UUID="ab2a9696-291f-4705-b5e6-6c262266c506"
 
-###Update .bash_profile with domain admin user password###
+### Update .bash_profile with domain admin user password
 
 Also enter the cedar-admin user passsword into the ```.bash_profile``` file. Replace 
 
