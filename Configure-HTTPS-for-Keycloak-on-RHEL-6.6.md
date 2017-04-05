@@ -1,10 +1,10 @@
-###Make the Keystore accessible for Keycloak
+### Make the Keystore accessible for Keycloak
 
     gocedar
     cd CEDAR_CA
     cp keycloak.jks $KEYCLOAK_HOME/standalone/configuration/
 
-###Modify Keycloak configuration
+### Modify Keycloak configuration
 
     cd $KEYCLOAK_HOME/standalone/configuration/
     vi standalone.xml
@@ -29,7 +29,7 @@ Locate the _&lt;socket-binding-group_ element. You probably will need to modify 
 
     <socket-binding name="https" port="${jboss.https.port:8543}"/>
 
-###Verify the configuration
+### Verify the configuration
 
 Stop the server if it is running and restart it as follows:
 
