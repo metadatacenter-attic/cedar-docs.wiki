@@ -34,6 +34,7 @@ If things are not happening as they should, please always check if all the confi
    1. [[Introduction|Create home directory for the project]]
    1. [[Create home directory for the project on OS X|Create home directory for the project on OS X]]
    1. [[Create home directory for the project on RHEL 6.6|Create home directory for the project on RHEL 6.6]]
+   1. [[Create log directory|Create log directory]]
 1. Get the code
    1. [[List of Repositories|List of Repositories]]
    1. [[Clone the projects from Github on OS X|Clone the projects from Github on OS X]] 
