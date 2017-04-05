@@ -1,4 +1,4 @@
-###Downloading the components using Subversion
+### Downloading the components using Subversion
 
 We chose this solution, because this way it is impossible to push changes that were made on a dev/prod environment back to GitHub. But of course, if you prefer, you can clone the repos using git.
 
