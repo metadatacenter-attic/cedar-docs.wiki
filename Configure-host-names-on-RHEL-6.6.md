@@ -19,7 +19,9 @@ For the CEDAR public test site this looks like the following:
     71.67.213.120   template.metadatacenter.net
     71.67.213.120   terminology.metadatacenter.net
     71.67.213.120   user.metadatacenter.net
+    71.67.213.120   submission.metadatacenter.net
     71.67.213.120   valuerecommender.metadatacenter.net
+    71.67.213.120   worker.metadatacenter.net
 
 For the ```staging.metadatacenter.net``` site it looks like this:
 
@@ -34,6 +36,8 @@ For the ```staging.metadatacenter.net``` site it looks like this:
     171.67.213.112   template.staging.metadatacenter.net
     171.67.213.112   terminology.staging.metadatacenter.net
     171.67.213.112   user.staging.metadatacenter.net
+    171.67.213.112   submission.staging.metadatacenter.net
     171.67.213.112   valuerecommender.staging.metadatacenter.net
+    171.67.213.112   worker.staging.metadatacenter.net
 
 _Note:_ The application will be available just from those machines where the hosts file is modified!
