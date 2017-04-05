@@ -1,4 +1,4 @@
-###Start Keycloak in standalone mode
+### Start Keycloak in standalone mode
 
     startkk
 
@@ -21,7 +21,7 @@ To determine if this is the case, look for a line like the following in Nginx's 
 
 Then stop and restart Nginx before restarting Keycloak.
 
-###Verify that Keycloak is listening
+### Verify that Keycloak is listening
 
 The console output from Keycloak will contain a  line like the following:
 
