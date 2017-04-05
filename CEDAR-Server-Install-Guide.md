@@ -108,8 +108,6 @@ If things are not happening as they should, please always check if all the confi
    1. [[Setup NodeJS, NPM, Gulp on RHEL 6.6|Setup NodeJS, NPM, Gulp on RHEL 6.6]]
 1. Launch the third-party back end components
    1. [[Launch the third-party back end components|Launch the third-party back end components]]
-1. Configure Maven global settings
-   1. [[Configure Maven global settings|Configure Maven global settings]]
 1. Build an launch the back end
    1. [[Build the code|Build the code]]
    1. [[Add Keycloak event listener|Add Keycloak event listener]]
