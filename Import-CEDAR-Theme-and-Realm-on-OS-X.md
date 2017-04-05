@@ -22,7 +22,7 @@ Import the Keycloak realm:
     $KEYCLOAK_HOME/bin/standalone.sh -Dkeycloak.migration.action=import \
     -Dkeycloak.migration.provider=singleFile \
     -Dkeycloak.migration.file=keycloak-realm.CEDAR.metadatacenter.orgx.json \
-    -Dkeycloak.migration.strategy=OVERWRITE_EXISTING
+    -Dkeycloak.migration.strategy=IGNORE_EXISTING
 
 Stop the Keycloak server (by pressing Ctrl-C in its console).
 
