@@ -1,4 +1,4 @@
-###Access Keycloak admin console
+### Access Keycloak admin console
 
 Keycloak has a configuration information that needs to be accessible by any service that communicates with Keycloak. We download this information and put it in a file called ```keycloak.json``` in the base CEDAR directory.
 
@@ -9,7 +9,7 @@ Access the Keycloak adminintration console on the ```auth``` sub-domain, e.g.,
 
 and log in as ```administrator```.
 
-###Perform Host-specific Configuration
+### Perform Host-specific Configuration
 
 First, select the ```CEDAR``` realm and go to ```Realm Settings``` (via menu on left).
 
@@ -32,7 +32,7 @@ Similarly, set ```Web Origins``` to ```cedar.<HOSTNAME>``` for HTTP and HTTPS, e
 
 The click on ```Save```.
 
-###Export keycloak.json
+### Export keycloak.json
 
 Within the ```Clients``` area then select the ```Installation``` tab and select ```Keycloak OIDC keycloak.json``` from the dropdown.
 
