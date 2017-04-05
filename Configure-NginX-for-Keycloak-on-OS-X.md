@@ -2,31 +2,56 @@ Backup the existing Nginx configuration:
 
     cp $NGINX_HOME/nginx.conf $NGINX_HOME/nginx.conf.backup
 
-Edit the configuration file:
+Edit the existing configuration file, and replace all the content with the following:
+````
+worker_processes  1;
 
-    sudo vi $NGINX_HOME/nginx.conf
+events {
+    worker_connections  1024;
+}
 
-Add the content below before the existing _server_ block:
+http {
+    include       mime.types;
+    default_type  application/octet-stream;
 
-    proxy_http_version 1.1; # this is essential for chunked responses to work
-    proxy_buffering    off;
-    proxy_set_header   X-Real-IP $remote_addr;
-    proxy_set_header   X-Scheme $scheme;
-    proxy_set_header   X-Forwarded-For $proxy_add_x_forwarded_for;
-    proxy_set_header   Host $http_host;
+    sendfile        on;
 
-    upstream cedar-backend-auth-http {
-      server 127.0.0.1:8080;
-    }
+    keepalive_timeout  65;
+    
+    include cedar/*.inc.conf;
+}
+````
 
-    server {
-      listen              80;
-      server_name         auth.metadatacenter.orgx;
-      location / {
-          proxy_pass http://cedar-backend-auth-http;
-      }
-    }
+Create a subfolder for cedar specific configs:
 
+    mkdir $NGINX_HOME/cedar
+    mkdir $NGINX_HOME/cedar/ssl
+
+Create a new CEDAR specific configuration file:
+
+    sudo vi $NGINX_HOME/cedar/cedar-main.inc.conf
+
+Add the below content to the file:
+````
+proxy_http_version 1.1; # this is essential for chunked responses to work
+proxy_buffering    off;
+proxy_set_header   X-Real-IP $remote_addr;
+proxy_set_header   X-Scheme $scheme;
+proxy_set_header   X-Forwarded-For $proxy_add_x_forwarded_for;
+proxy_set_header   Host $http_host;
+
+upstream cedar-backend-auth-http {
+  server 127.0.0.1:8080;
+}
+
+server {
+  listen              80;
+  server_name         auth.metadatacenter.orgx;
+  location / {
+      proxy_pass http://cedar-backend-auth-http;
+  }
+}
+````
 If Nginx is running, stop it:
 
     sudo nginx -s stop 
