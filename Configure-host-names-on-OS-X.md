@@ -1,4 +1,4 @@
-###Modify local hosts file
+### Modify local hosts file
 
     sudo vi /etc/hosts
 
@@ -15,4 +15,6 @@ Paste the following lines to the end of this file:
     127.0.0.1   template.metadatacenter.orgx
     127.0.0.1   terminology.metadatacenter.orgx
     127.0.0.1   user.metadatacenter.orgx
+    127.0.0.1   submission.metadatacenter.orgx
     127.0.0.1   valuerecommender.metadatacenter.orgx
+    127.0.0.1   worker.metadatacenter.orgx
