@@ -1,8 +1,12 @@
-Backup the existing Nginx configuration:
+**Backup the existing Nginx configuration**
 
     cp $NGINX_HOME/nginx.conf $NGINX_HOME/nginx.conf.backup
 
-Edit the existing configuration file, and replace all the content with the following:
+**Edit the existing configuration file**
+
+    cp $NGINX_HOME/nginx.conf
+
+Replace all the content with the following:
 ````
 worker_processes  1;
 
@@ -22,12 +26,12 @@ http {
 }
 ````
 
-Create a subfolder for cedar specific configs:
+**Create a subfolder for cedar specific configs**
 
     mkdir $NGINX_HOME/cedar
     mkdir $NGINX_HOME/cedar/ssl
 
-Create a new CEDAR specific configuration file:
+**Create a new CEDAR specific configuration file**
 
     sudo vi $NGINX_HOME/cedar/cedar-main.inc.conf
 
