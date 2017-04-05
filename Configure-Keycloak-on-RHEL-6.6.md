@@ -5,7 +5,7 @@ e.g.,
     http://auth.metadatacenter.net/
     http://auth.staging.metadatacenter.net/
 
-###Set up an administrative user
+### Set up an administrative user
 
 The above link will redirect to the initial administrative user creation page.
 
@@ -13,7 +13,7 @@ e.g., ```http://auth.metadatacenter.net/auth/```
 
 Please fill in the form with an user name called ```administrator```. The CEDAR password stash will have a password under the name ```Keycloak Administrator``` for the host.
 
-###Log in to the administrative console
+### Log in to the administrative console
 After this, log in to the "Administration console" using the link on the page.
 
 e.g., ```http://auth.metadatacenter.net/auth/admin/```
