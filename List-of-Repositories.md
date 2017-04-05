@@ -1,4 +1,4 @@
-###List of Repositories
+### List of Repositories
 The following repos form the server code.
 
 * https://github.com/metadatacenter/cedar-admin-tool.git
