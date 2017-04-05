@@ -1,4 +1,4 @@
-### Download the latest stable version
+### Download the stable version
 The steps are:
 * Download the 3.0.0.Final release from the Keycloak download page http://www.keycloak.org/downloads.html
 * Extract the archive directory
