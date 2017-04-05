@@ -1,4 +1,4 @@
-###Install Node and NPM
+### Install Node and NPM
 Download NodeJS binary and install it:
 
     cd /usr/local
@@ -9,12 +9,12 @@ Download NodeJS binary and install it:
     ln –s /usr/local/node/bin/node
     ln –s /usr/local/node/bin/npm
 
-###Fix NPM permissions
+### Fix NPM permissions
 Use one of the methods described in the documentation (we are using the global prefix change method):
 
 https://docs.npmjs.com/getting-started/fixing-npm-permissions
 
-###Change global NPM prefix
+### Change global NPM prefix
 
     /usr/local/bin/npm config get prefix
     mkdir ~/.npm-global
@@ -33,6 +33,6 @@ Load the changes into the current session:
 
     source ~/.bash_profile
 
-###Install Gulp
+### Install Gulp
 
     npm install --global gulp
