@@ -8,7 +8,7 @@ Add this content:
 ````
 geo $isInternalNetwork {
     default 0;
-    172.27.0.1/16 0;
+    172.27.0.0/16 0;
 }
 
 geo $isMaintenance {
