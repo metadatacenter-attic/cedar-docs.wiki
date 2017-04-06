@@ -1,10 +1,42 @@
 ### Modify the config file
 
-Edit the Nginx configuration file. It is located here:
+## Edit the Nginx GEO config file
+
+    sudo vi $NGINX_HOME/cedar/cedar-geo.inc.conf
+
+Add this content:
+````
+geo $isInternalNetwork {
+    default 0;
+    172.27.0.1/16 0;
+}
+
+geo $isMaintenance {
+    default 0;
+}
+````
+
+## Edit the Nginx SSL config file
+
+    sudo vi $NGINX_HOME/cedar/cedar-ssl.inc.conf
+
+Add this content:
+````
+ssl_certificate     /usr/local/etc/nginx/cedar/ssl/cedar.metadatacenter.orgx.crt;
+ssl_certificate_key /usr/local/etc/nginx/cedar/ssl/cedar.metadatacenter.orgx.key;
+````
+
+## Edit the Nginx configuration file
 
     sudo vi $NGINX_HOME/cedar/cedar-main.inc.conf
 
-Add the content inside the HTTP block:
+**Important**: Please replace ````<CEDAR_HOME>```` with your ````CEDAR_HOME```` value in the below content. Nginx does not support environment variables in its config file!
+
+**Remark**: You can generate this config file content by running:
+
+    cedarat nginx-config-generate
+
+Replace the content with the below. 
 
 ````
 error_log		<CEDAR_HOME>log/nginx/nginx-error.log;
