@@ -18,7 +18,7 @@ geo $isMaintenance {
 
 ## Edit the Nginx SSL config file
 
-    sudo vi $NGINX_HOME/cedar/cedar-ssl.inc.conf
+    sudo vi $NGINX_HOME/cedar/cedar-ssl.conf
 
 Add this content:
 ````
