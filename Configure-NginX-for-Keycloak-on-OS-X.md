@@ -4,7 +4,7 @@
 
 **Edit the existing configuration file**
 
-    cp $NGINX_HOME/nginx.conf
+    vi $NGINX_HOME/nginx.conf
 
 Replace all the content with the following:
 ````
