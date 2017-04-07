@@ -32,7 +32,7 @@ If things are not happening as they should, please always check if all the confi
 
 1. Create a service user
    1. [[Introduction|Create a service user]]
-   1. [[Create a service user on OS X|Create a service user on OS X]]
+   1. [[Service user on OS X|Service user on OS X]]
    1. [[Create a service user on RHEL 6.6|Create a service user on RHEL 6.6]]
 1. Create a home directory for the project
    1. [[Introduction|Create home directory for the project]]
