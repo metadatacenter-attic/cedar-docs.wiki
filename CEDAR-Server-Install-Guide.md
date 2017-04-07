@@ -39,6 +39,7 @@ If things are not happening as they should, please always check if all the confi
    1. [[Create home directory for the project on OS X|Create home directory for the project on OS X]]
    1. [[Create home directory for the project on RHEL 6.6|Create home directory for the project on RHEL 6.6]]
 1. Configure environment variables and aliases
+   1. [[Introduction|Configure environment variables]]
    1. [[Configure environment variables on OS X|Configure environment variables on OS X]]
    1. [[Configure environment variables on RHEL 6.6|Configure environment variables on RHEL 6.6]]
    1. [[Environment variable values|Environment variable values]]
