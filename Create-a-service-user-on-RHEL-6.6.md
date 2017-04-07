@@ -9,7 +9,7 @@ This guide assumes that the user will be called ````cedar````. Although the user
 
 ### Switching users
 
-Under some circumstances would be impractical or even possible to log in to the server with this new user.
+Under some circumstances could be impractical or even impossible to log in to the server with this new user.
 In these cases log in to the server with your own user, and switch to ````cedar```` 
 
     sudo su - cedar
