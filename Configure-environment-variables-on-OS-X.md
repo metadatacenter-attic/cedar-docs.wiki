@@ -17,10 +17,11 @@ export KEYCLOAK_HOME=$CEDAR_HOME/keycloak/
 # NginX home
 export NGINX_HOME=/usr/local/etc/nginx/
 
-# CEDAR gulp profile
-export CEDAR_PROFILE=local
-
-# CEDAR hostname
+#CEDAR Frontend behavior develop|server
+export CEDAR_FRONTEND_BEHAVIOR="develop"
+#CEDAR frontend test target name
+export CEDAR_FRONTEND_TARGET="local"
+#CEDAR hostname for backend services
 export CEDAR_HOST=metadatacenter.orgx
 
 # CEDAR BioPortal API Key
@@ -61,17 +62,36 @@ export CEDAR_LD_USER_BASE="https://metadatacenter.org/users/"
 # Display name of the special group "EVERYBODY"
 export CEDAR_EVERYBODY_GROUP_NAME="Everybody" 
 
-# Test user 1 data
-export CEDAR_TEST_USER1_EMAIL="<CEDAR_TEST_USER1_EMAIL>"
-export CEDAR_TEST_USER1_PASSWORD="<CEDAR_TEST_USER1_PASSWORD>"
-export CEDAR_TEST_USER1_NAME="Test User 1"
-export CEDAR_TEST_USER1_ID="<CEDAR_TEST_USER1_ID>"
+#CEDAR hostname for frontend connections for local environment
+export CEDAR_FRONTEND_local_HOST=metadatacenter.orgx
 
-# Test user 2 data
-export CEDAR_TEST_USER2_EMAIL="<CEDAR_TEST_USER2_EMAIL>"
-export CEDAR_TEST_USER2_PASSWORD="<CEDAR_TEST_USER2_PASSWORD>"
-export CEDAR_TEST_USER2_NAME="Test User 2"
-export CEDAR_TEST_USER2_ID="<CEDAR_TEST_USER2_ID>"
+#Frontend Test User 1 data for local environment
+export CEDAR_FRONTEND_local_USER1_LOGIN="test1@test.com"
+export CEDAR_FRONTEND_local_USER1_PASSWORD="test1"
+export CEDAR_FRONTEND_local_USER1_NAME="Test User 1"
+
+#Frontend Test User 2 data for local environment
+export CEDAR_FRONTEND_local_USER2_LOGIN="test2@test.com"
+export CEDAR_FRONTEND_local_USER2_PASSWORD="test2"
+export CEDAR_FRONTEND_local_USER2_NAME="Test User 2"
+
+#CEDAR hostname for frontend connections against staging
+export CEDAR_FRONTEND_staging_HOST=staging.metadatacenter.net
+
+#Frontend Test User 1 data against staging
+export CEDAR_FRONTEND_staging_USER1_LOGIN="test1@test.com"
+export CEDAR_FRONTEND_staging_USER1_PASSWORD="*****"
+export CEDAR_FRONTEND_staging_USER1_NAME="Test User 1"
+
+#Frontend Test User 2 data against staging
+export CEDAR_FRONTEND_staging_USER2_LOGIN="test2@test.com"
+export CEDAR_FRONTEND_staging_USER2_PASSWORD="*****"
+export CEDAR_FRONTEND_staging_USER2_NAME="Test User 2"
+
+#Backend TestUser 1 data
+export CEDAR_TEST_USER1_ID="https://metadatacenter.org/users/*****"
+#Backend TestUser 2 data
+export CEDAR_TEST_USER2_ID="https://metadatacenter.org/users/*****"
 
 #Include CEDAR aliases
 source $CEDAR_HOME/cedar-util/bin/profile_include.sh
