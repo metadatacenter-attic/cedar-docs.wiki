@@ -43,10 +43,11 @@ This query will return all templates, elements, fields, instances or folders tha
         -X GET "https://resource.metadatacenter.net/search?q=<searchQuery>&resource_types=<resourceTypes>"
 	```
 
-	Retrieve all templates and elements:
+- Retrieve all templates and elements:
+
 	```
 	curl -H "Content-Type: application/json" -H "Authorization: apiKey <yourApiKey>" \
--X GET "https://resource.metadatacenter.net/search?q=*&resource_types=template,element"
+        -X GET "https://resource.metadatacenter.net/search?q=*&resource_types=template,element"
 	```
 
 - To find all instances of a particular template use the `template_id` field to identify the template:
