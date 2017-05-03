@@ -77,7 +77,7 @@ This query will return all templates, elements, fields, instances or folders tha
 
 - Retrieve the content of the template with the ID `https://repo.metadatacenter.net/templates/c1199f96-dbd3-4476-8141-1f1fb13e1bca`:
 
-	```
+```
 	curl -H "Content-Type: application/json" -H "Authorization: apiKey <yourApiKey>" \
         -X GET --header 'Accept: application/json' 
         'https://resource.metadatacenter.net/templates/https%3A%2F%2Frepo.metadatacenter.net%2Ftemplates%2Fc1199f96-dbd3-4476-8141-1f1fb13e1bca'
