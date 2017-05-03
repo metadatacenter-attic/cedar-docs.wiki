@@ -69,7 +69,9 @@ This query will return all templates, elements, fields, instances or folders tha
 	curl -H "Content-Type: application/json" -H "Authorization: apiKey <yourApiKey>" \
         -X GET --header "Accept: application/json" "https://resource.metadatacenter.net/<resourceType>/<resourceId>"
 	```
+
 	with:
+
     - \<resourceType> = {templates|template_elements|template_instances}
     - \<resourceId> is the resource identifier (@id field). Note that **the resource identifier must be URL encoded** (e.g., https%3A%2F%2Frepo.metadatacenter.net%2Ftemplate-instances%2F30e39969-1995-47c9-bb74-a086dddced8e). 
 
@@ -85,8 +87,9 @@ This query will return all templates, elements, fields, instances or folders tha
 
 	```
 	curl -H "Content-Type: application/json" -H "Authorization: apiKey <yourApiKey>" \
--X POST --data-binary @resource.json https://resource.metadatacenter.net/<resourceType>?folder_id=<folderId>
+        -X POST --data-binary @resource.json https://resource.metadatacenter.net/<resourceType>?folder_id=<folderId>
 	```
+
 	with:
     - \<resource.json> = JSON file with the resource (i.e., template, element, or instance) that will be created.
     - \<resourceType> = {templates|template-elements|template-instances}.
