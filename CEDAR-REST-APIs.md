@@ -31,7 +31,7 @@ Here are some example `curl` commands you can try to retrieve templates and inst
 
 	```
 	curl -H "Content-Type: application/json" -H "Authorization: apiKey <yourApiKey>" \
--X GET "https://resource.metadatacenter.net/search?q=<searchQuery>"
+        -X GET "https://resource.metadatacenter.net/search?q=<searchQuery>"
 	```
 
 This query will return all templates, elements, fields, instances or folders that match the query.
@@ -40,7 +40,7 @@ This query will return all templates, elements, fields, instances or folders tha
 
 	```
 	curl -H "Content-Type: application/json" -H "Authorization: apiKey <yourApiKey>" \
--X GET "https://resource.metadatacenter.net/search?q=<searchQuery>&resource_types=<resourceTypes>"
+        -X GET "https://resource.metadatacenter.net/search?q=<searchQuery>&resource_types=<resourceTypes>"
 	```
 
 	Retrieve all templates and elements:
@@ -53,7 +53,7 @@ This query will return all templates, elements, fields, instances or folders tha
 
 	```
 	curl -H "Content-Type: application/json" -H "Authorization: apiKey <yourApiKey>" \
--X GET "https://resource.metadatacenter.net/search?template_id=<templateId>"
+        -X GET "https://resource.metadatacenter.net/search?template_id=<templateId>"
 	```
     
 	Find all instances of the template with the ID `https://repo.metadatacenter.net/templates/c1199f96-dbd3-4476-8141-1f1fb13e1bca`:
