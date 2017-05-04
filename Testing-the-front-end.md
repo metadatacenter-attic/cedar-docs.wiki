@@ -21,7 +21,7 @@ To have karma watch for changes:
 
 e2e tests use Protractor.  To run them, make sure you are on node version 6. Then install dependencies:
 
-    $ nvm node 6    (if you need to update it)
+    $ npm node 6    (if you need to update it)
 
     $ npm install
 
