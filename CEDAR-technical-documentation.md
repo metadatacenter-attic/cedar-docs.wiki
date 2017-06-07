@@ -39,7 +39,9 @@ General-purpose links to the tools that we use for developing our system.
 * [Neo4j](https://neo4j.com/)
 * [MySQL](https://www.mysql.com/)
 * [Redis](https://redis.io/)
-#### Indentity and Access Management
+#### Search Engine
+* [Elasticsearch](https://www.elastic.co/products/elasticsearch)
+#### Identity and Access Management
 * [Keycloak](http://www.keycloak.org/)
 #### Other tools
 * [OmniGraffle](https://www.omnigroup.com/omnigraffle)
