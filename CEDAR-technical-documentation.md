@@ -29,7 +29,7 @@ General-purpose links to the tools that we use for developing our system.
 * [IntelliJ](https://www.jetbrains.com/idea/)
 #### Programming Languages & Development Frameworks
 ##### Front-End
-* [Javascript](https://en.wikipedia.org/wiki/JavaScript)
+* [Javascript](https://en.wikipedia.org/wiki/JavaScript), [HTML](https://en.wikipedia.org/wiki/HTML), [CSS](https://en.wikipedia.org/wiki/Cascading_Style_Sheets)
 * [AngularJS](https://angularjs.org/)
 ##### Back-End
 * [Java](https://www.java.com/)
