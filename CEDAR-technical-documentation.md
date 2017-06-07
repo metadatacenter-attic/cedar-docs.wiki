@@ -14,17 +14,6 @@
 
 General-purpose links to the tools that we use for developing our system.
 
-### Software Stack
-#### IDEs
-* [IntelliJ](https://www.jetbrains.com/idea/)
-#### Programming Languages
-##### Front-End
-* Javascript
-##### Back-End
-* Java
-#### Other tools
-* [OmniGraffle](https://www.omnigroup.com/omnigraffle)
-
 ### Team collaboration tools
 
 (Links are to our the general site. See the Team page for links to our accounts.)
@@ -34,6 +23,28 @@ General-purpose links to the tools that we use for developing our system.
 * [Google Drive](https://drive.google.com/) Used for document authoring; completed documents are transferred to Box, public documents are made visible to all via Google Drive.
 * [Slack](https://slack.com/). Used for development discussions
 * [Basecamp](https://basecamp.com/). Used for communication with external collaborators.
+
+### Development Stack
+#### IDEs
+* [IntelliJ](https://www.jetbrains.com/idea/)
+#### Programming Languages
+##### Front-End
+* Javascript
+##### Back-End
+* Java
+#### Development frameworks
+##### Front-End
+* Angular
+* Protractor, Karma
+##### Back-End
+* Dropwizard
+#### Databases and NoSQL Datastores
+* MongoDB
+* Neo4j
+* MySQL
+* Redis
+#### Other tools
+* [OmniGraffle](https://www.omnigroup.com/omnigraffle)
 
 ## Git: Documentation, Code, Models, Issues
 
