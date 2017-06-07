@@ -39,7 +39,7 @@ General-purpose links to the tools that we use for developing our system.
 * [Neo4j](https://neo4j.com/)
 * [MySQL](https://www.mysql.com/)
 * [Redis](https://redis.io/)
-#### Others
+#### Other Software
 * [Elasticsearch](https://www.elastic.co/products/elasticsearch) (Search Engine)
 * [Nginx](https://www.nginx.com/) (HTTP Server)
 * [Keycloak](http://www.keycloak.org/) (Identity and Access Management)
