@@ -14,9 +14,15 @@
 
 General-purpose links to the tools that we use for developing our system.
 
-### Development Software
-
+### Software Stack
+#### IDEs
 * [IntelliJ](https://www.jetbrains.com/idea/)
+#### Programming Languages
+##### Front-End
+* Javascript
+##### Back-End
+* Java
+#### Other tools
 * [OmniGraffle](https://www.omnigroup.com/omnigraffle)
 
 ### Team collaboration tools
