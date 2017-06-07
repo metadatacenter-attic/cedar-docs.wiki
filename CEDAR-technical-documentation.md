@@ -27,22 +27,20 @@ General-purpose links to the tools that we use for developing our system.
 ### Development Stack
 #### IDEs
 * [IntelliJ](https://www.jetbrains.com/idea/)
-#### Programming Languages
+#### Programming Languages & Development Frameworks
 ##### Front-End
-* Javascript
+* [Javascript](https://en.wikipedia.org/wiki/JavaScript)
+* [AngularJS](https://angularjs.org/)
 ##### Back-End
-* Java
-#### Development frameworks
-##### Front-End
-* Angular
-* Protractor, Karma
-##### Back-End
-* Dropwizard
+* [Java](https://www.java.com/)
+* [Dropwizard](http://www.dropwizard.io/)
 #### Databases and NoSQL Datastores
-* MongoDB
-* Neo4j
-* MySQL
-* Redis
+* [MongoDB](https://www.mongodb.com/)
+* [Neo4j](https://neo4j.com/)
+* [MySQL](https://www.mysql.com/)
+* [Redis](https://redis.io/)
+#### Indentity and Access Management
+* [Keycloak](http://www.keycloak.org/)
 #### Other tools
 * [OmniGraffle](https://www.omnigroup.com/omnigraffle)
 
