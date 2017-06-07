@@ -39,14 +39,12 @@ General-purpose links to the tools that we use for developing our system.
 * [Neo4j](https://neo4j.com/)
 * [MySQL](https://www.mysql.com/)
 * [Redis](https://redis.io/)
-#### Search Engine
-* [Elasticsearch](https://www.elastic.co/products/elasticsearch)
-#### HTTP Server
-* [Nginx](https://www.nginx.com/)
-#### Identity and Access Management
-* [Keycloak](http://www.keycloak.org/)
-#### Other tools
-* [OmniGraffle](https://www.omnigroup.com/omnigraffle)
+#### Others
+* [Elasticsearch](https://www.elastic.co/products/elasticsearch) (Search Engine)
+* [Nginx](https://www.nginx.com/) (HTTP Server)
+* [Keycloak](http://www.keycloak.org/) (Identity and Access Management)
+* [OmniGraffle](https://www.omnigroup.com/omnigraffle) (Diagrams and Graphics)
+* [StarUML](http://staruml.io/) (UML Diagrams)
 
 ## Git: Documentation, Code, Models, Issues
 
