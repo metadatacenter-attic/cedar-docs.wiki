@@ -163,6 +163,20 @@ In the case of the example above, the relevant raw data are:
       }
     }
 
+CEDAR has a REST call that produces JSON with all JSON-LD annotations removed. This call is documented [here](https://resource.metadatacenter.net/api/#!/Template32Instances/get_template_instances_template_instance_id). Basically, the <tt>format</tt> parameter can be set to <tt>json</tt> and the instance returned by CEDAR is stripped of all JSON-LD annotations. The process also flattens all literal values stored in <tt>@id</tt> and <tt>@value</tt> fields by removing the enclosing JSON object value and assigning the literal value directly to the relevant property.
+
+With this final level of flattening the above example would look as follows:
+
+
+    {
+      "studyTitle": "Immune biomarkers study",
+      "pi": { 
+        "fullName": "Dr. P.I",
+        "address": "Stanford, CA 94305, USA",
+        "age": 32 
+      }
+    }
+
 ### Representing Template Instances as RDF
 
 Note that this JSON-LD representation can be automatically converted to an RDF representation. 
