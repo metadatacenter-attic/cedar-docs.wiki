@@ -153,12 +153,12 @@ Then release the <tt>cedar-project</tt> project:
 
 Release the <tt>cedar-template-editor</tt>:
 
-    
     # Tag the latest development version
     git checkout develop
     git pull origin develop
     sed -i '' 's/- CEDAR_VERSION\s*=.*\".*\"/- CEDAR_VERSION=\"'${CEDAR_RELEASE_VERSION}'\"/g' .travis.yml
-    git commit -a -m "Updated to next development version"
+    jq '.version="'${CEDAR_RELEASE_VERSION}'"' package.json
+    git commit -a -m "Set release version for .travis.yml and package.json"
     git push origin develop
     git tag $CEDAR_RELEASE_TAG
     git push origin $CEDAR_RELEASE_TAG
@@ -168,12 +168,15 @@ Release the <tt>cedar-template-editor</tt>:
     git pull origin master
     git merge -X theirs --no-ff -m "Release $CEDAR_RELEASE_VERSION" $CEDAR_RELEASE_TAG
     git push origin master
+    npm publish # Publish the new release version to Nexus server
     
     # Return to develop branch 
     git checkout develop
     sed -i '' 's/- CEDAR_VERSION\s*=.*\".*\"/- CEDAR_VERSION=\"'${CEDAR_NEXT_DEVELOPMENT_VERSION}'\"/g' .travis.yml
+    jq '.version="'${CEDAR_NEXT_DEVELOPMENT_VERSION}'"' package.json
     git commit -a -m "Updated to next development version"
     git push origin develop
+    npm publish # Publish the new development version to Nexus server
 
 Release <tt>cedar-docs</tt> and <tt>cedar-swagger-ui</tt> projects:
 
