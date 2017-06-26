@@ -1,4 +1,4 @@
-These steps assume that Maven has been [https://github.com/metadatacenter/cedar-docs/wiki/Configuring-Maven-to-use-the-CEDAR-Nexus-Server configured to use the CEDAR Nexus-Server].
+These steps assume that Maven has been [https://github.com/metadatacenter/cedar-docs/wiki/Configuring-Maven-to-use-the-CEDAR-Nexus-Server configured to use the CEDAR Nexus server] and that NPM has been [https://github.com/metadatacenter/cedar-docs/wiki/Configuring-NPM-to-use-the-CEDAR-Nexus-Server configured to use the CEDAR Nexus server].
 
 First, pull all the latest code for the following CEDAR repos.
 
