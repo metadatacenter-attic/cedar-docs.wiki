@@ -1,3 +1,7 @@
+Nexus can be configured to act as a NPM repo and a proxy. 
+
+Follow the instructions [here](https://books.sonatype.com/nexus-book/reference/npm-proxying-registries.html) to create an NPM proxy called ```npmjs```, a private CEDAR NPM repo called ```npm-cedar``` and a CEDAR group called ```npm-cedar-all```.
+
 ```
 ; .npmrc configured to use BMIR's Nexus server
 ;
