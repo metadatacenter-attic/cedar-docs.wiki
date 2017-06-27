@@ -1,6 +1,12 @@
-Nexus can be configured to act as a NPM repo and a proxy. 
+CEDAR artifacts are hosted on [BMIR's Nexus server](https://nexus.bmir.stanford.edu/).
+
+A user called <tt>cedar</tt> that has administrative access on this server. The password is in the CEDAR password stash.
+
+Nexus can be configured to act as a NPM repo and an NPM proxy. 
 
 Follow the instructions [here](https://books.sonatype.com/nexus-book/reference/npm-proxying-registries.html) to create an NPM proxy called ```npmjs```, a private CEDAR NPM repo called ```npm-cedar``` and a CEDAR group called ```npm-cedar-all```.
+
+After generating these create an ```.npmrc``` file with the following content and place it in your home directory.
 
 ```
 ; .npmrc configured to use BMIR's Nexus server
@@ -21,12 +27,6 @@ always-auth = true
 ; We don't want to put certificates in .npmrc
 strict-ssl = false
 
-; To publish a Javascript artifact to the npm-cedar repo put the following in the project root:
-;
-; "publishConfig" : {
-;   "registry" : "https://nexus.bmir.stanford.edu/content/repositories/npm-cedar/"
-; }
-
 ; An email is required to publish npm packages
 email=metadatacenter@gmail.com
 
@@ -34,4 +34,12 @@ email=metadatacenter@gmail.com
 init.author.name = CEDAR
 init.author.email = metadatacenter@gmail.com
 init.author.url = https://metadatacenter.org/
+```
+
+To publish a Javascript artifact to the npm-cedar repo put the following in the root of the Javascript project:
+
+```
+"publishConfig" : {
+   "registry" : "https://nexus.bmir.stanford.edu/content/repositories/npm-cedar/"
+}
 ```
