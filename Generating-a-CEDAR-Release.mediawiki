@@ -157,7 +157,7 @@ Release the <tt>cedar-template-editor</tt>:
     git checkout develop
     git pull origin develop
     sed -i '' 's/- CEDAR_VERSION\s*=.*\".*\"/- CEDAR_VERSION=\"'${CEDAR_RELEASE_VERSION}'\"/g' .travis.yml
-    jq '.version="'${CEDAR_RELEASE_VERSION}'"' package.json
+    jq '.version="'${CEDAR_RELEASE_VERSION}'"' package.json > json.package && mv json.package package.json
     git commit -a -m "Set release version for .travis.yml and package.json"
     git push origin develop
     git tag $CEDAR_RELEASE_TAG
@@ -173,7 +173,7 @@ Release the <tt>cedar-template-editor</tt>:
     # Return to develop branch 
     git checkout develop
     sed -i '' 's/- CEDAR_VERSION\s*=.*\".*\"/- CEDAR_VERSION=\"'${CEDAR_NEXT_DEVELOPMENT_VERSION}'\"/g' .travis.yml
-    jq '.version="'${CEDAR_NEXT_DEVELOPMENT_VERSION}'"' package.json
+    jq '.version="'${CEDAR_NEXT_DEVELOPMENT_VERSION}'"' package.json > json.package && mv json.package package.json
     git commit -a -m "Updated to next development version"
     git push origin develop
     npm publish # Publish the new development version to Nexus server
