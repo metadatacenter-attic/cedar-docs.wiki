@@ -93,7 +93,7 @@ This query will return all templates, elements, fields, instances or folders tha
 	with:
     - \<resource.json> = JSON file with the resource (i.e., template, element, or instance) that will be created.
     - \<resourceType> = {templates|template-elements|template-instances}.
-    - \<folderId> is the identifier of the folder that will contain the resource. It can be found on the CEDAR Workbench, as part of the URL. It must be encoded (e.g., https:%2F%2Frepo.metadatacenter.net%2Ffolders%2F23640714-f371-40f1-b2e6-ed2819ccc5e6). 
+    - \<folderId> An (optional) identifier of the folder that will contain the resource. It can be found on the CEDAR Workbench, as part of the URL. It must be encoded (e.g., https:%2F%2Frepo.metadatacenter.net%2Ffolders%2F23640714-f371-40f1-b2e6-ed2819ccc5e6). If the folder identifier is not supplied then the user's home folder is used.
 
 ### Support
 
