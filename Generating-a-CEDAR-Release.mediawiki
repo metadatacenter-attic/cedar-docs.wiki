@@ -153,6 +153,7 @@ Then release the <tt>cedar-project</tt> project:
 
 Release the <tt>cedar-template-editor</tt>:
 
+    
     # Tag the latest development version
     git checkout develop
     git pull origin develop
