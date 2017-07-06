@@ -252,8 +252,9 @@ Release <tt>cedar-docker-deploy</tt> projects as follows.
     git push origin develop
 
 
-Finally, clean the local Maven cache and do the following:
+Finally, clean the local Maven cache and rebuild:
 
+  rm -rf ~/.m2/repository/org/metadatacenter
   cd cedar-parent
   mcit
   cd ../cedar-project
