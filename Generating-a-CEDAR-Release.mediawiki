@@ -13,7 +13,7 @@ First, pull all the latest code for the following CEDAR repos.
    cedar-docs
    cedar-template-editor
    cedar-user-server
-   cedar-folder-server
+   cedar-workspace-server
    cedar-template-server
    cedar-repo-server
    cedar-schema-server
@@ -80,7 +80,7 @@ Then release the following repos in sequence:
    cedar-util
    cedar-admin-tool
    cedar-user-server
-   cedar-folder-server
+   cedar-workspace-server
    cedar-template-server
    cedar-repo-server
    cedar-schema-server
