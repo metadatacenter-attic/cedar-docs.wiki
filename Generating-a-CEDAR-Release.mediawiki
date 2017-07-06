@@ -23,6 +23,7 @@ First, pull all the latest code for the following CEDAR repos.
    cedar-group-server
    cedar-submission-server
    cedar-worker-server
+   cedar-messaging-server
    cedar-docker-build
    cedar-docker-deploy
 
@@ -90,6 +91,7 @@ Then release the following repos in sequence:
    cedar-group-server
    cedar-submission-server
    cedar-worker-server
+   cedar-messaging-server
 
 
 For each of the above repos perform the following steps:
