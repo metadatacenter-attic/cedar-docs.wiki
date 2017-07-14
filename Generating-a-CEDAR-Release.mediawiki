@@ -109,7 +109,7 @@ For each of the above repos perform the following steps:
    mvn -Darguments="-DskipTests" --batch-mode -Dtag=$CEDAR_RELEASE_TAG -DreleaseVersion=$CEDAR_RELEASE_VERSION -DscmCommentPrefix="[ci skip] " release:clean release:prepare
     
    # Perform the release using the Maven Releases Plugin
-   mvn -Darguments="-DskipTests" release:perform
+   mvn -Darguments="-DskipTests -Dmaven.javadoc.skip=true" release:perform
    
    # Make the master branch reflect the released version
    git push origin develop
