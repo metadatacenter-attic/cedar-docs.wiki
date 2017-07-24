@@ -1,7 +1,7 @@
-###Install iTerm2
+### Install iTerm2
 https://www.iterm2.com/downloads.html
 
-###Install zsh
+### Install zsh
 http://sourabhbajaj.com/mac-setup/iTerm/zsh.html
 
     brew install zsh zsh-completions
@@ -10,13 +10,13 @@ http://sourabhbajaj.com/mac-setup/iTerm/zsh.html
 
     chsh -s /bin/zsh
 
-###Set up iTerm2
+### Set up iTerm2
    * Install "Menlo Regular for Powerline" font
    * Set the font in Preferences => Profiles => Text => Regular Font and Non-ASCII Font
    * Import colors in Preferences => Profiles => Colors => Load Preset => Import
    * Set Preferences => Profiles => General => Command => Send text at start to `source .bash_profile`
 
-###Configure zsh
+### Configure zsh
 
     vi .zshrc
 
