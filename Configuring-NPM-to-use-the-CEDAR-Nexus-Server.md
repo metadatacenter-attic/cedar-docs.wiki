@@ -12,7 +12,7 @@ After generating these create an ```.npmrc``` file with the following content an
 ; .npmrc configured to use BMIR's Nexus server
 ;
 ; BMIR Nexus server has proxy called npmjs, a private repo called npm-cedar, and a group called npm-cedar-all
-; Configured per: https://books.sonatype.com/nexus-book/reference/npm-proxying-registries.html
+; Configured per: https://books.sonatype.com/nexus-book/3.0/reference/npm.html
 
 ; CEDAR NPM Group
 registry=https://nexus.bmir.stanford.edu/content/groups/npm-cedar-all/
