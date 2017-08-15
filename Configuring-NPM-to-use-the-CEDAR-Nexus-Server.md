@@ -36,10 +36,12 @@ init.author.email = metadatacenter@gmail.com
 init.author.url = https://metadatacenter.org/
 ```
 
-To publish a Javascript artifact to the npm-cedar repo put the following in the ```package.json``` file in the root of the Javascript project:
+To publish a Javascript artifact to the ```npm-cedar``` repo put the following in the ```package.json``` file in the root of the JavasSript project:
 
 ```
 "publishConfig" : {
    "registry" : "https://nexus.bmir.stanford.edu/content/repositories/npm-cedar/"
 }
 ```
+
+Then a standard ```npm publish``` command should release the artifact.
