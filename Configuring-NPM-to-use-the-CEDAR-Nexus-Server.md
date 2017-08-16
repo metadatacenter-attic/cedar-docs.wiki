@@ -15,17 +15,23 @@ After generating these create an ```.npmrc``` file with the following content an
 ; Configured per: https://books.sonatype.com/nexus-book/3.0/reference/npm.html
 
 ; CEDAR NPM Group
-registry=https://nexus.bmir.stanford.edu/content/groups/npm-cedar-all/
+registry=https://nexus.bmir.stanford.edu/repositories/npm-cedar-all/
 
 ; base64 encoded authentication token
 ; To generate: echo -n 'user:password' | openssl base64
-_auth = <result of above command>
+_auth=Y2VkYXI6Y2VkYXIybmV4dXM=
 
 ; Force auth to be used for GET requests
 always-auth = true
 
 ; We don't want to put certificates in .npmrc
 strict-ssl = false
+
+; To publish a JavaScript artifact to the npm-cedar repo put the following in the project root:
+;
+; "publishConfig" : {
+;   "registry" : "https://nexus.bmir.stanford.edu/repositories/npm-cedar/"
+; }
 
 ; An email is required to publish npm packages
 email=metadatacenter@gmail.com
@@ -36,11 +42,11 @@ init.author.email = metadatacenter@gmail.com
 init.author.url = https://metadatacenter.org/
 ```
 
-To publish a Javascript artifact to the ```npm-cedar``` repo put the following in the ```package.json``` file in the root of the JavasSript project:
+To publish a Javascript artifact to the ```npm-cedar``` repo put the following in the ```package.json``` file in the root of the JavasScript project:
 
 ```
 "publishConfig" : {
-   "registry" : "https://nexus.bmir.stanford.edu/content/repositories/npm-cedar/"
+   "registry" : "https://nexus.bmir.stanford.edu/repositories/npm-cedar/"
 }
 ```
 
