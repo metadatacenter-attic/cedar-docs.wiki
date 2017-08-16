@@ -15,7 +15,7 @@ After generating these create an ```.npmrc``` file with the following content an
 ; Configured per: https://books.sonatype.com/nexus-book/3.0/reference/npm.html
 
 ; CEDAR NPM Group
-registry=https://nexus.bmir.stanford.edu/repositories/npm-cedar-all/
+registry=https://nexus.bmir.stanford.edu/repository/npm-cedar-all/
 
 ; base64 encoded authentication token
 ; To generate: echo -n 'cedar:password' | openssl base64
@@ -30,7 +30,7 @@ strict-ssl = false
 ; To publish a JavaScript artifact to the npm-cedar repo put the following in the project root:
 ;
 ; "publishConfig" : {
-;   "registry" : "https://nexus.bmir.stanford.edu/repositories/npm-cedar/"
+;   "registry" : "https://nexus.bmir.stanford.edu/repository/npm-cedar/"
 ; }
 
 ; An email is required to publish npm packages
@@ -46,7 +46,7 @@ To publish a Javascript artifact to the ```npm-cedar``` repo put the following i
 
 ```
 "publishConfig" : {
-   "registry" : "https://nexus.bmir.stanford.edu/repositories/npm-cedar/"
+   "registry" : "https://nexus.bmir.stanford.edu/repository/npm-cedar/"
 }
 ```
 
