@@ -18,7 +18,7 @@ After generating these create an ```.npmrc``` file with the following content an
 registry=https://nexus.bmir.stanford.edu/repositories/npm-cedar-all/
 
 ; base64 encoded authentication token
-; To generate: echo -n 'user:password' | openssl base64
+; To generate: echo -n 'cedar:password' | openssl base64
 _auth=Y2VkYXI6Y2VkYXIybmV4dXM=
 
 ; Force auth to be used for GET requests
