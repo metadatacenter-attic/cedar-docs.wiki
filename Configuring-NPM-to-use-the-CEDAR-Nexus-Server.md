@@ -28,7 +28,7 @@ always-auth = true
 ; We don't want to put certificates in .npmrc
 strict-ssl = false
 
-; To publish a JavaScript artifact to the npm-cedar repo put the following in the project root:
+; To publish a JavaScript artifact to the npm-cedar repository put the following in the project root:
 ;
 ; "publishConfig" : {
 ;   "registry" : "https://nexus.bmir.stanford.edu/repository/npm-cedar/"
