@@ -16,6 +16,7 @@ After generating these create an ```.npmrc``` file with the following content an
 
 ; CEDAR NPM Group
 registry=https://nexus.bmir.stanford.edu/repository/npm-cedar-all/
+scope=org.metadatacenter
 
 ; base64 encoded authentication token
 ; To generate: echo -n 'cedar:password' | openssl base64
@@ -42,7 +43,15 @@ init.author.email = metadatacenter@gmail.com
 init.author.url = https://metadatacenter.org/
 ```
 
-To publish a Javascript artifact to the ```npm-cedar``` repo put the following in the ```package.json``` file in the root of the JavasScript project:
+To reflect these settings for the CEDAR NPM registry do the following:
+
+    npm login --registry=https://nexus.bmir.stanford.edu/repository/npm-cedar/
+
+Logout if you want to modify and update these settings as follows:
+
+   npm logout
+
+To publish a JavaScript artifact to the ```npm-cedar``` repo put the following in the ```package.json``` file in the root of the JavasScript project:
 
 ```
 "publishConfig" : {
@@ -50,4 +59,4 @@ To publish a Javascript artifact to the ```npm-cedar``` repo put the following i
 }
 ```
 
-Then a standard ```npm publish``` command should release the artifact.
+Then a standard ```npm publish``` command should publish the artifact.
