@@ -50,9 +50,9 @@ To reflect these settings for the CEDAR NPM registry do the following:
 You may first need to configure Nexus to support NPM bearer token authentication. To do this go to the
 ```Administration->Realms``` item and add ```npm Bearer Token Realm```.
 
-Logout if you want to modify and update these settings as follows:
+If you want to modify and update these settings you must first log out as follows:
 
-   npm logout
+    npm logout
 
 To publish a JavaScript artifact to the ```npm-cedar``` repo put the following in the ```package.json``` file in the root of the JavasScript project:
 
