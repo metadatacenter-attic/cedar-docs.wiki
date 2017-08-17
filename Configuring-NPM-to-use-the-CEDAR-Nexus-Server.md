@@ -19,7 +19,7 @@ registry=https://nexus.bmir.stanford.edu/repository/npm-cedar-all/
 scope=org.metadatacenter
 
 ; base64 encoded authentication token
-; To generate: echo -n 'cedar:password' | openssl base64
+; To generate: echo -n 'cedar:<NEXUS PASSWORD>' | openssl base64
 _auth=Y2VkYXI6Y2VkYXIybmV4dXM=
 
 ; Force auth to be used for GET requests
