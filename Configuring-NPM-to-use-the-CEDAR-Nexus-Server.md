@@ -4,7 +4,7 @@ A user called <tt>cedar</tt> that has administrative access on this server. The 
 
 Nexus can be configured to act as an NPM repo and an NPM proxy. 
 
-Follow the instructions [here](https://books.sonatype.com/nexus-book/3.0/reference/npm.html) to create an NPM proxy called ```npmjs```, a private CEDAR NPM repo called ```npm-cedar```, and a CEDAR group called ```npm-cedar-all```.
+Follow the instructions [here](https://books.sonatype.com/nexus-book/3.0/reference/npm.html) to create an NPM proxy called ```npmjs```, a private CEDAR NPM registry called ```npm-cedar```, and a CEDAR group called ```npm-cedar-all```.
 
 After generating these create an ```.npmrc``` file with the following content (note the Nexus password that should be replaced with a real password) and place it in your home directory.
 
