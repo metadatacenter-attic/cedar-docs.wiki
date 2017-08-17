@@ -2,7 +2,7 @@ CEDAR artifacts are hosted on [BMIR's Nexus server](https://nexus.bmir.stanford.
 
 A user called <tt>cedar</tt> that has administrative access on this server. The password is in the CEDAR password stash.
 
-Nexus can be configured to act as a NPM repo and an NPM proxy. 
+Nexus can be configured to act as an NPM repo and an NPM proxy. 
 
 Follow the instructions [here](https://books.sonatype.com/nexus-book/3.0/reference/npm.html) to create an NPM proxy called ```npmjs```, a private CEDAR NPM repo called ```npm-cedar``` and a CEDAR group called ```npm-cedar-all```.
 
