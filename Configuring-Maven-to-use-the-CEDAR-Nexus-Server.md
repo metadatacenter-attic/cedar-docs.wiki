@@ -17,11 +17,11 @@ To use this Nexus server for releases create a Maven settings file (typically lo
           <repositories>
             <repository>
               <id>bmir-nexus-snapshots</id>
-              <url>https://nexus.bmir.stanford.edu/content/repositories/snapshots</url>
+              <url>https://nexus.bmir.stanford.edu/repository/snapshots</url>
             </repository>
             <repository>
               <id>bmir-nexus-releases</id>
-              <url>https://nexus.bmir.stanford.edu/content/repositories/releases</url>
+              <url>https://nexus.bmir.stanford.edu/repository/releases</url>
             </repository>
           </repositories>
     
@@ -56,12 +56,12 @@ The following distribution management section should also appear in the CEDAR pa
     
         <snapshotRepository>
           <id>bmir-nexus-snapshots</id>
-          <url>https://nexus.bmir.stanford.edu/content/repositories/snapshots</url>
+          <url>https://nexus.bmir.stanford.edu/repository/snapshots</url>
         </snapshotRepository>
     
         <repository>
           <id>bmir-nexus-releases</id>
-          <url>https://nexus.bmir.stanford.edu/content/repositories/releases</url>
+          <url>https://nexus.bmir.stanford.edu/repository/releases</url>
         </repository>
     
       </distributionManagement>
