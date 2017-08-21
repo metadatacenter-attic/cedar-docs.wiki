@@ -14,9 +14,12 @@ After generating these create an ```.npmrc``` file with the following content (n
 ; BMIR Nexus server has proxy called npmjs, a private repo called npm-cedar, and a group called npm-cedar-all
 ; Configured per: https://books.sonatype.com/nexus-book/3.0/reference/npm.html
 
-; CEDAR NPM Group
+; CEDAR NPM registry group
 registry=https://nexus.bmir.stanford.edu/repository/npm-cedar-all/
-scope=org.metadatacenter
+
+; CEDAR NPM registry
+; TODO @org.metadatacenter:registry=https://nexus.bmir.stanford.edu/repository/npm-cedar/
+registry=https://nexus.bmir.stanford.edu/repository/npm-cedar/
 
 ; base64 encoded authentication token
 ; To generate: echo -n 'cedar:<NEXUS PASSWORD>' | openssl base64
@@ -49,6 +52,10 @@ To reflect these settings for the CEDAR NPM registry do the following:
 
 You may first need to configure Nexus to support NPM bearer token authentication. To do this go to the
 ```Administration->Realms``` item and add ```npm Bearer Token Realm```.
+
+We also want to use ```org.metadatacenter``` as the scope for the CEDAR registory:
+
+    npm 
 
 If you want to modify and update these settings you must first log out as follows:
 
