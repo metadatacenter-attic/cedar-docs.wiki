@@ -23,7 +23,7 @@ registry=https://nexus.bmir.stanford.edu/repository/npm-cedar/
 
 ; base64 encoded authentication token
 ; To generate: echo -n 'cedar:<NEXUS PASSWORD>' | openssl base64
-_auth=Y2VkYXI6Y2VkYXIybmV4dXM=
+_auth=XXXXXXXXXXXXXXXXXXXXXX
 
 ; Force auth to be used for GET requests
 always-auth = true
