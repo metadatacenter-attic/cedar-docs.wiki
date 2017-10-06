@@ -29,8 +29,8 @@ Here are some example `curl` commands you can try to retrieve templates and inst
 - Find all resources that match a search query. For `q=*` all resources will be retrieved. 
 
 	```
-	curl -H "Content-Type: application/json" -H "Authorization: apiKey <yourApiKey>" \
-        -X GET "https://resource.metadatacenter.net/search?q=<searchQuery>"
+        curl -H "Content-Type: application/json" -H "Authorization: apiKey <yourApiKey>" \
+        -X GET "https://resource.metadatacenter.net/search?q=<searchQuery>&resource_types=folder,element,template,instance"
 	```
 
 This query will return all templates, elements, fields, instances or folders that match the query.
@@ -49,18 +49,18 @@ This query will return all templates, elements, fields, instances or folders tha
         -X GET "https://resource.metadatacenter.net/search?q=*&resource_types=template,element"
 	```
 
-- To find all instances of a particular template use the `template_id` field to identify the template:
+- To find all instances of a particular template use the `derived_from_id` field to identify the template:
 
 	```
 	curl -H "Content-Type: application/json" -H "Authorization: apiKey <yourApiKey>" \
-        -X GET "https://resource.metadatacenter.net/search?template_id=<templateId>"
+        -X GET "https://resource.metadatacenter.net/search?derived_from_id=<templateId>"
 	```
     
 	Find all instances of the template with the ID `https://repo.metadatacenter.net/templates/c1199f96-dbd3-4476-8141-1f1fb13e1bca`:
 
 	```
 	curl -H "Content-Type: application/json" -H "Authorization: apiKey <yourApiKey>" \
-        -X GET "https://resource.metadatacenter.net/search?q=*&template_id=https://repo.metadatacenter.net/templates/c1199f96-dbd3-4476-8141-1f1fb13e1bca"
+        -X GET "https://resource.metadatacenter.net/search?q=*&derived_from_id=https://repo.metadatacenter.net/templates/c1199f96-dbd3-4476-8141-1f1fb13e1bca"
 	```
 
 - Retrieve the content of a particular resource:
@@ -72,7 +72,7 @@ This query will return all templates, elements, fields, instances or folders tha
 
 	with:
 
-    - \<resourceType> = {templates|template_elements|template_instances}
+    - \<resourceType> = {templates|template-elements|template-instances}
     - \<resourceId> is the resource identifier (@id field). Note that **the resource identifier must be URL encoded** (e.g., https%3A%2F%2Frepo.metadatacenter.net%2Ftemplate-instances%2F30e39969-1995-47c9-bb74-a086dddced8e). 
 
 - Retrieve the content of the template with the ID `https://repo.metadatacenter.net/templates/c1199f96-dbd3-4476-8141-1f1fb13e1bca`:
