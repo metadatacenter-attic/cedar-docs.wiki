@@ -15,6 +15,6 @@ Select: Library
 Select: Google+ API
 Click "Enable" on the top of the page
 
-##Create an Identity Provider in Keycloak
+## Create an Identity Provider in Keycloak
 
 Switch back to the Keycloak Administration console and click on Identity Providers. From there, in the combobox located in the top right corner, choose to Add Provider and as Social select "Google". Here you will have to insert the ClientID and Secret that was just generated:
