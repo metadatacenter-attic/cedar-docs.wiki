@@ -20,11 +20,11 @@ Note that you can also look at the JSON representing CEDAR resources by opening 
 
 ### Invoking the REST Endpoints
 
-We've used Swagger to create our [online REST API documentation](https://resource.metadatacenter.org/api). The overall documentation of the user-facing services should be complete and fully accessible. (Click on a row topic to see all the API calls available for that topic; click on an individual call to see details about the call.)
+CEDAR's REST APIs are documented [here REST API documentation](https://resource.metadatacenter.org/api).
 
-You can try these endpoints interactively via the Swagger-generated pages, or you can use `curl`.
+You can try these endpoints interactively via the [Swagger https://swagger.io/]-generated pages, or you can use command line tools like ```curl```.
 
-Here are some example `curl` commands you can try to retrieve templates and instances:
+Here are some example ```curl``` commands you can try to retrieve templates and instances:
 
 - Find all resources that match a search query. For `q=*` all resources will be retrieved. 
 
