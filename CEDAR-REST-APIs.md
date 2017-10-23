@@ -5,9 +5,9 @@ This page provides an informal guide to help you quickly get working with CEDAR 
 
 First create an account on CEDAR at `cedar.metadatacenter.org`. Each registered user will be assigned an API key. For a research group it may make sense to create a central project user and use the user's API key for all CEDAR access.
 
-To find this API key, log in to CEDAR at `cedar.metadatacenter.org` and click on the person icon on the top right of the desktop and select the 'Profile' option.
+To find this API key, log in to CEDAR at `cedar.metadatacenter.org` and click on the person icon on the top right of the desktop and select the ```Profile``` option.
 
-Note this API key. This key is needed for all CEDAR REST calls.
+Note this API key presented in the profile display. This key is needed for all CEDAR REST calls.
 
 ### Format of CEDAR Repository Resources
 
