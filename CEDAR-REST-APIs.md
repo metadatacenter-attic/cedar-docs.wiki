@@ -1,5 +1,7 @@
 
-This page provides an informal guide to help you to quickly get working with CEDAR's REST APIs. For a broad overview of the APIs and quick access to their documentation, go [here](https://metadatacenter.org/tools-training/cedar-api). 
+This page provides an informal guide to help you to quickly get working with CEDAR's REST APIs. For a broad overview of the APIs, go [here](https://metadatacenter.org/tools-training/cedar-api). 
+
+Detailed documentation for each REST route is available [here](https://resource.metadatacenter.org/api).
 
 ### Getting a CEDAR API Key
 
@@ -19,8 +21,6 @@ The [CEDAR Template Model](https://metadatacenter.org/tools-training/outreach/ce
 Note that you can also look at the JSON representing CEDAR resources by opening the resource in the CEDAR tool and clicking on the circle icons on the top right of the screen. (The left-hand icon shows template JSON, the right-hand icon shows instance JSON.) These will allow you to eyeball the representation of resources without going through the REST APIs.
 
 ### Invoking the REST Endpoints
-
-CEDAR's REST APIs are documented [here REST API documentation](https://resource.metadatacenter.org/api).
 
 You can try these endpoints interactively via the [Swagger https://swagger.io/]-generated pages, or you can use command line tools like ```curl```.
 
