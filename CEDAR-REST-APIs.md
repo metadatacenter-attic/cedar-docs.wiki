@@ -60,7 +60,7 @@ This query will return all templates, elements, fields, instances or folders tha
 
 	```
 	curl -H "Content-Type: application/json" -H "Authorization: apiKey <yourApiKey>" \
-        -X GET "https://resource.metadatacenter.org/search?q=*&derived_from_id=https://repo.metadatacenter.org/templates/c1199f96-dbd3-4476-8141-1f1fb13e1bca"
+        -X GET "https://resource.metadatacenter.org/search?q=*&derived_from_id=https%3A%2F%2Frepo.metadatacenter.org%2Ftemplates%2Fc1199f96-dbd3-4476-8141-1f1fb13e1bca"
 	```
 
 - Retrieve the content of a particular resource:
