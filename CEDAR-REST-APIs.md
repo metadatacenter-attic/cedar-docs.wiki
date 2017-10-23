@@ -73,7 +73,7 @@ This query will return all templates, elements, fields, instances or folders tha
 	with:
 
     - \<resourceType> = {templates|template-elements|template-instances}
-    - \<resourceId> is the resource identifier (@id field). Note that **the resource identifier must be URL encoded** (e.g., https%3A%2F%2Frepo.metadatacenter.org%2Ftemplate-instances%2F30e39969-1995-47c9-bb74-a086dddced8e). 
+    - \<resourceId> is the resource identifier (@id field). Note that **the resource identifier must be URL encoded** (e.g., ```https%3A%2F%2Frepo.metadatacenter.org%2Ftemplate-instances%2F30e39969-1995-47c9-bb74-a086dddced8e```). 
 
 - Retrieve the content of the template with the ID `https://repo.metadatacenter.org/templates/c1199f96-dbd3-4476-8141-1f1fb13e1bca`:
 
@@ -93,7 +93,7 @@ This query will return all templates, elements, fields, instances or folders tha
 	with:
     - \<resource.json> = JSON file with the resource (i.e., template, element, or instance) that will be created.
     - \<resourceType> = {templates|template-elements|template-instances}.
-    - \<folderId> An (optional) identifier of the folder that will contain the resource. It can be found on the CEDAR Workbench, as part of the URL. It must be encoded (e.g., https:%2F%2Frepo.metadatacenter.org%2Ffolders%2F23640714-f371-40f1-b2e6-ed2819ccc5e6). If the folder identifier is not supplied then the user's home folder is used.
+    - \<folderId> An (optional) identifier of the folder that will contain the resource. It can be found on the CEDAR Workbench, as part of the URL. The identifier must be URL encoded (e.g., ```https:%2F%2Frepo.metadatacenter.org%2Ffolders%2F23640714-f371-40f1-b2e6-ed2819ccc5e6```). If the folder identifier is not supplied then the user's home folder is used.
 
 ### Support
 
