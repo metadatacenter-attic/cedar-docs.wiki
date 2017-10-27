@@ -46,8 +46,8 @@ Then you can run the e2e tests from gulp:
 To run the tests against a different server backend:
 1.  In you bash_profile set CEDAR_FRONTEND_TARGET to "local" or "staging":
 
-    this is my code block
-    and more and more
+        this is my code block
+        and more and more
 
 export CEDAR_FRONTEND_TARGET="local"
 
