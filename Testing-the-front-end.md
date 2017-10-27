@@ -47,16 +47,12 @@ To run the tests against a different server backend:
 1.  In you bash_profile set CEDAR_FRONTEND_TARGET to "local" or "staging":
 
         export CEDAR_FRONTEND_TARGET="local"
-            or
-        export CEDAR_FRONTEND_TARGET="staging"
-
-
+        #export CEDAR_FRONTEND_TARGET="staging"
 
 2.  Edit app/keycloak.json to set auth-server-url to local or staging:
 
-"auth-server-url": "https://auth.metadatacenter.orgx/auth"
-
-"auth-server-url": "https://auth.staging.metadatacenter.org/auth"
+        "auth-server-url": "https://auth.metadatacenter.orgx/auth"
+        "auth-server-url": "https://auth.staging.metadatacenter.org/auth"
 
 
 Take a look at the following links for more information about writing tests for Protractor:
