@@ -44,12 +44,12 @@ Then you can run the e2e tests from gulp:
     $ gulp e2e
 
 To run the tests against a different server backend:
-1.  In you bash_profile set CEDAR_FRONTEND_TARGET to "local" or "staging":
+1.  Edit bash_profile setting CEDAR_FRONTEND_TARGET to "local" or "staging":
 
         export CEDAR_FRONTEND_TARGET="local"
         #export CEDAR_FRONTEND_TARGET="staging"
 
-2.  Edit app/keycloak.json to set auth-server-url to local or staging:
+2.  Edit app/keycloak.json setting auth-server-url to local server or staging server:
 
         "auth-server-url": "https://auth.metadatacenter.orgx/auth"
         "auth-server-url": "https://auth.staging.metadatacenter.org/auth"
