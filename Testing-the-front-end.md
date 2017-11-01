@@ -47,7 +47,7 @@ To run the tests against a different server backend:
 1.  Edit bash_profile setting CEDAR_FRONTEND_TARGET to "local" or "staging":
 
         export CEDAR_FRONTEND_TARGET="local"
-        #export CEDAR_FRONTEND_TARGET="staging"
+        export CEDAR_FRONTEND_TARGET="staging"
 
 2.  Edit app/keycloak.json setting auth-server-url to local server or staging server:
 
