@@ -43,7 +43,7 @@ As described in the model document, JSON-LD is used to add semantic content to i
          "fullName": { "@value": "Dr. P.I" },
          "homePage": { "@id": "https://www.stanford.edu/people/DrPI.html" }, 
          "address": { "@value": "Stanford, CA 94305, USA" },
-         "age": { "@value": 32, "@type": "http://www.w3.org/2001/XMLSchema#positiveInteger } 
+         "age": { "@value": 32, "@type": "http://www.w3.org/2001/XMLSchema#positiveInteger" } 
       }
     }
 
