@@ -35,9 +35,9 @@ As described in the model document, JSON-LD is used to add semantic content to i
       "pi": {
          "@type": "https://schema.org/Person",
          "@context": { 
-            "fullName": "https://schema.org/name" 
-            "address": "https://schema.org/address" 
+            "fullName": "https://schema.org/name",
             "homePage": "http://xmlns.com/foaf/0.1/homepage",
+            "address": "https://schema.org/address",
             "age": "https://myschema.org/property/hasAge"
           },
          "fullName": { "@value": "Dr. P.I" },
@@ -164,6 +164,7 @@ Here is an example of a complete CEDAR template instance containing a context de
             "age": "https://myschema.org/property/hasAge"
          },
          "fullName": { "@value": "Dr. P.I" },
+         "homePage": { "@id": "http://xmlns.com/foaf/0.1/homepage" },
          "address": { "@value": "Stanford, CA 94305, USA" },
          "age": { "@value": 32 }
       }
