@@ -113,10 +113,6 @@ This is a URI-encoded field using an Open Services for Lifecycle Collaboration o
 </tr>
 </table>
 
-Each template instance also contains a `schema:isBasedOn` field (where the schema prefix is defined by the Schema.org namespace `https://schema.org/`). This field contains the IRI of the template used to specify the instance. A `@context` field must also define this prefix.
-
-Finally, template instances contain a `schema:name` field and a `schema:description` field. These fields allow the user to specify a name and a description for each instance.
-
 A JSON-LD `@context` field in an instance defines the `pav`, `oslc` and `schema` prefixes used by these fields. It also specifies that the `pav:createdBy`, `oslc:modifiedBy`, and `schema:isBasedOn` field value must be URIs, that the `pav:createdOn` and `pav:pastUpdatedOn` fields must by of type `xsd:dateTime`. The `xsd` prefix is also defined for the [XML Schema](https://www.w3.org/TR/xmlschema-2/) namespace.
 
     "@context": {
