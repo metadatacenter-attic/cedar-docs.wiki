@@ -52,9 +52,17 @@ Note that JSON-LD also allows us to add datatype information to literal values. 
 
 ### Instance Provenance Information
 
-CEDAR instances also contain provenance information. At present, CEDAR defines four provenance fields. These fields are:
+CEDAR instances also contain provenance information. At present, CEDAR defines seven provenance fields. These fields are:
 
 <table>
+<tr>
+<td>
+schema:name
+</td>
+<td>
+This is a Schema.org field that specifies the name of the instance.
+</td>
+</tr>
 <tr>
 <td>
 pav:createdOn
@@ -65,10 +73,26 @@ This is a Provenance and Versioning Ontology(PAV) field that specifies a datetim
 </tr>
 <tr>
 <td>
-pav:createdBy
+schema:description
 </td>
 <td>
-This is a PAV field that specifies a URI-encoded value indicating who created the resource.
+This is a Provenance and Versioning Ontology(PAV) field that specifies a datetime-encoded value indicating when the resource was created.
+</td>
+</tr>
+<tr>
+<td>
+pav:createdOn
+</td>
+<td>
+This is a Schema.org field that specifies a description for the instance.
+</td>
+</tr>
+<tr>
+<td>
+schema:isBasedOn
+</td>
+<td>
+This is a Schema.org field that specifies template from which the instance was created.
 </td>
 </tr>
 <tr>
