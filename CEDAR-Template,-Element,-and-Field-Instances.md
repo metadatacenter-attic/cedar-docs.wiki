@@ -68,28 +68,19 @@ This is a Schema.org field that specifies the name of the instance.
 </tr>
 <tr>
 <td>
-pav:createdOn
-</td>
-<td>
-This is a Provenance and Versioning Ontology(PAV) field that specifies a datetime-encoded value indicating when the resource was created.
-</td>
-</tr>
-<tr>
-<td>
 schema:description
 </td>
 <td>
 This is a Provenance and Versioning Ontology(PAV) field that specifies a datetime-encoded value indicating when the resource was created.
 </td>
 </tr>
-<tr>
-<td>
-pav:createdOn
-</td>
+
+<tr><td>pav:createdOn</td>
 <td>
 This is a Schema.org field that specifies a description for the instance.
 </td>
 </tr>
+
 <tr>
 <td>
 schema:isBasedOn
@@ -98,6 +89,13 @@ schema:isBasedOn
 This is a Schema.org field that specifies template from which the instance was created.
 </td>
 </tr>
+
+<tr><td>pav:createdOn</td>
+<td>
+This is a Provenance and Versioning Ontology(PAV) field that specifies a datetime-encoded value indicating when the resource was created.
+</td>
+</tr>
+
 <tr>
 <td>
 pav:lastUpdatedOn
