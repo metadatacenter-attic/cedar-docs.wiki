@@ -151,7 +151,7 @@ Here is an example of a complete CEDAR template instance containing a context de
       "schema:description": "Metadata about an immune biomarkers study",
       "schema:isBasedOn": "https://repo.metadatacenter.org/template/4343",
       "pav:createdOn": "2016-06-29T10:58:26-0700",
-      "pav:createdBy":  "https://repo.metadatacenter.oorg/users/6d21a887",
+      "pav:createdBy":  "https://repo.metadatacenter.org/users/6d21a887",
       "pav:lastUpdatedOn": "2016-06-29T10:58:26-0700",
       "oslc:modifiedBy": "https://repo.metadatacenter.org/users/6d21a887",
       "studyTitle": { "@value": "Immune biomarkers study" },
@@ -159,6 +159,7 @@ Here is an example of a complete CEDAR template instance containing a context de
          "@type": "https://schema.org/Person",
          "@context": { 
             "fullName": "https://schema.org/name",
+            "homePage": "http://xmlns.com/foaf/0.1/homepage",
             "address": "https://schema.org/address",
             "age": "https://myschema.org/property/hasAge"
          },
@@ -178,12 +179,13 @@ In the case of the example above, the relevant raw data are:
       "studyTitle": { "@value": "Immune biomarkers study" },
       "pi": { 
         "fullName": { "@value": "Dr. P.I" },
+        "homePage": { "@id": "https://www.stanford.edu/people/DrPI.html" }, 
         "address": { "@value": "Stanford, CA 94305, USA" },
         "age": { "@value": 32 }
       }
     }
 
-CEDAR has a REST call that produces JSON with all JSON-LD annotations removed. This call is documented [here](https://resource.metadatacenter.org/api/#!/Template32Instances/get_template_instances_template_instance_id). Basically, the <tt>format</tt> parameter can be set to <tt>json</tt> and the instance returned by CEDAR is stripped of all JSON-LD annotations. The process also flattens all literal values stored in <tt>@id</tt> and <tt>@value</tt> fields by removing the enclosing JSON object value and assigning the literal value directly to the relevant property.
+CEDAR has a REST call that produces JSON with all JSON-LD annotations removed. This call is documented [here](https://resource.metadatacenter.org/api/#!/Template32Instances/get_template_instances_template_instance_id).  The process also flattens all literal values stored in <tt>@id</tt> and <tt>@value</tt> fields by removing the enclosing JSON object value and assigning the literal value directly to the relevant property.
 
 With this final level of flattening the above example would look as follows:
 
@@ -192,6 +194,7 @@ With this final level of flattening the above example would look as follows:
       "studyTitle": "Immune biomarkers study",
       "pi": { 
         "fullName": "Dr. P.I",
+        "homePage": "https://www.stanford.edu/people/DrPI.html", 
         "address": "Stanford, CA 94305, USA",
         "age": 32 
       }
@@ -206,6 +209,7 @@ Here, for example, is a Turtle representation of the above template instance:
     @prefix pav: <http://purl.org/pav/> .
     @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
     @prefix schema: <https://schema.org/> .
+    @prefix foaf: <http://xmlns.com/foaf/0.1/> .
     @prefix myschema: <https://myschema.org/property/> .
     
     <https://repo.metadatacenter.org/template_instances/55417>
@@ -221,6 +225,7 @@ Here, for example, is a Turtle representation of the above template instance:
       myschema:hasPI [
         a <https://schema.org/Person> ;
         schema:name "Dr. P.I" ;
+        foaf:homepage <https://www.stanford.edu/people/DrPI.html> ;
         schema:address "Stanford, CA 94305, USA" ;
         myschema:hasAge 32
       ] .
