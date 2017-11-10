@@ -1,12 +1,12 @@
 This page describes the format of CEDAR's JSON-based metadata instances. Instructions for programmatically reading and writing these instances can be found [here](https://github.com/metadatacenter/cedar-docs/wiki/Processing-CEDAR-Template-Instances). Details of working with these instances via CEDAR's REST APIs can be found [here](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-REST-APIs).
 
-The CEDAR Repository Model specifies the structure of the three core CEDAR structural artifacts: _templates_, _elements_, and _fields_. (A paper describing this model can be found [here](https://metadatacenter.org/open-repository-model-acquiring-knowledge-about-scientific-experiments); a full specification of the model is available [here](https://metadatacenter.org/tools-training/outreach/cedar-template-model).) These three artifacts are represented using JSON Schema and specify the structure of the JSON instances derived from them. The three corresponding instance types are _template instances_, _element instances_, and _field instances_.
+The CEDAR Repository Model specifies the structure of the three core CEDAR structural artifacts: _templates_, _elements_, and _fields_. (A paper describing this model can be found [here](https://metadatacenter.org/open-repository-model-acquiring-knowledge-about-scientific-experiments); a full specification of the model is available [here](https://metadatacenter.org/tools-training/outreach/cedar-template-model).) These three artifacts are represented using JSON Schema. The structure of the JSON instance derived from each artifact is constrained by the artifact's JSON Schema specification. The three corresponding instance types are _template instances_, _element instances_, and _field instances_.
 
-While the specification of templates, elements, and fields is relatively complex, instances have a simple structure and are designed to be easy to generate and process. 
+While the specification of templates, elements, and fields is relatively complex, instances have a simple structure and are designed to be easy for third party tools to generate and process. 
 
 ### Basic Template, Element, and Field Instances
 
-Template instances, element instances, and field instances are represented as JSON objects. Element and field nesting is handled using standard JSON object and field nesting. If a nested element or field instance is designed to hold multiple values then a JSON array is used. Fields are also represented as objects and their values are stored in a `@value` field inside that object.
+Template instances, element instances, and field instances are represented as JSON objects. Element and field nesting is handled using standard JSON object and field nesting. If a nested element or field instance is designed to hold multiple values then a JSON array is used. Fields are also represented as objects and their values are stored in a `@value` or `@id` fields inside that object.
 
 For example, if we have a template representing a study containing a study title field and a nested template element describing a principal investigator, a conforming instance could look as follows:
 
@@ -14,6 +14,7 @@ For example, if we have a template representing a study containing a study title
       "studyTitle": { "@value": "Immune Biomarkers"  },
       "pi": { 
         "fullName": { "@value": "Dr. P.I." }, 
+        "homePage": { "@id": "https://www.stanford.edu/people/DrPI.html" }, 
         "address": { "@value": "Stanford, CA 94305, USA" },
         "age": { "@value": 32 } 
       }
@@ -36,15 +37,17 @@ As described in the model document, JSON-LD is used to add semantic content to i
          "@context": { 
             "fullName": "https://schema.org/name" 
             "address": "https://schema.org/address" 
+            "homePage": "http://xmlns.com/foaf/0.1/homepage",
             "age": "https://myschema.org/property/hasAge"
           },
          "fullName": { "@value": "Dr. P.I" },
+         "homePage": { "@id": "https://www.stanford.edu/people/DrPI.html" }, 
          "address": { "@value": "Stanford, CA 94305, USA" },
          "age": { "@value": 32 } 
       }
     }
 
-Here we have added JSON-LD `@context`, `@type`, and `@id` fields to provide semantic markup. The `@context` field maps JSON properties to properties in controlled vocabularies; the `@type` field indicates the semantic type of each instance; the `@id` field gives a unique identifier to the template instance; finally, as mentioned above, the `@value` field is used to store literal values.  
+Here we have added JSON-LD `@context`, `@type`, and `@id` fields to provide semantic markup. The `@context` field maps JSON properties to properties in controlled vocabularies; the `@type` field indicates the semantic type of each instance; the `@id` field gives a unique identifier to the template instance; finally, as mentioned above, the `@value` or `@id` fields are used to store literal values.  
 
 Essentially, we use JSON-LD to add type information to each template, element and field instance and to the JSON fields that they contain. In this example, the template instance is typed using the `Study` class in the [Radiation Oncology Ontology](https://bioportal.bioontology.org/ontologies/ROO) and the principal investigator instance is typed using the `Person` class in the [Schema.org](http://schema.org/) terminology. The `fullName` and `address` fields are also typed using terms from the Schema.org terminology - in this case using the `name` and `address` properties. Finally, the `studyTitle`, `pi`, and `age` fields are typed using custom IRIs from a user-defined terminology.  
 
