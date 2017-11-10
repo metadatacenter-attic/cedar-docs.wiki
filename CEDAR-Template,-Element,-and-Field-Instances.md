@@ -59,25 +59,18 @@ CEDAR instances also contain provenance information. At present, CEDAR defines s
 
 <table>
 <tr>
-<td>
-schema:name
-</td>
+<td>schema:name</td>
 <td>
 This is a Schema.org field that specifies the name of the instance.
 </td>
 </tr>
 <tr>
+
 <td>
 schema:description
 </td>
 <td>
 This is a Provenance and Versioning Ontology(PAV) field that specifies a datetime-encoded value indicating when the resource was created.
-</td>
-</tr>
-
-<tr><td>pav:createdOn</td>
-<td>
-This is a Schema.org field that specifies a description for the instance.
 </td>
 </tr>
 
@@ -90,9 +83,15 @@ This is a Schema.org field that specifies template from which the instance was c
 </td>
 </tr>
 
+<tr><td>pav:createdBy</td>
+<td>
+This is a Provenance and Versioning Ontology (PAV) field that specifies the IRI of the creator.
+</td>
+</tr>
+
 <tr><td>pav:createdOn</td>
 <td>
-This is a Provenance and Versioning Ontology(PAV) field that specifies a datetime-encoded value indicating when the resource was created.
+This is a Provenance and Versioning Ontology (PAV) field that specifies a datetime-encoded value indicating when the resource was created.
 </td>
 </tr>
 
