@@ -8,10 +8,10 @@ While the specification of templates, elements, and fields is relatively complex
 
 Template instances, element instances, and field instances are represented as JSON objects. Element and field nesting is handled using standard JSON object and field nesting. If a nested element or field instance is designed to hold multiple values then a JSON array is used. Fields are also represented as objects. Following JSON-LD their values are stored in a `@value` or `@id` fields inside that object, with the former being used for literal values and the latter for IRI values.
 
-For example, if we have a template representing a study containing a study title field and a nested template element describing a principal investigator, a conforming instance could look as follows:
+For example, if we have a template representing a study containing a study name field and a nested template element describing a principal investigator, a conforming instance could look as follows:
 
     {
-      "studyTitle": { "@value": "Immune Biomarkers"  },
+      "studyName": { "@value": "Immune Biomarkers"  },
       "pi": { 
         "fullName": { "@value": "Dr. P.I." }, 
         "homePage": { "@id": "https://www.stanford.edu/people/DrPI.html" }, 
@@ -28,10 +28,10 @@ As described in the model document, JSON-LD is used to add semantic content to i
       "@type": "http://semantic-dicom.org/dcm#Study",
       "@id": "https://repo.metadatacenter.org/template_instances/55417",
       "@context": {
-         "studyTitle": "https://myschema.org/property/hasStudyTitle",
+         "studyName": "https://schema.org/name",
          "pi": "https://myschema.org/property/hasPI"
       },
-      "studyTitle": { "@value": "Immune biomarkers study" },
+      "studyName": { "@value": "Immune biomarkers study" },
       "pi": {
          "@type": "https://schema.org/Person",
          "@context": { 
@@ -49,9 +49,9 @@ As described in the model document, JSON-LD is used to add semantic content to i
 
 Here we have added JSON-LD `@context`, `@type`, and `@id` fields to provide semantic markup. The `@context` field maps JSON properties to properties in controlled vocabularies; the `@type` field indicates the semantic type of each instance; the `@id` field gives a unique identifier to the template instance; finally, as mentioned above, the `@value` or `@id` fields are used to store literal values.  
 
-Essentially, we use JSON-LD to add type information to each template, element and field instance and to the JSON fields that they contain. In this example, the template instance is typed using the `Study` class in the [Radiation Oncology Ontology](https://bioportal.bioontology.org/ontologies/ROO) and the principal investigator instance is typed using the `Person` class in the [Schema.org](http://schema.org/) terminology. The `fullName` and `address` fields are also typed using terms from the Schema.org terminology - in this case using the `name` and `address` properties. The `homePage` field is typed using the `homepage` property from [FOAF](http://xmlns.com/foaf/spec/). Finally, the `studyTitle`, `pi`, and `age` fields are typed using custom IRIs from a user-defined terminology.  
+Essentially, we use JSON-LD to add type information to each template, element and field instance and to the JSON fields that they contain. In this example, the template instance is typed using the `Study` class in the [Radiation Oncology Ontology](https://bioportal.bioontology.org/ontologies/ROO) and the principal investigator instance is typed using the `Person` class in the [Schema.org](http://schema.org/) terminology. The `fullName` and `address` fields are also typed using terms from the Schema.org terminology - in this case using the `name` and `address` properties. The `homePage` field is typed using the `homepage` property from [FOAF](http://xmlns.com/foaf/spec/). Finally, the `studyName`, `pi`, and `age` fields are typed using custom IRIs from a user-defined terminology.  
 
-Note that JSON-LD also allows us to add datatype information to literal values. While we have not explicitly added datatype information to the string-based fields `studyTitle`, `fullName`, and `address` or to the numeric `age` field, the types are implied here by convention. String-based fields default to the [XML Schema](https://www.w3.org/TR/xmlschema-2/) `string` datatype and numeric fields default to the `decimal` datatype. Datatypes can be explicitly specified if desired by adding a JSON-LD `@type` field inside the field object.
+Note that JSON-LD also allows us to add datatype information to literal values. While we have not explicitly added datatype information to the string-based fields `studyName`, `fullName`, and `address` or to the numeric `age` field, the types are implied here by convention. String-based fields default to the [XML Schema](https://www.w3.org/TR/xmlschema-2/) `string` datatype and numeric fields default to the `decimal` datatype. Datatypes can be explicitly specified if desired by adding a JSON-LD `@type` field inside the field object.
 
 ### Instance Provenance Information
 
@@ -129,7 +129,7 @@ A JSON-LD `@context` field in an instance defines the `pav`, `oslc` and `schema`
 
 ### Example of Complete Template Instance 
 
-Here is an example of a complete CEDAR template instance containing a context definition, `@id` and `@type` fields, the `schema:isBasedOn`, `schema:name` and `schema:description` fields, the four CEDAR provenance fields, and the nested user-defined `studyTitle` field and `pi` element:
+Here is an example of a complete CEDAR template instance containing a context definition, `@id` and `@type` fields, the `schema:isBasedOn`, `schema:name` and `schema:description` fields, the four CEDAR provenance fields, and the nested user-defined `studyName` field and `pi` element:
 
     {
       "@context": {
@@ -142,7 +142,7 @@ Here is an example of a complete CEDAR template instance containing a context de
         "pav:lastUpdatedOn": {  "@type": "xsd:dateTime" },
         "pav:createdBy": { "@type": "@id" },
         "schema:isBasedOn": { "@type": "@id" },
-        "studyTitle": "https://myschema.org/property/hasStudyTitle",
+        "studyName": "https://schema.org/name",
         "pi": "https://myschema.org/property/hasPI"
       },
       "@id": "https://repo.metadatacenter.org/template_instances/55417",
@@ -154,7 +154,7 @@ Here is an example of a complete CEDAR template instance containing a context de
       "pav:createdBy":  "https://repo.metadatacenter.org/users/6d21a887",
       "pav:lastUpdatedOn": "2016-06-29T10:58:26-0700",
       "oslc:modifiedBy": "https://repo.metadatacenter.org/users/6d21a887",
-      "studyTitle": { "@value": "Immune biomarkers study" },
+      "studyName": { "@value": "Immune biomarkers study" },
       "pi": {
          "@type": "https://schema.org/Person",
          "@context": { 
@@ -176,7 +176,7 @@ Note that the JSON-LD markup and CEDAR-specific fields can optionally be ignored
 In the case of the example above, the relevant raw data are:
 
     {
-      "studyTitle": { "@value": "Immune biomarkers study" },
+      "studyName": { "@value": "Immune biomarkers study" },
       "pi": { 
         "fullName": { "@value": "Dr. P.I" },
         "homePage": { "@id": "https://www.stanford.edu/people/DrPI.html" }, 
@@ -191,7 +191,7 @@ With this final level of flattening the above example would look as follows:
 
 
     {
-      "studyTitle": "Immune biomarkers study",
+      "studyName": "Immune biomarkers study",
       "pi": { 
         "fullName": "Dr. P.I",
         "homePage": "https://www.stanford.edu/people/DrPI.html", 
@@ -221,7 +221,7 @@ Here, for example, is a Turtle representation of the above template instance:
       pav:createdBy <https://repo.metadatacenter.org/users/6d21a887> ;
       pav:createdOn "2016-06-29T10:58:26-0700"^^xsd:dateTime ;
       pav:lastUpdatedOn "2016-06-29T10:58:26-0700"^^xsd:dateTime ;
-      myschema:hasStudyTitle "Immune biomarkers study" ;
+      schema:name "Immune biomarkers study" ;
       myschema:hasPI [
         a <https://schema.org/Person> ;
         schema:name "Dr. P.I" ;
