@@ -181,7 +181,7 @@ In the case of the example above, the relevant raw data are:
         "fullName": { "@value": "Dr. P.I" },
         "homePage": { "@id": "https://www.stanford.edu/people/DrPI.html" }, 
         "address": { "@value": "Stanford, CA 94305, USA" },
-        "age": { "@value": 32, "@type": "xsd:positiveInteger" }
+        "age": { "@value": 32 }
       }
     }
 
