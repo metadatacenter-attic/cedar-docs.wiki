@@ -146,12 +146,6 @@ Here is an example of a complete CEDAR template instance containing a context de
       },
       "@id": "https://repo.metadatacenter.org/template_instances/55417",
       "@type": "http://semantic-dicom.org/dcm#Study",
-      "schema:description": "Metadata about an immune biomarkers study",
-      "schema:isBasedOn": "https://repo.metadatacenter.org/template/4343",
-      "pav:createdOn": "2016-06-29T10:58:26-0700",
-      "pav:createdBy":  "https://repo.metadatacenter.org/users/6d21a887",
-      "pav:lastUpdatedOn": "2016-06-29T10:58:26-0700",
-      "oslc:modifiedBy": "https://repo.metadatacenter.org/users/6d21a887",
       "schema:identifier": "SDY2",
       "pi": {
          "@type": "https://schema.org/Person",
@@ -165,7 +159,13 @@ Here is an example of a complete CEDAR template instance containing a context de
          "homePage": { "@id": "http://xmlns.com/foaf/0.1/homepage" },
          "address": { "@value": "Stanford, CA 94305, USA" },
          "age": { "@value": 32, "@type": "xsd:positiveInteger" }
-      }
+      },
+      "schema:description": "Metadata about an immune biomarkers study",
+      "schema:isBasedOn": "https://repo.metadatacenter.org/template/4343",
+      "pav:createdOn": "2016-06-29T10:58:26-0700",
+      "pav:createdBy":  "https://repo.metadatacenter.org/users/6d21a887",
+      "pav:lastUpdatedOn": "2016-06-29T10:58:26-0700",
+      "oslc:modifiedBy": "https://repo.metadatacenter.org/users/6d21a887"
     }
 
 ### Processing Instances
