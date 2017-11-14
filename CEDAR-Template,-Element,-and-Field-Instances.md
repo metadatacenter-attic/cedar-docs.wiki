@@ -38,7 +38,7 @@ As described in the model document, JSON-LD is used to add semantic content to i
             "fullName": "https://schema.org/name",
             "homePage": "http://xmlns.com/foaf/0.1/homepage",
             "address": "https://schema.org/address",
-            "dob": "https://myschema.org/property/hasDOB"
+            "dob": "https://schema.org/birthDate"
           },
          "fullName": { "@value": "Dr. P.I" },
          "homePage": { "@id": "https://www.stanford.edu/people/DrPI.html" }, 
@@ -49,7 +49,7 @@ As described in the model document, JSON-LD is used to add semantic content to i
 
 Here we have added JSON-LD `@context`, `@type`, and `@id` fields to provide semantic markup. The `@context` field maps JSON properties to properties in controlled vocabularies; the `@type` field indicates the semantic type of each instance; the `@id` field gives a unique identifier to the template instance; finally, as mentioned above, the `@value` or `@id` fields are used to store literal values. In the case of the `dob` field we specify that the value is a date using the [XML Schema](https://www.w3.org/TR/xmlschema-2/) `date` datatype.
 
-Essentially, we use JSON-LD to add type information to each template, element and field instance and to the JSON fields that they contain. In this example, the template instance is typed using the `Study` class in the [Radiation Oncology Ontology](https://bioportal.bioontology.org/ontologies/ROO) and the principal investigator instance is typed using the `Person` class in the [Schema.org](http://schema.org/) terminology. The `studyID`, `fullName` and `address` fields are also typed using terms from the Schema.org terminology - in this case using the `identifier` and `address` properties. The `homePage` field is typed using the `homepage` property from [FOAF](http://xmlns.com/foaf/spec/). Finally, the `pi` and `dob` fields are typed using IRIs from a user-defined terminology.  
+Essentially, we use JSON-LD to add type information to each template, element and field instance and to the JSON fields that they contain. In this example, the template instance is typed using the `Study` class in the [Radiation Oncology Ontology](https://bioportal.bioontology.org/ontologies/ROO) and the principal investigator instance is typed using the `Person` class in the [Schema.org](http://schema.org/) terminology. The `studyID`, `fullName`, `address`, and `dob` fields are also typed using terms from the Schema.org terminology - in this case using the `identifier`, `address` and `birthDate` properties. The `homePage` field is typed using the `homepage` property from [FOAF](http://xmlns.com/foaf/spec/). Finally, the `pi` fields is typed using an IRI from a user-defined terminology.  
 
 Note that JSON-LD also allows us to add datatype information to literal values by adding a JSON-LD `@type` field inside the field object. In the above example, we have indicated that the `dob` field must have a `date` value. While we have not explicitly added datatype information to the string-based fields `studyID`, `fullName`, and `address`, the types are implied here by convention. String-based fields default to the [XML Schema](https://www.w3.org/TR/xmlschema-2/) `string` datatype and numeric fields default to the `decimal` datatype.
 ### Instance Provenance Information
@@ -159,7 +159,7 @@ Here is an example of a complete CEDAR template instance containing a context de
             "fullName": "https://schema.org/name",
             "homePage": "http://xmlns.com/foaf/0.1/homepage",
             "address": "https://schema.org/address",
-            "dob": "https://myschema.org/property/hasDOB"
+            "dob": "https://schema.org/birthDate"
          },
          "fullName": { "@value": "Dr. P.I" },
          "homePage": { "@id": "http://xmlns.com/foaf/0.1/homepage" },
@@ -226,7 +226,7 @@ Here, for example, is a Turtle representation of the above template instance:
         schema:name "Dr. P.I" ;
         foaf:homepage <https://www.stanford.edu/people/DrPI.html> ;
         schema:address "Stanford, CA 94305, USA" ;
-        myschema:hasDOB "1999-01-01"^^xsd:date
+        schema:birthDate "1999-01-01"^^xsd:date
       ] .
 
 Useful online tools to perform this conversion include [JSON-LD Playground](http://json-ld.org/playground/) and the [EasyRDF Converter](http://www.easyrdf.org/converter).
