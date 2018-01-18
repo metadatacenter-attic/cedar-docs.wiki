@@ -1,4 +1,6 @@
-```These instructions are deprecated and are kept for reference only. We have adopted a [Docker-based installation process](https://github.com/metadatacenter/cedar-docker-deploy) that supersede these instructions.```
+_These instructions are deprecated and are kept for reference only. We have adopted a [Docker-based installation process](https://github.com/metadatacenter/cedar-docker-deploy) that supersede these instructions._
+
+
 
 ### Introduction
 
