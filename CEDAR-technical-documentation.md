@@ -5,7 +5,6 @@
 * [Processing CEDAR Metadata Instances](https://github.com/metadatacenter/cedar-docs/wiki/Processing-CEDAR-Template-Instances) Examples of how JSON Schema-based code generation tools can be used to read and write CEDAR metadata instances.
 
 ## Other Documentation
-* [CEDAR Install Guide](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-Server-Install-Guide) Instructions for installing a CEDAR server from scratch
 * [BioPortal API documentation](http://data.bioontology.org/documentation) CEDAR uses BioPortal for all terminology services
 * [CEDAR Project Proposal](http://metadatacenter.org/tools-training/outreach/cedar-proposal-text)
 * [CEDAR architecture diagram](https://github.com/metadatacenter/cedar-docs/blob/develop/diagrams/cedar_architecture/CEDAR%20Architecture.pdf) 
