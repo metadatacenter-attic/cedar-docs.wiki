@@ -1,3 +1,5 @@
+```These instructions are deprecated and are kept for reference only. We have adopted a [Docker-based installation process](https://github.com/metadatacenter/cedar-docker-deploy) that supersede these instructions.```
+
 ### Introduction
 
 The application is composed from several micro services. All services need to be installed, configured, and run separately.
