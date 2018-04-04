@@ -22,7 +22,7 @@ Note that you can also look at the JSON representing CEDAR resources by opening 
 
 ### Invoking the REST Endpoints
 
-You can try these endpoints interactively via the [Swagger https://swagger.io/]-generated pages, or you can use command line tools like ```curl```.
+You can try these endpoints interactively via the [Swagger](https://swagger.io/)-generated pages, or you can use command line tools like ```curl```.
 
 Here are some example ```curl``` commands you can try to retrieve templates and instances:
 
