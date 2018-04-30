@@ -24,3 +24,6 @@ Documentation for CEDAR team members.
 
 ## Books
 * [Stanford University Libraries online search tool](http://searchworks.stanford.edu/). It provides free online access to lots of books about Computer Science and Biomedical informatics relevant for CEDAR
+
+## Misc
+* Patching CEDAR resources
