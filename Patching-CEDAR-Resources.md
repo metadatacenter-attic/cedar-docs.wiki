@@ -45,7 +45,7 @@ The CEDAR developers should be able to find the input argument (a) and (b) in th
 
 ### 3. Analyze the report and create a list of resource ids that are invalid.
 
-a) At this point, I usually send the report from the server to my local computer through the `mail` application because I found it easier to do the text processing. This step is optional however if you can keep working on the server side.
+a) At this point, you can send the report from the server to your local computer through the `mail` application to make the report processing easier. This following step is optional if you can keep working on the server side.
 
 ```
 $ mail -s "Validation report" -a /tmp/template-report.txt first.last@stanford.edu
