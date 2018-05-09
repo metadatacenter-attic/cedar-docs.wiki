@@ -49,6 +49,7 @@ a) At this point, you can send the report from the server to your local computer
 
 ```
 $ mail -s "Validation report" -a /tmp/template-report.txt first.last@stanford.edu
+(Press CRTL+D to send)
 ```
 
 b) The validation report will contain a progress bar graphic, which you will ignore, and the validation error reporting. As an example, you might see texts like below:
