@@ -101,7 +101,7 @@ The CEDAR developers should be able to find the input argument (a) and (b) in th
 
 ### 5. Commit the fixes to MongoDB database
 
-If the patch engine doesn't report any errors (100% patching success) then you need to commit the fixes to MongoDB. The command below gives you an example of committing all the fixed templates in the `/tmp/template-patches` that start with "template-patched-" in the file name.
+The next step is to commit the patched resources to the backend system. The command below is an example of committing all the fixed templates in the `/tmp/template-patches` directory that start with "template-patched-" in the file name.
 ```
 (py34) $ pwd
 /srv/cedar/cedar-util/scripts
