@@ -123,7 +123,7 @@ This field identifies a resource that this resource was originally copied from, 
 </tr>
 </table>
 
-A JSON-LD `@context` field in an instance defines the `pav`, `oslc` and `schema` prefixes used by these fields. It also specifies that the `pav:createdBy`, `oslc:modifiedBy`, and `schema:isBasedOn` field value must be URIs, that the `pav:createdOn` and `pav:pastUpdatedOn` fields must by of type `xsd:dateTime`. The `xsd` prefix is also defined for the [XML Schema](https://www.w3.org/TR/xmlschema-2/) namespace.
+A JSON-LD `@context` field in an instance defines the `pav`, `oslc` and `schema` prefixes used by these fields. It also specifies that `pav:createdBy`, `oslc:modifiedBy`, `schema:isBasedOn`, and `pav:derivedFrom` field value must be URIs, and that the `pav:createdOn` and `pav:pastUpdatedOn` fields must by of type `xsd:dateTime`. The `xsd` prefix is also defined for the [XML Schema](https://www.w3.org/TR/xmlschema-2/) namespace.
 
     "@context": {
       "pav": "http://purl.org/pav/",
