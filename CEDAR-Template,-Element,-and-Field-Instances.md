@@ -54,7 +54,7 @@ Essentially, we use JSON-LD to add type information to each template, element an
 Note that JSON-LD also allows us to add datatype information to literal values by adding a JSON-LD `@type` field inside the field object. In the above example, we have indicated that the `dob` field must have a `date` value. While we have not explicitly added datatype information to the string-based fields `studyID`, `fullName`, and `address`, the types are implied here by convention. String-based fields default to the [XML Schema](https://www.w3.org/TR/xmlschema-2/) `string` datatype and numeric fields default to the `decimal` datatype.
 ### Instance Provenance Information
 
-CEDAR instances also contain provenance information. At present, CEDAR defines seven provenance fields. These fields are:
+CEDAR instances also contain provenance information. At present, CEDAR defines seven required provenance fields. These fields are:
 
 <table>
 <tr>
@@ -112,6 +112,17 @@ This is a URI-encoded field using an Open Services for Lifecycle Collaboration o
 </tr>
 </table>
 
+The following fields can optionally be included in instances:
+
+<table>
+<tr>
+<td>pav:derivedFrom</td>
+<td>
+This field identifies a resource that this resource was originally copied from, if any.
+</td>
+</tr>
+</table>
+
 A JSON-LD `@context` field in an instance defines the `pav`, `oslc` and `schema` prefixes used by these fields. It also specifies that the `pav:createdBy`, `oslc:modifiedBy`, and `schema:isBasedOn` field value must be URIs, that the `pav:createdOn` and `pav:pastUpdatedOn` fields must by of type `xsd:dateTime`. The `xsd` prefix is also defined for the [XML Schema](https://www.w3.org/TR/xmlschema-2/) namespace.
 
     "@context": {
@@ -123,12 +134,13 @@ A JSON-LD `@context` field in an instance defines the `pav`, `oslc` and `schema`
       "pav:createdOn": {  "@type": "xsd:dateTime" },
       "pav:lastUpdatedOn": {  "@type": "xsd:dateTime" }
       "pav:createdBy": { "@type": "@id" },
-      "schema:isBasedOn": { "@type": "@id" }
+      "schema:isBasedOn": { "@type": "@id" },
+      "pav:derivedFrom": { "@type": "@id" }
     }
 
 ### Example of Complete Template Instance 
 
-Here is an example of a complete CEDAR template instance containing a context definition, `@id` and `@type` fields, the `schema:isBasedOn`, `schema:name` and `schema:description` fields, the four CEDAR provenance fields, and the nested user-defined `studyID` field and `pi` element:
+Here is an example of a complete CEDAR template instance containing a context definition, `@id` and `@type` fields, the `schema:isBasedOn`, `schema:name` and `schema:description` fields, provenance fields, and the nested user-defined `studyID` field and `pi` element:
 
     {
       "@context": {
@@ -141,6 +153,7 @@ Here is an example of a complete CEDAR template instance containing a context de
         "pav:lastUpdatedOn": {  "@type": "xsd:dateTime" },
         "pav:createdBy": { "@type": "@id" },
         "schema:isBasedOn": { "@type": "@id" },
+        "pav:derivedFrom": { "@type": "@id" },
         "studyID": "https://schema.org/identifier",
         "pi": "https://myschema.org/property/hasPI"
       },
@@ -152,6 +165,7 @@ Here is an example of a complete CEDAR template instance containing a context de
       "pav:createdBy":  "https://repo.metadatacenter.org/users/6d21a887",
       "pav:lastUpdatedOn": "2016-06-29T10:58:26-0700",
       "oslc:modifiedBy": "https://repo.metadatacenter.org/users/6d21a887",
+      "pav:derivedFrom": "https://repo.metadatacenter.org/template_instances/7236",
       "schema:identifier": "SDY2",
       "pi": {
          "@type": "https://schema.org/Person",
