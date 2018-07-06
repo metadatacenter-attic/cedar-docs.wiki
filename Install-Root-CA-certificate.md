@@ -7,10 +7,10 @@ Point your browser to the corresponding URL for your environment:
 
 Click the link on the top of the page. The next steps differ for each OS and browser.
 
-###Firefox
+### Firefox
 A popup will be shown, displaying three checkboxes. Check all those, and click OK. You can visit the application now
 
-###Chrome or Safari on OS X
+### Chrome or Safari on OS X
 * The file will be saved.
 * Click or double click the saved file to open it.
 * The application called _Keychain Access_ will be launched.
