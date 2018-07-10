@@ -60,8 +60,8 @@ body {
   background-color: #073D46 !important;
 }
 ```
-On some occasions the site view did not update; toggling Live Preview seemed to take care of that.
+On some occasions the site view did not update live; some combination of making a trivial change to the code in the Stylus window, and toggling the Live Preview setting, seemed to take care of that.
 
-The "Applies to" field at the bottom should be set to (for example) `URLs starting with`followed by the complete URL, e.g., https://cedar.metadatacenter.org/. Other configurations are also possible.
+The "Applies to" field at the bottom should be set to (for example) `URLs starting with`followed by the complete URL, e.g., `https://cedar.metadatacenter.org/`. Other configurations are also possible.
 
 
