@@ -92,7 +92,7 @@ Interoperation with RDF and Linked Open Data is a core CEDAR goal.
 * [RDF to graph representation](http://rhizomik.net/html/redefer/rdf2svg-form/)
 
 ## HOW-TOs
-* [How to extract an ontology branch using ROBOT?](https://github.com/metadatacenter/cedar-docs/wiki/How-to-extract-a-branch-from-an-ontology-using-ROBOT%3F)
+* [How to extract an ontology branch using ROBOT?](https://github.com/metadatacenter/cedar-docs/wiki/How-to-extract-an-ontology-branch-using-ROBOT%3F)
 
 ## Collaborating and Related Websites
 
