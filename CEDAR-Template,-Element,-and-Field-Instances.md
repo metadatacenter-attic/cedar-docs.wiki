@@ -1,4 +1,6 @@
-This page describes the format of CEDAR's JSON-based metadata instances. Instructions for programmatically reading and writing these instances can be found [here](https://github.com/metadatacenter/cedar-docs/wiki/Processing-CEDAR-Template-Instances). Details of working with these instances via CEDAR's REST APIs can be found [here](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-REST-APIs).
+This page describes the format of CEDAR's JSON-based metadata instances. 
+
+Instructions for programmatically reading and writing these instances can be found [here](https://github.com/metadatacenter/cedar-docs/wiki/Processing-CEDAR-Template-Instances). Details of working with these instances via CEDAR's REST APIs can be found [here](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-REST-APIs).
 
 The CEDAR Repository Model specifies the structure of the three core CEDAR structural artifacts: _templates_, _elements_, and _fields_. (A paper describing this model can be found [here](https://metadatacenter.org/open-repository-model-acquiring-knowledge-about-scientific-experiments); a full specification of the model is available [here](https://metadatacenter.org/tools-training/outreach/cedar-template-model).) These three artifacts are represented using JSON Schema. The structure of the JSON instance derived from each artifact is constrained by the artifact's JSON Schema specification. The three corresponding instance types are _template instances_, _element instances_, and _field instances_.
 
@@ -6,7 +8,7 @@ While the specification of templates, elements, and fields is relatively complex
 
 ### Basic Template, Element, and Field Instances
 
-Template instances, element instances, and field instances are represented as JSON objects. Element and field nesting is handled using standard JSON object and field nesting. If a nested element or field instance is designed to hold multiple values then a JSON array is used. Fields are also represented as objects. Following JSON-LD their values are stored in a `@value` or `@id` fields inside that object, with the former being used for literal values and the latter for IRI values.
+Template instances, element instances, and field instances are represented as JSON objects. Element and field nesting is handled using standard JSON object and field nesting, respectively. If a nested element or field instance is designed to hold multiple values then a JSON array is used. Fields are also represented as objects. Following JSON-LD their values are stored in a `@value` or `@id` fields inside that object, with the former being used for literal values and the latter for IRI values.
 
 For example, if we have a template representing a study containing a study ID field and a nested template element describing a principal investigator, a conforming instance could look as follows:
 
