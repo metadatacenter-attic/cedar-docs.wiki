@@ -14,16 +14,35 @@ To use this Nexus server for releases create a Maven settings file (typically lo
         <profile>
           <id>bmir</id>
 
-          <repositories>
-            <repository>
-              <id>bmir-nexus-snapshots</id>
-              <url>https://nexus.bmir.stanford.edu/repository/snapshots</url>
-            </repository>
-            <repository>
-              <id>bmir-nexus-releases</id>
-              <url>https://nexus.bmir.stanford.edu/repository/releases</url>
-            </repository>
-          </repositories>
+        <repository>
+          <id>bmir-nexus-snapshots</id>
+          <url>https://nexus.bmir.stanford.edu/repository/snapshots</url>
+          <releases>
+            <enabled>false</enabled>
+            <updatePolicy>always</updatePolicy>
+            <checksumPolicy>warn</checksumPolicy>
+          </releases>
+          <snapshots>
+            <enabled>true</enabled>
+            <updatePolicy>never</updatePolicy>
+            <checksumPolicy>fail</checksumPolicy>
+          </snapshots>
+        </repository>
+
+        <repository>
+          <id>bmir-nexus-releases</id>
+          <url>https://nexus.bmir.stanford.edu/repository/releases</url>
+          <releases>
+            <enabled>true</enabled>
+            <updatePolicy>always</updatePolicy>
+            <checksumPolicy>warn</checksumPolicy>
+          </releases>
+          <snapshots>
+            <enabled>false</enabled>
+            <updatePolicy>never</updatePolicy>
+            <checksumPolicy>fail</checksumPolicy>
+          </snapshots>
+        </repository>
     
         </profile>
     
