@@ -26,4 +26,5 @@ Documentation for CEDAR team members.
 * [Stanford University Libraries online search tool](http://searchworks.stanford.edu/). It provides free online access to lots of books about Computer Science and Biomedical informatics relevant for CEDAR
 
 ## Misc
+* [Validating CEDAR resources](https://github.com/metadatacenter/cedar-docs/wiki/Validating-CEDAR-Resources) demonstrates how to run the validation script in the server
 * [Patching CEDAR resources](https://github.com/metadatacenter/cedar-docs/wiki/Patching-CEDAR-Resources) demonstrates the patching workflow used to fix resources at the staging or production server
