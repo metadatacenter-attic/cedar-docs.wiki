@@ -52,13 +52,10 @@ $ mail -s "Validation report" -a /tmp/template-report.txt your.email@stanford.ed
 b) The validation report will contain a progress bar graphic, which you will ignore, and the validation error summary. As an example, you might see some text like below:
 ```
 ...
-Validating (242/245): |########################################################################--| 98% Complete [f7b40a2f]
-
-Validating (243/245): |#########################################################################-| 99% Complete [f7b8546f]
-
-Validating (244/245): |#########################################################################-| 99% Complete [fcd26b1d]
-
-Validating (245/245): |##########################################################################| 100% Complete [fd1c7f55]
+Validating (242/245): |##########################################################--| 98% Complete [f7b40a2f]
+Validating (243/245): |###########################################################-| 99% Complete [f7b8546f]
+Validating (244/245): |###########################################################-| 99% Complete [fcd26b1d]
+Validating (245/245): |############################################################| 100% Complete [fd1c7f55]
 Found 1 validation error(s).
 Details: {
   "object has missing required properties (['bibo:status','pav:version']) at /": [
