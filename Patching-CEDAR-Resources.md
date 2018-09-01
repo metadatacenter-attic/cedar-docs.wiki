@@ -6,7 +6,7 @@
 Go to cedar-util module (`goutil`) and switch the directory to `script/mongodb` where you will find a script called `mongo-rename.py`. Follow the instruction below:
 
 ```
-(py34) $ python mongo-rename.py
+(py34)$ python mongo-rename.py
 
 Please choose an option:
 1. List my MongoDB databases
@@ -35,9 +35,9 @@ Please choose an option:
 
 The command below gives you and example of running the validation script to check all the templates. 
 ```
-(py34) $ pwd
+(py34)$ pwd
 /srv/cedar/cedar-util/scripts
-(py34) $ python cedar-validator.py -t template --input-mongodb=cedar > /tmp/template-report.txt
+(py34)$ python cedar-validator.py -t template --input-mongodb=cedar > /tmp/template-report.txt
 ```
 
 ### 3. Analyze the report and create a list of resource ids that are invalid.
@@ -83,9 +83,9 @@ d) Copy the list from your local computer and paste it back to the server by cre
 
 The command below gives you an example of running the patch script to fix all the templates in the staging server by taking into account the invalid templates in `/tmp/template.list`, setting the new schema version to 1.4.0 and storing the fixed templates to `/tmp/template-patches`
 ```
-(py34) $ pwd
+(py34)$ pwd
 /srv/cedar/cedar-util/scripts
-(py34 $ python cedar-patch.py -t template \
+(py34)$ python cedar-patch.py -t template \
 --input-mongodb=cedar --filter=/tmp/template.list \
 --output-dir=/tmp/template-patches --set-model-version=1.4.0 
 ```
@@ -94,9 +94,9 @@ The command below gives you an example of running the patch script to fix all th
 
 The next step is to commit the patched resources to the backend system. The command below is an example of committing all the fixed templates in the `/tmp/template-patches` directory that start with "template-patched-" in the file name.
 ```
-(py34) $ pwd
+(py34)$ pwd
 /srv/cedar/cedar-util/scripts
-(py34 $ python commit-patch.py -t template \
+(py34)$ python commit-patch.py -t template \
 --patch-dir=/tmp/template-patches \
 --patch-list=/tmp/template.list  \
 --use-patches-with-prefix="template-patched-"
