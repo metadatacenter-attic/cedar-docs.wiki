@@ -33,26 +33,23 @@ Please choose an option:
 
 ### 2. Run the `cedar-validator.py` and get the validation report.
 
-The command below gives you and example of running the validation script to check all the templates in the staging server. 
+The command below gives you and example of running the validation script to check all the templates. 
 ```
 (py34) $ pwd
 /srv/cedar/cedar-util/scripts
-(py34) $ python cedar-validator.py -s staging -t template \
---mongodb-connection="(a)" --validation-apikey="(b)" \
---input-mongodb=cedar > /tmp/template-report.txt
+(py34) $ python cedar-validator.py -t template --input-mongodb=cedar > /tmp/template-report.txt
 ```
-The CEDAR developers should be able to find the input argument (a) and (b) in the team's internal documentation.
 
 ### 3. Analyze the report and create a list of resource ids that are invalid.
 
-a) At this point, you can send the report from the server to your local computer through the `mail` application to make the report processing easier. This following step is optional if you can keep working on the server side.
+a) At this point, you can send the report from the server to your local computer through the `mail` application to make the report processing easier. This following step is optional if you are comfortable working on the server machine.
 
 ```
-$ mail -s "Validation report" -a /tmp/template-report.txt first.last@stanford.edu
+$ mail -s "Validation report" -a /tmp/template-report.txt your.email@stanford.edu
 (Press CRTL+D to send)
 ```
 
-b) The validation report will contain a progress bar graphic, which you will ignore, and the validation error reporting. As an example, you might see texts like below:
+b) The validation report will contain a progress bar graphic, which you will ignore, and the validation error summary. As an example, you might see some text like below:
 ```
 ...
 Validating (242/245): |########################################################################--| 98% Complete [f7b40a2f]
@@ -91,13 +88,10 @@ The command below gives you an example of running the patch script to fix all th
 ```
 (py34) $ pwd
 /srv/cedar/cedar-util/scripts
-(py34 $ python cedar-patch.py -s staging -t template \
---mongodb-connection="(a)" --validation-apikey="(b)" \
---input-mongodb=cedar --model-version=1.4.0 \
---output-dir=/tmp/template-patches/ \
---lookup=/tmp/template.list
+(py34 $ python cedar-patch.py -t template \
+--input-mongodb=cedar --filter=/tmp/template.list \
+--output-dir=/tmp/template-patches --set-model-version=1.4.0 
 ```
-The CEDAR developers should be able to find the input argument (a) and (b) in the team's internal documentation.
 
 ### 5. Commit the fixes to MongoDB database
 
@@ -106,9 +100,7 @@ The next step is to commit the patched resources to the backend system. The comm
 (py34) $ pwd
 /srv/cedar/cedar-util/scripts
 (py34 $ python commit-patch.py -t template \
---mongodb-connection="(a)" \
---patch-dir /tmp/template-patches \
---lookup=/tmp/template.list  \
---patch-prefix="template-patched-"
+--patch-dir=/tmp/template-patches \
+--patch-list=/tmp/template.list  \
+--use-patches-with-prefix="template-patched-"
 ```
-The CEDAR developers should be able to find the input argument (a) in the team's internal documentation.
