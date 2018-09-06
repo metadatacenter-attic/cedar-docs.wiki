@@ -20,7 +20,7 @@ Enter the name of the DB that you want to copy:
 >> cedar
 
 Enter the name of the new database (copy of 'cedar'):
->> cedar-old_4_30_2018
+>> cedar-copy-2018-09-06
 
 Please choose an option:
 1. List my MongoDB databases
