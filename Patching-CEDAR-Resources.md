@@ -99,5 +99,6 @@ The next step is to commit the patched resources to the backend system. The comm
 (py34)$ python commit-patch.py -t template \
 --patch-dir=/tmp/template-patches \
 --patch-list=/tmp/template.list  \
+--input-mongodb=cedar \
 --use-patches-with-prefix="template-patched-"
 ```
