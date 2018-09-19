@@ -81,13 +81,13 @@ d) Copy the list from your local computer and paste it back to the server by cre
 
 ### 4. Run `cedar-patch.py` to fix all those invalid resources
 
-The command below gives you an example of running the patch script to fix all the templates in the staging server by taking into account the invalid templates in `/tmp/template.list`, setting the new schema version to 1.4.0 and storing the fixed templates to `/tmp/template-patches`
+The command below gives you an example of running the patch script to fix all the templates in the staging server by taking into account the invalid templates in `/tmp/template.list` and storing the fixed templates to `/tmp/template-patches`
 ```
 (py34)$ pwd
 /srv/cedar/cedar-util/scripts
 (py34)$ python cedar-patch.py -t template \
 --input-mongodb=cedar --filter=/tmp/template.list \
---output-dir=/tmp/template-patches --set-model-version=1.4.0 
+--output-dir=/tmp/template-patches 
 ```
 
 ### 5. Commit the fixes to MongoDB database
