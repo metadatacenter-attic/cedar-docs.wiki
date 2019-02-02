@@ -1,4 +1,4 @@
-CEDAR's Value Recommender is a metadata recommendation system that **helps users to fill out metadata templates with the most appropriate values**. The system takes advantage of associations among the values in existing metadata to suggest context-sensitive values when authoring new metadata. The system makes “context-sensitive” recommendations by finding and applying patterns in the previously entered values of all the recommendation-enabled fields. CEDAR's Value Recommender is integrated in the CEDAR Workbench [1] and it can also be invoked programmatically through its API [2].
+CEDAR's Value Recommender is a metadata recommendation system that **helps users to fill out metadata templates with the most appropriate values**. The system takes advantage of associations among the values in existing metadata to suggest context-sensitive values when authoring new metadata. The system makes “context-sensitive” recommendations by finding and applying patterns in the previously entered values of all the recommendation-enabled fields. CEDAR's Value Recommender is integrated in the [CEDAR Workbench](https://cedar.metadatacenter.org) and it can also be invoked programmatically through  [its API](https://valuerecommender.metadatacenter.org/api).
 
 This document describes the steps to enable recommendations for templates and use them to quickly and accurately create new metadata.
 
@@ -28,7 +28,7 @@ Fig. 2. Screenshot of the Metadata Editor for the Experiment template. The user 
 ### Can I enable suggestions for text fields whose values have been restricted to terms from ontologies?
 Yes. CEDAR’s Value Recommender works both for plain text values and ontology terms.
 ### Can I access the source code?
-Yes. The source code of CEDAR’s Value Recommender is open source and available on GitHub [3].
+Yes. The source code of CEDAR’s Value Recommender is open source and (available on GitHub (https://github.com/metadatacenter/cedar-valuerecommender-server).
 ### How does CEDAR’s Value Recommender work?
 The system is based on a well-established data mining method known as association rule mining to generate real-time suggestions based on analyses of previously entered metadata. A paper describing this method in detail will be available soon.
 ### Will recommendations still work if I modify the template after metadata is collected?
@@ -36,18 +36,8 @@ No, they will not. To modify a template with existing metadata, you must create 
 ### Can I use recommendations based on metadata from other CEDAR templates?
 Not yet, although we are investigating this as a possible enhancement.
 What are the technologies behind CEDAR’s Value Recommender?
-CEDAR's Value Recommender has been implemented in Java. The system uses the Dropwizard framework [4] to provide a REST-based API that is used by the Metadata Editor and can also be used directly by third-party applications. The rule extraction process is performed using the Java API of the WEKA (Waikato Environment for Knowledge Analysis) data mining software [5]. All metadata for a particular template are transformed to WEKA's ARFF (Attribute-Relation File Format). The association rules are extracted using the Apriori algorithm, which is commonly used in association rule mining.
+CEDAR's Value Recommender has been implemented in Java. The system uses the [Dropwizard framework](https://www.dropwizard.io) to provide a REST-based API that is used by the Metadata Editor and can also be used directly by third-party applications. The rule extraction process is performed using the Java API of [WEKA data mining software](https://www.cs.waikato.ac.nz/ml/weka). All metadata for a particular template are transformed to WEKA's ARFF (Attribute-Relation File Format). The association rules are extracted using the Apriori algorithm, which is commonly used in association rule mining.
 ### How should I cite this work?
 A paper describing CEDAR’s Value Recommender will be available soon. In the meantime, you can cite our initial version of our recommendation method as follows:
 
 ﻿Martínez-Romero, M., O’Connor, M. J., Shankar, R., Panahiazar, M., Willrett, D., Egyedi, A. L., Gevaert, O., Graybeal, J., Musen, M. A. Fast and accurate metadata authoring using ontology-based recommendations. Proceedings of AMIA 2017 Annual Symposium. 2017. p. 1265–74.
-## References
-[1] [https://cedar.metadatacenter.org](https://cedar.metadatacenter.org)
-
-[2] [https://valuerecommender.metadatacenter.org/api](https://valuerecommender.metadatacenter.org/api)
-
-[3] [https://github.com/metadatacenter/cedar-valuerecommender-server](https://github.com/metadatacenter/cedar-valuerecommender-server)
-
-[4] [https://www.dropwizard.io](https://www.dropwizard.io)
-
-[5] [https://www.cs.waikato.ac.nz/ml/weka](https://www.cs.waikato.ac.nz/ml/weka)
