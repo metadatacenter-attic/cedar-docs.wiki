@@ -37,7 +37,7 @@ _Fig. 2. Screenshot of the Metadata Editor for the Experiment template. The user
 ### Can I enable suggestions for text fields whose values have been restricted to terms from ontologies?
 Yes. CEDAR’s Value Recommender works both for plain text values and ontology terms.
 ### Can I access the source code?
-Yes. The source code of CEDAR’s Value Recommender is open source and [available on GitHub(https://github.com/metadatacenter/cedar-valuerecommender-server).
+Yes. The source code of CEDAR’s Value Recommender is open source and [available on GitHub](https://github.com/metadatacenter/cedar-valuerecommender-server).
 ### How does CEDAR’s Value Recommender work?
 The system is based on a well-established data mining method known as association rule mining to generate real-time suggestions based on analyses of previously entered metadata. A paper describing this method in detail will be available soon.
 ### Will recommendations still work if I modify the template after metadata is collected?
