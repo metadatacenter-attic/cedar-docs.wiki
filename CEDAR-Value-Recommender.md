@@ -14,7 +14,7 @@ Metadata suggestions are disabled by default. When creating your template, you c
 
 Once the template has been saved, users can start filling it metadata and getting recommendations. At least one saved metadata instance must exist for a template before recommendations are generated. To fill out the metadata for a template with recommendations the user proceeds as for any other template:
 
-4. In the line listing the template, click on the metadata tag (<img src=_https://github.com/metadatacenter/cedar-docs/blob/master/figures/value-recommender-guide/metadata.png_ alt=_Metadata Tag_ align=_top_>). This will generate a form to fill out the metadata. Alternatively, you can select your template and click on the template options menu (displayed as three vertical dots), choosing _Populate_ to start entering metadata for the template.
+4. In the line listing the template, click on the metadata tag (<img src="https://github.com/metadatacenter/cedar-docs/blob/master/figures/value-recommender-guide/metadata.png" alt="Metadata Tag" align="top">). This will generate a form to fill out the metadata. Alternatively, you can select your template and click on the template options menu (displayed as three vertical dots), choosing _Populate_ to start entering metadata for the template.
 5. Click on any field that is configured to support recommendations. You will receive a list of value recommendations presented as a drop-down. 
 ## Example 
 Suppose we have an _Experiment_ template with three fields:
