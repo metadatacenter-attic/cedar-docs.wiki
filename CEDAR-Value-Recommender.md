@@ -5,16 +5,16 @@ This document describes the steps to enable recommendations for templates and us
 
 ## Getting started
 Metadata suggestions are disabled by default. When creating your template, you can enable suggestions by following these steps:
-Log in to the CEDAR Workbench [1] and create a new template.
-Add a new field to the template and use the “Suggestions” setting to enable recommendations for it. Note that:
-The “Suggestions” tab is only available for fields of type “text”.
-You must enable suggestions for a minimum of two fields in the template.
-The Value Recommender will make recommendations only when it can see a pattern worth recommending, which means there must be many repeated values in a field. Thus, fields with controlled vocabularies, or with relatively few likely choices, are the best candidates for recommendations.
-Save the template and click on the arrow located on the top left corner of the screen to exit the Template Designer.
+1. Log in to the [CEDAR Workbench](https://cedar.metadatacenter.org) and create a new template.
+2. Add a new field to the template and use the "Suggestions" setting to enable recommendations for it. Note that:
+   - The "Suggestions" tab is only available for fields of type "text".
+   - You must enable suggestions for a minimum of two fields in the template.
+   - The Value Recommender will make recommendations only when it can see a pattern worth recommending, which means there must be many repeated values in a field. Thus, fields with controlled vocabularies, or with relatively few likely choices, are the best candidates for recommendations.
+3. Save the template and click on the arrow located on the top left corner of the screen to exit the Template Designer.
 
 Once the template has been saved, users can start filling it metadata and getting recommendations. At least one saved metadata instance must exist for a template before recommendations are generated. To fill out the metadata for a template with recommendations the user proceeds as for any other template:
-In the line listing the template, click on the ‘metadata’ tag (). This will generate a form to fill out the metadata. Alternatively, you can select your template and click on the template options menu (displayed as three vertical dots), choosing “Populate” to start entering metadata for the template.
-Click on any field that is configured to support recommendations. You will receive a list of value recommendations presented as a drop-down. 
+4. In the line listing the template, click on the metadata tag ![Metadata tag](https://github.com/metadatacenter/cedar-docs/blob/master/figures/value-recommender-guide/metadata.png). This will generate a form to fill out the metadata. Alternatively, you can select your template and click on the template options menu (displayed as three vertical dots), choosing "Populate" to start entering metadata for the template.
+5. Click on any field that is configured to support recommendations. You will receive a list of value recommendations presented as a drop-down. 
 ## Example 
 Suppose we have an “Experiment” template with three fields: (1) an “experiment ID” field that stores the identifier of the experiment; (2) a “tissue” field that captures the type of tissue tested in the experiment, and (3) a “disease” field to enter the disease of interest. Fig. 1 shows the template in the Template Designer and the “Suggestions” setting for the field “tissue”. Suppose that the user enabled suggestions for the fields “tissue” and “disease”.
 
