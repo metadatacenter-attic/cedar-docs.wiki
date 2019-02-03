@@ -4,12 +4,15 @@
 * [Getting Started with CEDAR REST APIs](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-REST-APIs). Instructions for interacting with CEDAR REST services
 * [Processing CEDAR Metadata Instances](https://github.com/metadatacenter/cedar-docs/wiki/Processing-CEDAR-Template-Instances). Examples of how JSON Schema-based code generation tools can be used to read and write CEDAR metadata instances.
 
+## User Guides
+* [CEDAR User Guide](https://metadatacenter.github.io/cedar-manual/). This is the main user guide for the CEDAR system.
+* [CEDAR Value Recommender](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-Value-Recommender). Quick user's guide that describes the steps to enable recommendations for templates and use them to quickly and accurately create new metadata.
+
 ## Other Documentation
 * [BioPortal API documentation](http://data.bioontology.org/documentation). CEDAR uses BioPortal for all terminology services.
 * [CEDAR Project Proposal](http://metadatacenter.org/tools-training/outreach/cedar-proposal-text)
 * [CEDAR architecture diagram](https://github.com/metadatacenter/cedar-docs/blob/develop/diagrams/cedar_architecture/CEDAR%20Architecture.pdf)
 * [CEDAR Revision History](https://github.com/metadatacenter/cedar-project/releases)
-* [CEDAR Value Recommender](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-Value-Recommender). Quick user's guide that describes the steps to enable recommendations for templates and use them to quickly and accurately create new metadata.
 
 ## Tools
 
