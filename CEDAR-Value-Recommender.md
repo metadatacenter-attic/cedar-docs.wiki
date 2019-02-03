@@ -6,25 +6,30 @@ This document describes the steps to enable recommendations for templates and us
 ## Getting started
 Metadata suggestions are disabled by default. When creating your template, you can enable suggestions by following these steps:
 1. Log in to the [CEDAR Workbench](https://cedar.metadatacenter.org) and create a new template.
-2. Add a new field to the template and use the "Suggestions" setting to enable recommendations for it. Note that:
-   - The "Suggestions" tab is only available for fields of type "text".
+2. Add a new field to the template and use the _Suggestions_ setting to enable recommendations for it. Note that:
+   - The _Suggestions_ tab is only available for fields of type _text_.
    - You must enable suggestions for a minimum of two fields in the template.
    - The Value Recommender will make recommendations only when it can see a pattern worth recommending, which means there must be many repeated values in a field. Thus, fields with controlled vocabularies, or with relatively few likely choices, are the best candidates for recommendations.
 3. Save the template and click on the arrow located on the top left corner of the screen to exit the Template Designer.
 
 Once the template has been saved, users can start filling it metadata and getting recommendations. At least one saved metadata instance must exist for a template before recommendations are generated. To fill out the metadata for a template with recommendations the user proceeds as for any other template:
-4. In the line listing the template, click on the metadata tag (<img src="https://github.com/metadatacenter/cedar-docs/blob/master/figures/value-recommender-guide/metadata.png" alt="Metadata Tag" align="top">). This will generate a form to fill out the metadata. Alternatively, you can select your template and click on the template options menu (displayed as three vertical dots), choosing "Populate" to start entering metadata for the template.
+
+4. In the line listing the template, click on the metadata tag (<img src=_https://github.com/metadatacenter/cedar-docs/blob/master/figures/value-recommender-guide/metadata.png_ alt=_Metadata Tag_ align=_top_>). This will generate a form to fill out the metadata. Alternatively, you can select your template and click on the template options menu (displayed as three vertical dots), choosing _Populate_ to start entering metadata for the template.
 5. Click on any field that is configured to support recommendations. You will receive a list of value recommendations presented as a drop-down. 
 ## Example 
-Suppose we have an “Experiment” template with three fields: (1) an “experiment ID” field that stores the identifier of the experiment; (2) a “tissue” field that captures the type of tissue tested in the experiment, and (3) a “disease” field to enter the disease of interest. Fig. 1 shows the template in the Template Designer and the “Suggestions” setting for the field “tissue”. Suppose that the user enabled suggestions for the fields “tissue” and “disease”.
+Suppose we have an _Experiment_ template with three fields:
+
+- An _experiment_ ID field that stores the identifier of the experiment.
+- A _tissue_ field that captures the type of tissue tested in the experiment. 
+- A _disease_ field to enter the disease of interest. Fig. 1 shows the template in the Template Designer and the _Suggestions_ setting for the field _tissue_. Suppose that the user enabled suggestions for the fields _tissue_ and _disease_.
 
 ![Screenshot of CEDAR’s Template Designer that shows an Experiment template with three fields](https://github.com/metadatacenter/cedar-docs/blob/master/figures/value-recommender-guide/fig1.png)
-_Fig. 1. Screenshot of CEDAR’s Template Designer that shows an Experiment template with three fields: experiment ID, tissue, and disease. The user has clicked on the “tissue” field and enabled metadata recommendations for the field using the “Suggestions” tab._
+_Fig. 1. Screenshot of CEDAR’s Template Designer that shows an Experiment template with three fields: experiment ID, tissue, and disease. The user has clicked on the _tissue_ field and enabled metadata recommendations for the field using the _Suggestions_ tab._
 
-Fig. 2 shows a screenshot of the Metadata Editor for a template generated from the Experiment template. The user entered the value “skin” for the field “tissue” and is about to enter a value for the field “disease”. In this case, the editor shows four suggested values: “skin ulcer”, “atopic dermatitis”, “melanoma”, “psoriasis”. The percentage shown between brackets next to each suggestion represents the strength of the recommendation. The recommendations provided by the system are context-sensitive, meaning that the values predicted for the “disease” field are generated and ranked based on the value entered for the “tissue” field. In this case, the four values suggested by the system are useful, since all of them are diseases that affect the skin.
+Fig. 2 shows a screenshot of the Metadata Editor for a template generated from the Experiment template. The user entered the value _skin_ for the field _tissue_ and is about to enter a value for the field _disease_. In this case, the editor shows four suggested values: _skin ulcer_, _atopic dermatitis_, _melanoma_, _psoriasis_. The percentage shown between brackets next to each suggestion represents the strength of the recommendation. The recommendations provided by the system are context-sensitive, meaning that the values predicted for the _disease_ field are generated and ranked based on the value entered for the _tissue_ field. In this case, the four values suggested by the system are useful, since all of them are diseases that affect the skin.
 
 ![Screenshot of the Metadata Editor for a template generated from the Experiment template](https://github.com/metadatacenter/cedar-docs/blob/master/figures/value-recommender-guide/fig2.png)
-_Fig. 2. Screenshot of the Metadata Editor for the Experiment template. The user entered the value “skin” for the field “tissue” and is about to enter a value for the “disease” field. The recommendations system analyzes the CEDAR metadata repository on real time and suggests four diseases that affect the skin._
+_Fig. 2. Screenshot of the Metadata Editor for the Experiment template. The user entered the value _skin_ for the field _tissue_ and is about to enter a value for the _disease_ field. The recommendations system analyzes the CEDAR metadata repository on real time and suggests four diseases that affect the skin._
 
 ## Frequently Asked Questions
 ### Can I enable suggestions for text fields whose values have been restricted to terms from ontologies?
