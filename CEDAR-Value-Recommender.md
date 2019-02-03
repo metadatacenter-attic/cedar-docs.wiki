@@ -21,7 +21,9 @@ Suppose we have an _Experiment_ template with three fields:
 
 - An _experiment_ ID field that stores the identifier of the experiment.
 - A _tissue_ field that captures the type of tissue tested in the experiment. 
-- A _disease_ field to enter the disease of interest. Fig. 1 shows the template in the Template Designer and the _Suggestions_ setting for the field _tissue_. Suppose that the user enabled suggestions for the fields _tissue_ and _disease_.
+- A _disease_ field to enter the disease of interest. 
+
+Fig. 1 shows the template in the Template Designer and the _Suggestions_ setting for the field _tissue_. Suppose that the user enabled suggestions for the fields _tissue_ and _disease_.
 
 ![Screenshot of CEDAR’s Template Designer that shows an Experiment template with three fields](https://github.com/metadatacenter/cedar-docs/blob/master/figures/value-recommender-guide/fig1.png)
 _Fig. 1. Screenshot of CEDAR’s Template Designer that shows an Experiment template with three fields: experiment ID, tissue, and disease. The user has clicked on the _tissue_ field and enabled metadata recommendations for the field using the _Suggestions_ tab._
