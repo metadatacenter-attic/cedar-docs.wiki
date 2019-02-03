@@ -1,14 +1,14 @@
 ## Quick Start Developer Guides 
-* [CEDAR Repository Model](https://metadatacenter.org/tools-training/outreach/cedar-template-model) This document describes the CEDAR repository model, which defines the representation of all CEDAR metadata artifacts, such as templates, elements, fields and the metadata instances themselves. More formally we have written [a paper describing this model](https://metadatacenter.org/open-repository-model-acquiring-knowledge-about-scientific-experiments). 
-* [CEDAR Metadata Instances](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-Template,-Element,-and-Field-Instances) Description of the format of metadata instances in the CEDAR repository.
-* [Getting Started with CEDAR REST APIs](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-REST-APIs) Instructions for interacting with CEDAR REST services
-* [Processing CEDAR Metadata Instances](https://github.com/metadatacenter/cedar-docs/wiki/Processing-CEDAR-Template-Instances) Examples of how JSON Schema-based code generation tools can be used to read and write CEDAR metadata instances.
+* [CEDAR Repository Model](https://metadatacenter.org/tools-training/outreach/cedar-template-model). This document describes the CEDAR repository model, which defines the representation of all CEDAR metadata artifacts, such as templates, elements, fields and the metadata instances themselves. More formally we have written [a paper describing this model](https://metadatacenter.org/open-repository-model-acquiring-knowledge-about-scientific-experiments). 
+* [CEDAR Metadata Instances](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-Template,-Element,-and-Field-Instances). Description of the format of metadata instances in the CEDAR repository.
+* [Getting Started with CEDAR REST APIs](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-REST-APIs). Instructions for interacting with CEDAR REST services
+* [Processing CEDAR Metadata Instances](https://github.com/metadatacenter/cedar-docs/wiki/Processing-CEDAR-Template-Instances). Examples of how JSON Schema-based code generation tools can be used to read and write CEDAR metadata instances.
 * [CEDAR Value Recommender](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-Value-Recommender). Quick user's guide that describes the steps to enable recommendations for templates and use them to quickly and accurately create new metadata.
 
 ## Other Documentation
-* [BioPortal API documentation](http://data.bioontology.org/documentation) CEDAR uses BioPortal for all terminology services
+* [BioPortal API documentation](http://data.bioontology.org/documentation). CEDAR uses BioPortal for all terminology services.
 * [CEDAR Project Proposal](http://metadatacenter.org/tools-training/outreach/cedar-proposal-text)
-* [CEDAR architecture diagram](https://github.com/metadatacenter/cedar-docs/blob/develop/diagrams/cedar_architecture/CEDAR%20Architecture.pdf) 
+* [CEDAR architecture diagram](https://github.com/metadatacenter/cedar-docs/blob/develop/diagrams/cedar_architecture/CEDAR%20Architecture.pdf)
 * [CEDAR Revision History](https://github.com/metadatacenter/cedar-project/releases)
 
 ## Tools
@@ -18,10 +18,10 @@ General-purpose links to the tools that we use for developing our system.
 ### Team collaboration tools
 
 (Links are to our the general site. See the Team page for links to our accounts.)
-* [Waffle](https://waffle.io/) Used for tracking all CEDAR development tasks.
-* [GitHub Developer Wiki](https://github.com/) Developer-centric CEDAR wiki.
-* [Box](https://box.com/) Used for discussions, meeting minutes and document exchange
-* [Google Drive](https://drive.google.com/) Used for document authoring; completed documents are transferred to Box, public documents are made visible to all via Google Drive.
+* [Waffle](https://waffle.io/). Used for tracking all CEDAR development tasks.
+* [GitHub Developer Wiki](https://github.com/). Developer-centric CEDAR wiki.
+* [Box](https://box.com/). Used for discussions, meeting minutes and document exchange
+* [Google Drive](https://drive.google.com/). Used for document authoring; completed documents are transferred to Box, public documents are made visible to all via Google Drive.
 * [Slack](https://slack.com/). Used for development discussions
 * [Basecamp](https://basecamp.com/). Used for communication with external collaborators.
 
@@ -53,8 +53,8 @@ General-purpose links to the tools that we use for developing our system.
 
 Publicly available documentation about the project. 
 
-* [Metadatacenter Developer Documentation](http://metadatacenter.github.io/) Main GitHub entry point for developer documentation
-* [CEDAR Git Workflow](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-Git-workflow) The CEDAR development team uses the Git-Flow model
+* [Metadatacenter Developer Documentation](http://metadatacenter.github.io/). Main GitHub entry point for developer documentation
+* [CEDAR Git Workflow](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-Git-workflow). The CEDAR development team uses the Git-Flow model
 
 ### Code
 
