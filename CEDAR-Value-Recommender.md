@@ -42,9 +42,7 @@ Yes. The source code of CEDAR’s Value Recommender is open source and [availabl
 The system is based on a well-established data mining method known as association rule mining to generate real-time suggestions based on analyses of previously entered metadata. A paper describing this method in detail will be available soon.
 ### Will recommendations still work if I modify the template after metadata is collected?
 No, they will not. To modify a template with existing metadata, you must create a new template version. The recommendations for the previous template version will be applied to any metadata created from that previous template, and metadata for the new template version will be based on metadata created for that version.
-### Can I use recommendations based on metadata from other CEDAR templates?
-Not yet, although we are investigating this as a possible enhancement.
-What are the technologies behind CEDAR’s Value Recommender?
+### What are the technologies behind CEDAR’s Value Recommender?
 CEDAR's Value Recommender has been implemented in Java. The system uses the [Dropwizard framework](https://www.dropwizard.io) to provide a REST-based API that is used by the Metadata Editor and can also be used directly by third-party applications. The rule extraction process is performed using the Java API of [WEKA data mining software](https://www.cs.waikato.ac.nz/ml/weka). All metadata for a particular template are transformed to WEKA's ARFF (Attribute-Relation File Format). The association rules are extracted using the Apriori algorithm, which is commonly used in association rule mining.
 ### How should I cite this work?
 A paper describing CEDAR’s Value Recommender will be available soon. In the meantime, you can cite our initial version of our recommendation method as follows:
