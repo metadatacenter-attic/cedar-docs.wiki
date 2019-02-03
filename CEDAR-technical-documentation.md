@@ -6,7 +6,7 @@
 
 ## User Guides
 * [CEDAR User Guide](https://metadatacenter.github.io/cedar-manual/). This is the main user guide for the CEDAR system.
-* [CEDAR Value Recommender](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-Value-Recommender). Quick user's guide that describes the steps to enable recommendations for templates and use them to quickly and accurately create new metadata.
+* [CEDAR Value Recommender](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-Value-Recommender). This short guide describes the steps to enable recommendations for templates and use them to quickly and accurately create new metadata.
 
 ## Other Documentation
 * [BioPortal API documentation](http://data.bioontology.org/documentation). CEDAR uses BioPortal for all terminology services.
