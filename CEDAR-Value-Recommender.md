@@ -5,7 +5,7 @@ This document describes the steps to enable recommendations for templates and us
 
 ## Getting started
 Metadata suggestions are disabled by default. When creating your template, you can enable suggestions by following these steps:
-1. Log in to the [CEDAR Workbench](https://cedar.metadatacenter.org), navigate to the folder where you want to create your new template, click on the "New+" button, located on the top-left corner of the screen, and select "Template" to start creating your template.
+1. Log in to the [CEDAR Workbench](https://cedar.metadatacenter.org), navigate to the folder where you want to create your new template, click on the _New+_ button, located on the top-left corner of the screen, and select _Template_ to start creating your template.
 2. Add a new field to the template and use the _Suggestions_ setting to enable recommendations for it. Note that:
    - The _Suggestions_ tab is only available for fields of type _text_.
    - You must enable suggestions for a minimum of two fields in the template.
