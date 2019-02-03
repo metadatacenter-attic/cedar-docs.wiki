@@ -1,5 +1,5 @@
 ## Introduction
-CEDAR's Value Recommender is a metadata recommendation system that **helps users to fill out metadata templates with the most appropriate values**. The system takes advantage of associations among the values in existing metadata to suggest context-sensitive values when authoring new metadata. The system makes “context-sensitive” recommendations by finding and applying patterns in the previously entered values of all the recommendation-enabled fields. CEDAR's Value Recommender is integrated in the [CEDAR Workbench](https://cedar.metadatacenter.org) and it can also be invoked programmatically through  [its API](https://valuerecommender.metadatacenter.org/api).
+CEDAR's Value Recommender is a metadata recommendation system that **helps users to fill out metadata templates with the most appropriate values**. The system makes "context-sensitive" recommendations by finding and applying patterns in the previously entered values of all the recommendation-enabled fields. CEDAR's Value Recommender is integrated in the [CEDAR Workbench](https://cedar.metadatacenter.org) and it can also be invoked programmatically through  [its API](https://valuerecommender.metadatacenter.org/api).
 
 This document describes the steps to enable recommendations for templates and use them to quickly and accurately create new metadata.
 
