@@ -33,6 +33,26 @@ Fig. 2 shows a screenshot of the Metadata Editor for a template generated from t
 ![Screenshot of the Metadata Editor for a template generated from the Experiment template](https://github.com/metadatacenter/cedar-docs/blob/master/figures/value-recommender-guide/fig2.png)
 _Fig. 2. Screenshot of the Metadata Editor for the Experiment template. The user entered the value _skin_ for the field _tissue_ and is about to enter a value for the _disease_ field. The recommendations system analyzes the CEDAR metadata repository on real time and suggests four diseases that affect the skin._
 
+CEDAR's Value Recommender can be also invoked via its API. Here is an example of `curl` command to generate the previous suggestions via the API:
+```
+curl --request POST \
+  --url https://valuerecommender.metadatacenter.org/command/recommend \
+  --header 'authorization: apiKey <YOUR_CEDAR_API_KEY>' \
+  --header 'content-type: application/json' \
+  --data '{
+  "populatedFields": [
+    {
+      "fieldPath": "tissue",
+      "fieldValueLabel": "skin"
+    }
+  ],
+  "templateId": <TEMPLATE_ID>,
+  "targetField": {
+    "fieldPath": "disease"
+  }
+}'
+```
+
 ## Frequently Asked Questions
 ### Can I enable suggestions for text fields whose values have been restricted to terms from ontologies?
 Yes. CEDAR’s Value Recommender works both for plain text values and ontology terms.
