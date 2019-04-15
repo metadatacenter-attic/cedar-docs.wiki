@@ -184,7 +184,7 @@ Here is an example of a complete CEDAR template instance containing a context de
       "pav:derivedFrom": "https://repo.metadatacenter.org/template_instances/7236"
     }
 
-The inclusion of full `@context` specifications for all user-defined fields in this instance ensures that there is a complete (automatic) mapping of the instance to an equivalent RDF document. (See [Representing Template Instances as RDF](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-Template,-Element,-and-Field-Instances#representing-template-instances-as-rdf) below.) While CEDAR does not currently enforce such exhaustive field-to-property specifications, they are strongly encouraged. 
+The inclusion of full `@context` specifications for all user-defined fields in this instance ensures that there is a complete (automatic) mapping of the instance to an equivalent RDF document. (See [Representing Template Instances as RDF](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-Template,-Element,-and-Field-Instances#representing-template-instances-as-rdf) below.) While CEDAR does not currently enforce such exhaustive field-to-property specifications, they are strongly encouraged. If a field does not have a @context entry specifying a property for it then that field and its value (be it a simple value or an enclosed element) are effectively dropped from any generated RDF document.
 
 ### Uploading and Validating Instances via CEDAR REST APIs 
 
