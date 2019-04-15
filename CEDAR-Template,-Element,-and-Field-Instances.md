@@ -233,18 +233,20 @@ The `@type` field is not required and can be omitted if you have not assigned a 
 
 The `https://resource.metadatacenter.org/template-instances` route can be used to create instances. (See [CEDAR REST APIs](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-REST-APIs) for information on setting up access to use CEDAR REST APIs. Swagger-generated documentation for the CEDAR instance REST APIS can be found [here](https://resource.metadatacenter.org/api/#/Template32Instances).)
 
-For example, assuming we have an instance in a file called `instance.json` here is an example call to create a new instance:
+For example, assuming we have an instance in a file called `instance.json`, here is an example call to create a new instance:
 
 ```
-curl -i -H "Content-Type: application/json" -H "Authorization: apiKey <KEY>" -X POST --data-binary @instance.json https://resource.metadatacenter.org/template-instances
+curl -H "Content-Type: application/json" -H "Authorization: apiKey <KEY>" 
+     -X POST --data-binary @instance.json https://resource.metadatacenter.org/template-instances
 ```
 
 It is strongly recommended that you validate instances using CEDAR's REST validation endpoint before trying to create them in CEDAR. 
 
-Again, assuming that we have an instance in a file called `instance.json` here is an example invocation of the validation endpoint to validate an instance:
+Again, assuming that we have an instance in a file called `instance.json`, here is an example invocation of the validation endpoint to validate an instance:
 
 ```
-curl -H "Content-Type: application/json" -H "Authorization: apiKey <KEY>"  -H "Accept: application/json" -X POST --data-binary @instance.json 'https://resource.staging.metadatacenter.org/command/validate?resource_type=instance
+curl -H "Content-Type: application/json" -H "Authorization: apiKey <KEY>"  -H "Accept: application/json" 
+     -X POST --data-binary @instance.json 'https://resource.staging.metadatacenter.org/command/validate?resource_type=instance
 ```
 
 ### Processing Instances
