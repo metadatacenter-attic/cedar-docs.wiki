@@ -312,4 +312,4 @@ Here, for example, is a Turtle representation of the above template instance:
         schema:birthDate "1999-01-01"^^xsd:date
       ] .
 
-Useful online tools to perform this conversion include [JSON-LD Playground](http://json-ld.org/playground/) and the [EasyRDF Converter](http://www.easyrdf.org/converter).
+Useful online tools for performing this conversion include [JSON-LD Playground](http://json-ld.org/playground/) and the [EasyRDF Converter](http://www.easyrdf.org/converter).
