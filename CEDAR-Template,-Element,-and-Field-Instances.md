@@ -231,7 +231,7 @@ Note that the `schema:isBased` on field must contain the identifier of the templ
 
 The `@type` field is not required and can be omitted if you have not assigned a type to your instance.
 
-The `https://resource.metadatacenter.org/template-instances` route can be used to create instances. (See [CEDAR REST APIs](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-REST-APIs) for information on setting up access to use CEDAR REST APIs. Swagger-generated documentation for the CEDAR instance REST APIS can be found [here](https://resource.metadatacenter.org/api/#/Template32Instances).)
+The `https://resource.metadatacenter.org/template-instances` route can be used to create instances. (See [CEDAR REST APIs](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-REST-APIs) for information on using CEDAR REST APIs. Swagger-generated documentation for the CEDAR instance REST APIs can be found [here](https://resource.metadatacenter.org/api/#/Template32Instances).)
 
 For example, assuming we have an instance in a file called `instance.json`, here is an example call to create a new instance:
 
