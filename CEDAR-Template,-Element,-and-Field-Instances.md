@@ -237,7 +237,7 @@ For example, assuming we have an instance in a file called `instance.json`, here
 
 ```
 curl -H "Content-Type: application/json" -H "Authorization: apiKey <KEY>" 
-     -X POST --data-binary @instance.json https://resource.metadatacenter.org/template-instances
+     -X POST --data-binary @instance.json "https://resource.metadatacenter.org/template-instances"
 ```
 
 It is strongly recommended that you validate instances using CEDAR's REST validation endpoint before trying to create them in CEDAR. 
@@ -246,7 +246,7 @@ Again, assuming that we have an instance in a file called `instance.json`, here 
 
 ```
 curl -H "Content-Type: application/json" -H "Authorization: apiKey <KEY>"  -H "Accept: application/json" 
-     -X POST --data-binary @instance.json 'https://resource.staging.metadatacenter.org/command/validate?resource_type=instance
+     -X POST --data-binary @instance.json "https://resource.staging.metadatacenter.org/command/validate?resource_type=instance"
 ```
 
 ### Processing Instances
