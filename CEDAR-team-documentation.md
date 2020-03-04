@@ -17,10 +17,7 @@ Documentation for CEDAR team members.
 * GitHub repositories
  * [cedar-conf](https://github.com/metadatacenter/cedar-conf): Private configuration files for CEDAR projects
 * [CEDAR Git Workflow](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-Git-workflow) The CEDAR development team uses the Git-Flow model 
-* [Agile task board](https://waffle.io/metadatacenter/cedar-project), _Waffle_, synced with GitHub issues
-
-## Websites
-* [Stanford University Libraries](http://library.stanford.edu/)
+* [Agile task board](https://app.zenhub.com/workspaces/cedar-project-56cb88f7058479ba5b2fc375/board?repos=52025545,59515602,56286254,70191887,70201853,37734894,34915092,89640874,93083205,34915164,69499697,62244194,72670434,167904261,96344139,66564750,161711911,158441172,50546651,53078057,50542504,176319476,50546981,73212885,82958866,37497624,50546522,52623362,44196962,52831704,80469574,54140143,157763271), _ZenHub_, synced with GitHub issues
 
 ## Books
 * [Stanford University Libraries online search tool](http://searchworks.stanford.edu/). It provides free online access to lots of books about Computer Science and Biomedical informatics relevant for CEDAR
