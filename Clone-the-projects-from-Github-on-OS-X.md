@@ -3,7 +3,10 @@
     cd $CEDAR_HOME
 
 ### Clone the server and front end repos
-The first repo is private, you will need to provide your github username and password to check it out.
+The first repo is private, you will need to provide your github username and password to check it out.  
+
+(Note: For the first repo, if you have two-factor authentication turned on, your password won't work. You'll need to [get a personal access token](https://help.github.com/en/github/authenticating-to-github/creating-a-personal-access-token-for-the-command-line), then use it this way, replacing the capitalized strings with your information: 
+    `git clone https://USERNAME:PERSONALACCESSTOKEN@github.com/metadatacenter/cedar-conf` .)
 
     git clone https://github.com/metadatacenter/cedar-conf.git
 
