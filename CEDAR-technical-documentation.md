@@ -21,7 +21,7 @@ General-purpose links to the tools that we use for developing our system.
 ### Team collaboration tools
 
 (Links are to our the general site. See the Team page for links to our accounts.)
-* [Waffle](https://waffle.io/). Used for tracking all CEDAR development tasks.
+* [ZenHub](https://zenhub.com/). Used for tracking all CEDAR development tasks.
 * [GitHub Developer Wiki](https://github.com/). Developer-centric CEDAR wiki.
 * [Box](https://box.com/). Used for discussions, meeting minutes and document exchange
 * [Google Drive](https://drive.google.com/). Used for document authoring; completed documents are transferred to Box, public documents are made visible to all via Google Drive.
@@ -68,8 +68,8 @@ Publicly available documentation about the project.
 
 ### Issues
 
-CEDAR issues are tracked in each of the above repositories. To get an overview, you'd want to look at our Agile display of those issues, using the highly recommended Waffle.io.
-* [Agile task board](https://waffle.io/metadatacenter/cedar-project), _Waffle_, synced with GitHub issues
+CEDAR issues are tracked in each of the above repositories. To get an overview, you'd want to look at our Agile display of those issues, using the recommended ZenHub software.
+* [Agile task board](https://app.zenhub.com/workspaces/cedar-project-56cb88f7058479ba5b2fc375/board?repos=52025545,59515602,56286254,70191887,70201853,37734894,34915092,89640874,93083205,34915164,69499697,62244194,72670434,167904261,96344139,66564750,161711911,158441172,50546651,53078057,50542504,176319476,50546981,73212885,82958866,37497624,50546522,52623362,44196962,52831704,80469574,54140143,157763271), _ZenHub_, synced with GitHub issues
 
 ## Information Specifications and Related Resources
 
