@@ -49,18 +49,18 @@ This query will return all templates, elements, fields, instances or folders tha
         -X GET "https://resource.metadatacenter.org/search?q=*&resource_types=template,element"
 	```
 
-- To find all instances of a particular template use the `derived_from_id` field to identify the template:
+- To find all instances of a particular template use the `is_based_on` parameter to identify the template:
 
 	```
 	curl -H "Content-Type: application/json" -H "Authorization: apiKey <yourApiKey>" \
-        -X GET "https://resource.metadatacenter.org/search?derived_from_id=<templateId>"
+        -X GET "https://resource.metadatacenter.org/search?is_based_on=<templateId>"
 	```
     
 	Find all instances of the template with the ID `https://repo.metadatacenter.org/templates/c1199f96-dbd3-4476-8141-1f1fb13e1bca`:
 
 	```
 	curl -H "Content-Type: application/json" -H "Authorization: apiKey <yourApiKey>" \
-        -X GET "https://resource.metadatacenter.org/search?q=*&derived_from_id=https%3A%2F%2Frepo.metadatacenter.org%2Ftemplates%2Fc1199f96-dbd3-4476-8141-1f1fb13e1bca"
+        -X GET "https://resource.metadatacenter.org/search?q=*&is_based_on=https%3A%2F%2Frepo.metadatacenter.org%2Ftemplates%2Fc1199f96-dbd3-4476-8141-1f1fb13e1bca"
 	```
 
 - Retrieve the content of a particular resource:
