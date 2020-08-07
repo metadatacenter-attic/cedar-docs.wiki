@@ -250,7 +250,7 @@ Again, assuming that we have an instance in a file called `instance.json`, here 
 
 ```
 curl -H "Content-Type: application/json" -H "Authorization: apiKey <KEY>"  -H "Accept: application/json" 
-     -X POST --data-binary @instance.json "https://resource.staging.metadatacenter.org/command/validate?resource_type=instance"
+     -X POST --data-binary @instance.json "https://resource.metadatacenter.org/command/validate?resource_type=instance"
 ```
 
 ### Processing Instances
