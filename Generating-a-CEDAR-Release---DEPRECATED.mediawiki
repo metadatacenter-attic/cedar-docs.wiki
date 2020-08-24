@@ -1,7 +1,6 @@
-Note that these instructions have been replaced by a script in:
+Note that these instructions have been replaced by:
 
-    https://github.com/metadatacenter/cedar-util/blob/master/bin/release-all.sh
-
+https://github.com/metadatacenter/cedar-conf/wiki/Generating-a-CEDAR-Release
 
 These steps assume that Maven has been [https://github.com/metadatacenter/cedar-docs/wiki/Configuring-Maven-to-use-the-CEDAR-Nexus-Server configured to use the CEDAR Nexus server] and that NPM has been [https://github.com/metadatacenter/cedar-docs/wiki/Configuring-NPM-to-use-the-CEDAR-Nexus-Server configured to use the CEDAR Nexus server].
 
