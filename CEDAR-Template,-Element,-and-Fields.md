@@ -9,8 +9,7 @@ Example field schema:
         "@type": { "oneOf": [ {"type": "string", "format": "uri" }, { "type": "array", "minItems": 1, "items": { "type": "string", "format": "uri" }, "uniqueItems": true} ] },
         "@value": { "type": [ "string", "null" ] }, "rdfs:label": { "type": [ "string", "null" ] }
       },
-      "required": [ "@value" ],
-      "additionalProperties": false,
+      "required": [ "@value" ], "additionalProperties": false,
     
       "@type": "https://schema.metadatacenter.org/core/TemplateField",
       "@context": {
@@ -21,12 +20,9 @@ Example field schema:
       },
     
       "schema:schemaVersion": "1.6.0",
-      "pav:version": "0.0.1",
-      "bibo:status": "bibo:draft",
-      "schema:name": "Name Field",
-      "skos:prefLabel": "User Name",
-      "schema:description": "Please enter your name",
-      "schema:identifier": "",
+      "pav:version": "0.0.1", "bibo:status": "bibo:draft",
+      "schema:name": "Name Field", "schema:description": "Please enter your name",
+      "skos:prefLabel": "User Name", "schema:identifier": "",
     
       "_ui": { "inputType": "textfield"  },
       "_valueConstraints": { "requiredValue": false },
@@ -47,18 +43,14 @@ Example field schema simplified:
       "@type": "https://schema.metadatacenter.org/core/TemplateField", "@context": { ... },
     
       "schema:schemaVersion": "1.6.0",
-      "pav:version": "0.0.1",
-      "bibo:status": "bibo:draft",
-      "schema:name": "Name Field",
-      "skos:prefLabel": "User Name",
-      "schema:description": "Please enter your name",
-      "schema:identifier": "",
+      "pav:version": "0.0.1", "bibo:status": "bibo:draft",
+      "schema:name": "Name Field", "schema:description": "Please enter your name",
+      "skos:prefLabel": "User Name", "schema:identifier": "",
     
       "_ui": { "inputType": "textfield"  },
       "_valueConstraints": { "requiredValue": false },
     
-      "@id": null, "pav:createdOn": null, "pav:createdBy": null, 
-      "pav:lastUpdatedOn": null, "oslc:modifiedBy": null
+      "@id": null, "pav:createdOn": null, "pav:createdBy": null, "pav:lastUpdatedOn": null, "oslc:modifiedBy": null
     }
 
 Example template schema:
