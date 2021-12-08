@@ -43,6 +43,7 @@ While this representation looks quite complex, it follows a simple pattern, with
 
 The top-level fields `properties` and `@context` contain boilerplate definitions that are common to all field specifications so if we elide those we get the following more digestible view of a field specification:
 
+<pre>
     {
       "$schema": "http://json-schema.org/draft-04/schema#"
       <b>"type"</b>: "object", 
@@ -61,6 +62,7 @@ The top-level fields `properties` and `@context` contain boilerplate definitions
     
       "@id": null, "pav:createdOn": null, "pav:createdBy": null, "pav:lastUpdatedOn": null, "oslc:modifiedBy": null
     }
+</pre>
 
 <table>
 
