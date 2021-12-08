@@ -66,7 +66,11 @@ The top-level fields `properties` and `@context` contain boilerplate definitions
 
 
 
-## Schema
+## Template
+
+The 
+
+The top-level fields `properties` and `@context` contain boilerplate definitions that are common to all template specifications, if we elide those we get the following more digestible view:
 
 Example template schema:
 
@@ -151,4 +155,6 @@ Example template schema simplified:
       "@id": null, "pav:createdOn": null, "pav:createdBy": null,  "pav:lastUpdatedOn": null, "oslc:modifiedBy": null
     }
     
-    
+### Elements
+
+With minor differences, elements follow the exact same structure as templates. The two differences are: (1) `@type` is defined as `https://repo.metadatacenter.org/core/TemplateElement, and (2) the `_ui` field does not have pagination.
