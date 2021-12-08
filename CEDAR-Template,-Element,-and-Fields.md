@@ -27,8 +27,7 @@ Example field schema:
       "_ui": { "inputType": "textfield"  },
       "_valueConstraints": { "requiredValue": false },
     
-      "@id": null, "pav:createdOn": null, "pav:createdBy": null, 
-      "pav:lastUpdatedOn": null, "oslc:modifiedBy": null
+      "@id": null, "pav:createdOn": null, "pav:createdBy": null, "pav:lastUpdatedOn": null, "oslc:modifiedBy": null
     }
 
 Example field schema simplified:
@@ -103,16 +102,13 @@ Example template schema:
       },
     
       "schema:schemaVersion": "1.6.0",
-      "schema:name": "Study",
-      "schema:description": "Template describing a study",
-      "pav:version": "0.0.1",
-      "bibo:status": "bibo:draft",
+      "schema:name": "Study", "schema:description": "Template describing a study",
+      "pav:version": "0.0.1", "bibo:status": "bibo:draft",
       "schema:identifier": "",
     
       "_ui": {  "pages": [], "order": [], "propertyLabels": {}, "propertyDescriptions": {} },
     
-      "@id": null, "pav:createdOn": null, "pav:createdBy": null, 
-      "pav:lastUpdatedOn": null, "oslc:modifiedBy": null
+      "@id": null, "pav:createdOn": null, "pav:createdBy": null, "pav:lastUpdatedOn": null, "oslc:modifiedBy": null
     }
 
 Example template schema simplified:
@@ -130,16 +126,13 @@ Example template schema simplified:
       "@context": { ... },
     
       "schema:schemaVersion": "1.6.0",
-      "schema:name": "Study",
-      "schema:description": "Template describing a study",
-      "pav:version": "0.0.1",
-      "bibo:status": "bibo:draft",
+      "schema:name": "Study", "schema:description": "Template describing a study",
+      "pav:version": "0.0.1", "bibo:status": "bibo:draft",
       "schema:identifier": "",
     
       "_ui": {  "pages": [], "order": [], "propertyLabels": {}, "propertyDescriptions": {} },
     
-      "@id": null, "pav:createdOn": null, "pav:createdBy": null, 
-      "pav:lastUpdatedOn": null, "oslc:modifiedBy": null
+      "@id": null, "pav:createdOn": null, "pav:createdBy": null,  "pav:lastUpdatedOn": null, "oslc:modifiedBy": null
     }
     
     
