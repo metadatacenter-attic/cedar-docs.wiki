@@ -63,20 +63,41 @@ The top-level fields `properties` and `@context` contain boilerplate definitions
     }
 
 <table>
-<tr>
-<td>schema:name</td>
-<td>
-This is a Schema.org field that specifies the name of the instance.
-</td>
-</tr>
-<tr>
 
-<td>
-schema:description
-</td>
-<td>
-This is a Provenance and Versioning Ontology(PAV) field that specifies a datetime-encoded value indicating when the resource was created.
-</td>
+<tr>
+<td>title</td><td>XXX. Not UI rendered</td>
+</tr>
+
+<tr>
+<td>description</td><td>XXX. No UI render</td>
+</tr>
+
+<tr>
+<td>schema:schemaVersion</td><td>This is a Schema.org field that specifies the ....</td>
+</tr>
+
+<tr>
+<td>schema:name</td><td>This is a Schema.org field that specifies the name of the instance. UI rendered</td>
+</tr>
+
+<tr>
+<td>schema:description</td><td>This is a Schema.org field that specifies a descrption name of the field. UI rendered </td>
+</tr>
+
+<tr>
+<td>pav:version</td><td>This is a PAV field that specifies the ...</td>
+</tr>
+
+<tr>
+<td>bibo:status</td><td>This is a BIBO field that specifies ...</td>
+</tr>
+
+<tr>
+<td>skos:prefLabel</td><td>This is a SKOS field that ...</td>
+</tr>
+
+<tr>
+<td>schema:identifier</td><td>This is a Schema.org field that ...</td>
 </tr>
 
 </table>
