@@ -44,7 +44,7 @@ While this representation looks quite complex, it follows a simple pattern, with
 
 The top-level fields `properties` and `@context` contain boilerplate definitions that are common to all field specifications, we if we elide those we get the following more digestible view:
 
-In particular the top-level 'properties' and '@context' fields
+In particular the top-level `properties` and `@context` fields
 
     {
       "$schema": "http://json-schema.org/draft-04/schema#"
