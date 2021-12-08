@@ -55,7 +55,7 @@ The top-level fields `properties` and `@context` contain boilerplate definitions
   "<b>schema:schemaVersion</b>": "1.6.0",
   "<b>pav:version</b>": "0.0.1", "<b>bibo:status</b>": "<b>bibo:draft</b>",
   "<b>schema:name</b>": "<b>Name Field</b>", "<b>schema:description</b>": "Please enter your name",
-  "<b>skos:prefLabel<b>": "<b>User Name</b>", "<b>schema:identifier</b>": "",
+  "<b>skos:prefLabel</b>": "<b>User Name</b>", "<b>schema:identifier</b>": "",
     
   "_ui": { "inputType": "textfield"  },
   "_valueConstraints": { "requiredValue": false },
