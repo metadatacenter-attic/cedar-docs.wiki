@@ -64,13 +64,10 @@ The top-level fields `properties` and `@context` contain boilerplate definitions
       "@id": null, "pav:createdOn": null, "pav:createdBy": null, "pav:lastUpdatedOn": null, "oslc:modifiedBy": null
     }
 
+## Templates
 
+Template specifications use the same overall structure as fields, though they are more verbose because they require a lot more constrints on template instances.
 
-## Template
-
-The 
-
-The top-level fields `properties` and `@context` contain boilerplate definitions that are common to all template specifications, if we elide those we get the following more digestible view:
 
 Example template schema:
 
@@ -131,7 +128,7 @@ Example template schema:
       "@id": null, "pav:createdOn": null, "pav:createdBy": null, "pav:lastUpdatedOn": null, "oslc:modifiedBy": null
     }
 
-Example template schema simplified:
+Again, the top-level fields `properties` and `@context` contain boilerplate definitions that are common to all template specifications, so if we elide those we get the following more digestible view:
 
     {
       "$schema": "http://json-schema.org/draft-04/schema#"
