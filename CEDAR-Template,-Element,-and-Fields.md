@@ -62,6 +62,36 @@ The top-level fields `properties` and `@context` contain boilerplate definitions
       "@id": null, "pav:createdOn": null, "pav:createdBy": null, "pav:lastUpdatedOn": null, "oslc:modifiedBy": null
     }
 
+<table>
+<tr>
+<td>schema:name</td>
+<td>
+This is a Schema.org field that specifies the name of the instance.
+</td>
+</tr>
+<tr>
+
+<td>
+schema:description
+</td>
+<td>
+This is a Provenance and Versioning Ontology(PAV) field that specifies a datetime-encoded value indicating when the resource was created.
+</td>
+</tr>
+
+</table>
+
+The following fields can optionally be included in instances:
+
+<table>
+<tr>
+<td>pav:derivedFrom</td>
+<td>
+This field identifies a resource that this resource was originally copied from, if any.
+</td>
+</tr>
+</table>
+
 ## Templates
 
 Template specifications use the same overall structure as fields, though they are more verbose because they require a lot more constrints on template instances.
