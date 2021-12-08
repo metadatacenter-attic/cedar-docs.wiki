@@ -8,28 +8,17 @@ Example field schema:
       "properties": {
         "@type": { "oneOf": [ {"type": "string", "format": "uri" },
                               { "type": "array", "minItems": 1, "items": { "type": "string", "format": "uri" }, "uniqueItems": true} ] },
-        "@value": { "type": [ "string", "null" ] },
-        "rdfs:label": { "type": [ "string", "null" ] }
+        "@value": { "type": [ "string", "null" ] }, "rdfs:label": { "type": [ "string", "null" ] }
       },
       "required": [ "@value" ],
       "additionalProperties": false,
     
       "@type": "https://schema.metadatacenter.org/core/TemplateField",
       "@context": {
-        "xsd": "http://www.w3.org/2001/XMLSchema#",
-        "pav": "http://purl.org/pav/",
-        "bibo": "http://purl.org/ontology/bibo/",
-        "oslc": "http://open-services.net/ns/core#",
-        "schema": "http://schema.org/",
-        "skos": "http://www.w3.org/2004/02/skos/core#",
-        "schema:name": { "@type": "xsd:string" },
-        "schema:description": { "@type": "xsd:string" },
-        "skos:prefLabel": { "@type": "xsd:string" },
-        "skos:altLabel": { "@type": "xsd:string" },
-        "pav:createdOn": { "@type": "xsd:dateTime" },
-        "pav:createdBy": { "@type": "@id" },
-        "pav:lastUpdatedOn": { "@type": "xsd:dateTime" },
-        "oslc:modifiedBy": { "@type": "@id" }
+        "xsd": "http://www.w3.org/2001/XMLSchema#", "pav": "http://purl.org/pav/", "bibo": "http://purl.org/ontology/bibo/",
+        "oslc": "http://open-services.net/ns/core#", "schema": "http://schema.org/", "skos": "http://www.w3.org/2004/02/skos/core#",
+        "schema:name": { "@type": "xsd:string" }, "schema:description": { "@type": "xsd:string" }, "skos:prefLabel": { "@type": "xsd:string" },
+        "skos:altLabel": { "@type": "xsd:string" }, "pav:createdOn": { "@type": "xsd:dateTime" }, "pav:createdBy": { "@type": "@id" }, "pav:lastUpdatedOn": { "@type": "xsd:dateTime" }, "oslc:modifiedBy": { "@type": "@id" }
       },
     
       "schema:schemaVersion": "1.6.0",
@@ -43,11 +32,7 @@ Example field schema:
       "_ui": { "inputType": "textfield"  },
       "_valueConstraints": { "requiredValue": false },
     
-      "@id": null,
-      "pav:createdOn": null
-      "pav:createdBy": null,
-      "pav:lastUpdatedOn": null,
-      "oslc:modifiedBy": null
+      "@id": null, "pav:createdOn": null, "pav:createdBy": null, "pav:lastUpdatedOn": null, "oslc:modifiedBy": null
     }
 
 Example field schema simplified:
@@ -75,11 +60,7 @@ Example field schema simplified:
       "_ui": { "inputType": "textfield"  },
       "_valueConstraints": { "requiredValue": false },
     
-      "@id": null,
-      "pav:createdOn": null
-      "pav:createdBy": null,
-      "pav:lastUpdatedOn": null,
-      "oslc:modifiedBy": null
+      "@id": null, "pav:createdOn": null, "pav:createdBy": null, "pav:lastUpdatedOn": null, "oslc:modifiedBy": null
     }
 
 Example template schema:
@@ -116,34 +97,20 @@ Example template schema:
         "@id": { "type": [ "string", "null" ], "format": "uri" },
         "@type": { "oneOf": [ { "type": "string", "format": "uri" },
                               { "type": "array", "minItems": 1, "items": { "type": "string", "format": "uri" }, "uniqueItems": true }]},
-        "schema:isBasedOn": { "type": "string", "format": "uri" },
-        "schema:name": { "type": "string", "minLength": 1 },
-        "schema:description": { "type": "string"},
-        "pav:derivedFrom": { "type": "string", "format": "uri" },
-        "pav:createdOn": { "type": ["string",  "null"],"format": "date-time" },
-        "pav:createdBy": { "type": ["string",  "null"],"format": "uri" },
-        "pav:lastUpdatedOn": { "type": ["string",  "null"],"format": "date-time" },
-        "oslc:modifiedBy": { "type": ["string",  "null"],"format": "uri" }
+        "schema:isBasedOn": { "type": "string", "format": "uri" }, "schema:name": { "type": "string", "minLength": 1 },
+        "schema:description": { "type": "string"}, "pav:derivedFrom": { "type": "string", "format": "uri" },
+        "pav:createdOn": { "type": ["string",  "null"],"format": "date-time" }, "pav:createdBy": { "type": ["string",  "null"],"format": "uri" },
+        "pav:lastUpdatedOn": { "type": ["string",  "null"],"format": "date-time" }, "oslc:modifiedBy": { "type": ["string",  "null"],"format": "uri" }
       },
       "required": [ "@context", "@id", "schema:isBasedOn", "schema:name", "schema:description", "pav:createdOn", "pav:createdBy", "pav:lastUpdatedOn", "oslc:modifiedBy" ],
       "additionalProperties": false,
     
       "@type": "https://schema.metadatacenter.org/core/Template",
       "@context": {
-        "xsd": "http://www.w3.org/2001/XMLSchema#",
-        "pav": "http://purl.org/pav/",
-        "bibo": "http://purl.org/ontology/bibo/",
-        "oslc": "http://open-services.net/ns/core#",
-        "schema": "http://schema.org/",
-        "skos": "http://www.w3.org/2004/02/skos/core#",
-        "schema:name": { "@type": "xsd:string" },
-        "schema:description": { "@type": "xsd:string" },
-        "skos:prefLabel": { "@type": "xsd:string" },
-        "skos:altLabel": { "@type": "xsd:string" },
-        "pav:createdOn": { "@type": "xsd:dateTime" },
-        "pav:createdBy": { "@type": "@id" },
-        "pav:lastUpdatedOn": { "@type": "xsd:dateTime" },
-        "oslc:modifiedBy": { "@type": "@id" }
+        "xsd": "http://www.w3.org/2001/XMLSchema#", "pav": "http://purl.org/pav/", "bibo": "http://purl.org/ontology/bibo/",
+        "oslc": "http://open-services.net/ns/core#", "schema": "http://schema.org/", "skos": "http://www.w3.org/2004/02/skos/core#", 
+        "schema:name": { "@type": "xsd:string" }, "schema:description": { "@type": "xsd:string" }, "skos:prefLabel": { "@type": "xsd:string" },
+        "skos:altLabel": { "@type": "xsd:string" }, "pav:createdOn": { "@type": "xsd:dateTime" }, "pav:createdBy": { "@type": "@id" }, "pav:lastUpdatedOn": { "@type": "xsd:dateTime" }, "oslc:modifiedBy": { "@type": "@id" }
       },
     
       "schema:schemaVersion": "1.6.0",
@@ -155,11 +122,7 @@ Example template schema:
     
       "_ui": {  "pages": [], "order": [], "propertyLabels": {}, "propertyDescriptions": {} },
     
-      "@id": null,
-      "pav:createdOn": null
-      "pav:createdBy": null,
-      "pav:lastUpdatedOn": null,
-      "oslc:modifiedBy": null
+      "@id": null, "pav:createdOn": null, "pav:createdBy": null, "pav:lastUpdatedOn": null, "oslc:modifiedBy": null
     }
 
 Example template schema simplified:
@@ -185,11 +148,7 @@ Example template schema simplified:
     
       "_ui": {  "pages": [], "order": [], "propertyLabels": {}, "propertyDescriptions": {} },
     
-      "@id": null,
-      "pav:createdOn": null
-      "pav:createdBy": null,
-      "pav:lastUpdatedOn": null,
-      "oslc:modifiedBy": null
+      "@id": null, "pav:createdOn": null, "pav:createdBy": null, "pav:lastUpdatedOn": null, "oslc:modifiedBy": null
     }
     
     
