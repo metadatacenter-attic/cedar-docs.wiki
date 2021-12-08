@@ -65,11 +65,11 @@ The top-level fields `properties` and `@context` contain boilerplate definitions
 <table>
 
 <tr>
-<td>title</td><td>XXX. Not UI rendered</td>
+<td>title</td><td>JSON Schema field XXX. Not UI rendered</td>
 </tr>
 
 <tr>
-<td>description</td><td>XXX. No UI render</td>
+<td>description</td><td>JSON Schema field  XXX. Not UI render</td>
 </tr>
 
 <tr>
@@ -102,21 +102,9 @@ The top-level fields `properties` and `@context` contain boilerplate definitions
 
 </table>
 
-The following fields can optionally be included in instances:
-
-<table>
-<tr>
-<td>pav:derivedFrom</td>
-<td>
-This field identifies a resource that this resource was originally copied from, if any.
-</td>
-</tr>
-</table>
-
 ## Templates
 
-Template specifications use the same overall structure as fields, though they are more verbose because they require a lot more constrints on template instances.
-
+Template specifications use the same overall structure as fields, though they are more verbose because they require a lot more constraints on template instances.
 
 Example template schema:
 
