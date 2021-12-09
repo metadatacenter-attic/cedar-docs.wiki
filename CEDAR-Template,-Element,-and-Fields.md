@@ -1,4 +1,6 @@
-This page describes the format of CEDAR's JSON Schema-based templates, elements, and fields and describes how they can be created and validated via CEDAR REST APIs. While CEDAR's Template Designer provides the most user-friendly mechanism for creating these artifacts, in some cases users may wish to programmatically create them.
+While CEDAR's Template Designer provides the most user-friendly mechanism for creating these templates, elements, and fields, in some cases users may wish to programmatically create them.
+
+This page describes the format of CEDAR's JSON Schema-based templates, elements, and fields and describes how they can be programatically created and then validated and uploaded to CEDAR using its REST APIs. 
 
 Instructions for programmatically reading and writing CEDAR instances can be found [here](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-Template,-Element,-and-Field-Instances). 
 
