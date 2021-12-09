@@ -2,7 +2,7 @@ While CEDAR's Template Designer provides the most user-friendly mechanism for cr
 
 This page describes the format of templates, elements, and fields and outlines how they can be programmatically created and then validated and uploaded to CEDAR using its REST APIs. 
 
-Instructions for programmatically creating CEDAR instances can be found [here](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-Template,-Element,-and-Field-Instances). 
+Example projects that programmatically create CEDAR instances can be found [here](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-Template,-Element,-and-Field-Instances). 
 
 The CEDAR Repository Model specifies the structure of the three core CEDAR schema artifacts: _templates_, _elements_, and _fields_. (A paper describing this model can be found [here](https://metadatacenter.org/open-repository-model-acquiring-knowledge-about-scientific-experiments); a full specification of the model is available [here](https://metadatacenter.org/tools-training/outreach/cedar-template-model).) These three artifacts are represented using JSON Schema. The structure of the JSON instance derived from each artifact is constrained by the artifact's JSON Schema specification. The three corresponding instance types are _template instances_, _element instances_, and _field instances_.
 
