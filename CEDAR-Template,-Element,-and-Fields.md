@@ -1,4 +1,4 @@
-While CEDAR's Template Designer provides the most user-friendly mechanism for creating these templates, elements, and fields, in some cases users may wish to programmatically create them.
+While CEDAR's Template Designer provides the most user-friendly mechanism for creating templates, elements, and fields, in some cases users may wish to programmatically create them.
 
 This page describes the format of templates, elements, and fields and outlines how they can be programmatically created and then validated and uploaded to CEDAR using its REST APIs. 
 
