@@ -1,4 +1,4 @@
-This page describes the format of CEDAR's JSON-based metadata instances and describes how they can be created and validated via CEDAR REST APIs. 
+This page describes the format of CEDAR's JSON-based metadata instances and describes how they can be validated and uploaded to CEDAR via its REST APIs. 
 
 Instructions for programmatically reading and writing these instances can be found [here](https://github.com/metadatacenter/cedar-docs/wiki/Processing-CEDAR-Template-Instances). 
 
