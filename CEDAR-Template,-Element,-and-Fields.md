@@ -8,7 +8,7 @@ The CEDAR Repository Model specifies the structure of the three core CEDAR schem
 
 While the specification of templates, elements, and fields is relatively verbose due to the JSON Schema-based representation, they have a relatively simple conceptual structure. 
 
-### Fields
+### Creating Fields
 
 Here is a simple text field expressed in CEDAR's JSON Schema-based representation:
 
@@ -106,7 +106,7 @@ The top-level fields `properties` and `@context` contain boilerplate definitions
 
 </table>
 
-## Templates
+## Creating Templates
 
 Template specifications use the same overall structure as fields, though they are more verbose because they require a lot more constraints on template instances.
 
@@ -191,6 +191,10 @@ Again, the top-level fields `properties` and `@context` contain boilerplate defi
       "@id": null, "pav:createdOn": null, "pav:createdBy": null,  "pav:lastUpdatedOn": null, "oslc:modifiedBy": null
     }
     
-### Elements
+### Creating Elements
 
 With minor differences, elements follow the exact same structure as templates. The two differences are: (1) `@type` is defined as `https://repo.metadatacenter.org/core/TemplateElement, and (2) the `_ui` field does not have pagination.
+
+### Validating Templates, Elements and Fields with CEDAR's REST APIs
+
+### Uploading Templates, Elements and Fields with CEDAR's REST APIs
