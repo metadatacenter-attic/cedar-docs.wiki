@@ -110,6 +110,9 @@ The following fields within these JSON Schema field definitions should be custom
 
 </table>
 
+
+Representing Template Fields
+
 ## Creating Templates
 
 Template specifications use the same overall structure as fields, though they are more verbose because they require a lot more constraints on template instances.
