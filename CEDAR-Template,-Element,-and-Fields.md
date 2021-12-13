@@ -187,7 +187,8 @@ Here, for example, is a study template specification with a "Study Name" field n
         "pav:createdBy": { "type": "object", "properties": { "@type": {  "type": "string",  "enum": ["@id"]}}},
         "pav:lastUpdatedOn": { "type": "object", "properties": { "@type": {  "type": "string",  "enum": ["xsd:dateTime"]}}},
         "oslc:modifiedBy": { "type": "object", "properties": { "@type": {  "type": "string",  "enum": ["@id"]}} },
-        "skos:notation": { "type": "object", "properties": { "@type": { "type": "string", "enum": ["xsd:string"]}}}
+        "skos:notation": { "type": "object", "properties": { "@type": { "type": "string", "enum": ["xsd:string"]}}},
+        "<b>Study Name</b>": { "enum": [ "https://schema.metadatacenter.org/properties/2bf5c18f-df51-4d0c-849f-c4c13608bab5"] }
       },
       "required": [ "xsd", "pav", "schema", "oslc", "schema:isBasedOn", "schema:name", "schema:description", "pav:createdOn", "pav:createdBy", "pav:lastUpdatedOn", "oslc:modifiedBy" ],
       "additionalProperties": false
@@ -197,7 +198,8 @@ Here, for example, is a study template specification with a "Study Name" field n
     "schema:isBasedOn": { "type": "string", "format": "uri" }, "schema:name": { "type": "string", "minLength": 1 },
     "schema:description": { "type": "string"}, "pav:derivedFrom": { "type": "string", "format": "uri" },
     "pav:createdOn": { "type": ["string",  "null"],"format": "date-time" }, "pav:createdBy": { "type": ["string",  "null"],"format": "uri" },
-    "pav:lastUpdatedOn": { "type": ["string",  "null"],"format": "date-time" }, "oslc:modifiedBy": { "type": ["string",  "null"],"format": "uri" }
+    "pav:lastUpdatedOn": { "type": ["string",  "null"],"format": "date-time" }, "oslc:modifiedBy": { "type": ["string",  "null"],"format": "uri" },
+    "<b>Study Name</b>": { _Study Field Specification_ } 
   },
   "required": [ "@context", "@id", "schema:isBasedOn", "schema:name", "schema:description", "pav:createdOn", "pav:createdBy", "pav:lastUpdatedOn", "oslc:modifiedBy" ],
   "additionalProperties": false,
