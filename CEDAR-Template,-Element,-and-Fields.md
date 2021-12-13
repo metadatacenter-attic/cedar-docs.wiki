@@ -269,6 +269,28 @@ Elements follow the exact same structure as templates. In an element,  the `@typ
 
 ### Validating Templates, Elements and Fields with CEDAR's REST APIs
 
+(See [CEDAR REST APIs](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-REST-APIs) for information on using CEDAR REST APIs.)
 
+The `https://resource.metadatacenter.org/command/` route can be used to validate templates, elements, and fields. A parameter called `resource_type` is used to indicate the artifact type. This value can be `template`, `element`, or `field` to specify one of the three artifact types. 
+
+Here is an example `curl` invocation to validate a template contains in a file called `MyTemplate.json`:
+
+```
+curl -H "Content-Type: application/json" -H "Authorization: apiKey <KEY>"  -H "Accept: application/json" 
+     -X POST --data-binary @MyTemplate.json "https://resource.metadatacenter.org/command/validate?resource_type=template"
+```
 
 ### Uploading Templates, Elements and Fields with CEDAR's REST APIs
+
+Three REST end-points are available to create templates, elements, and fields. The `https://resource.metadatacenter.org/templates` route can be used to create templates; elements can be created using the `https://resource.metadatacenter.org/elements` route; and fields can be created using the `https://resource.metadatacenter.org/fields` route.
+
+ Swagger-generated documentation for the CEDAR instance REST APIs can be found [here](https://resource.metadatacenter.org/api/#/Template32Instances).)
+
+For example, assuming we have an instance in a file called `MyTemplate.json`, here is an example `curl` invocation of the call to create a new template:
+
+```
+curl -H "Content-Type: application/json" -H "Authorization: apiKey <KEY>" 
+     -X POST --data-binary @MyTemplate.json "https://resource.metadatacenter.org/templates"
+```
+
+
