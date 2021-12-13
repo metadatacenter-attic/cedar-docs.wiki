@@ -199,7 +199,7 @@ Here, for example, is a study template specification with a "Study Name" field n
     "schema:description": { "type": "string"}, "pav:derivedFrom": { "type": "string", "format": "uri" },
     "pav:createdOn": { "type": ["string",  "null"],"format": "date-time" }, "pav:createdBy": { "type": ["string",  "null"],"format": "uri" },
     "pav:lastUpdatedOn": { "type": ["string",  "null"],"format": "date-time" }, "oslc:modifiedBy": { "type": ["string",  "null"],"format": "uri" },
-    "<b>Study Name</b>": { _Study Field Specification_ } 
+    "<b>Study Name</b>": { <i>Study Field Specification</i> } 
   },
   "required": [ "@context", "@id", "schema:isBasedOn", "schema:name", "schema:description", "pav:createdOn", "pav:createdBy", "pav:lastUpdatedOn", "oslc:modifiedBy" ],
   "additionalProperties": false,
@@ -256,6 +256,7 @@ Again, the top-level fields `properties` and `@context` contain boilerplate defi
     
   "@id": null, "pav:createdOn": null, "pav:createdBy": null,  "pav:lastUpdatedOn": null, "oslc:modifiedBy": null
 }
+</pre>
     
 ### Creating Elements
 
