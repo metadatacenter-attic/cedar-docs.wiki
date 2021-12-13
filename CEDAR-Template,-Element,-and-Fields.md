@@ -202,7 +202,8 @@ Here, for example, is a study template specification with a "Study Name" field n
     "pav:lastUpdatedOn": { "type": ["string",  "null"],"format": "date-time" }, "oslc:modifiedBy": { "type": ["string",  "null"],"format": "uri" },
     "<b>Study Name</b>": { <i>Study Name Field Specification</i> } 
   },
-  "required": [ "@context", "@id", "schema:isBasedOn", "schema:name", "schema:description", "pav:createdOn", "pav:createdBy", "pav:lastUpdatedOn", "oslc:modifiedBy" ],
+  "required": [ "@context", "@id", "schema:isBasedOn", "schema:name", "schema:description", "pav:createdOn", "pav:createdBy", 
+                "pav:lastUpdatedOn", "oslc:modifiedBy", "<b>Study Name</b>" ],
   "additionalProperties": false,
     
   "@type": "https://schema.metadatacenter.org/core/Template",
