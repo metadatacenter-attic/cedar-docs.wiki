@@ -93,11 +93,11 @@ The following fields within these JSON Schema field definitions should be custom
 </tr>
 
 <tr>
-<td>pav:version</td><td>This is a PAV field that specifies the current version of the field. Detailed information about this field can be found in the section "Representing Schema Artifact Version Information" in the [CEDAR Template Model](https://more.metadatacenter.org/tools-training/outreach/cedar-template-model).</td>
+<td>pav:version</td><td>This is a PAV field that specifies the current version of the field. Detailed information about this field can be found in the section "Representing Schema Artifact Version Information" in the CEDAR Template Model.</td>
 </tr>
 
 <tr>
-<td>bibo:status</td><td>This is a BIBO field that specifies if the field in draft or release status. Detailed information about this field can be found in the section "Representing Schema Artifact Version Information" in the [CEDAR Template Model](https://more.metadatacenter.org/tools-training/outreach/cedar-template-model).</td>
+<td>bibo:status</td><td>This is a BIBO field that specifies if the field in draft or release status. Detailed information about this field can be found in the section "Representing Schema Artifact Version Information" in the CEDAR Template Model.</td>
 </tr>
 
 <tr>
@@ -110,8 +110,9 @@ The following fields within these JSON Schema field definitions should be custom
 
 </table>
 
+As mentioned above, if a field stores its value in a JSON-LD `@value` field then the `property` field specification outlined above is appropriate. If, however, the field stores IRI-based values then a JSON-LD `@id` field is used and the `properties` field specification and the associated `requiredValues` must be updated to reflect this.
 
-Representing Template Fields
+Full details about CEDAR field specification can be found in the Representing Template Fields section of the [CEDAR Template Model](https://more.metadatacenter.org/tools-training/outreach/cedar-template-model).
 
 ## Creating Templates
 
