@@ -1,6 +1,6 @@
-This page describes the format of CEDAR's JSON-based metadata instances and describes how they can be validated and uploaded to CEDAR via its REST APIs. 
+This page describes the format of CEDAR's JSON-based metadata instances and describes how they can be created and the validated and uploaded to CEDAR via its REST APIs. 
 
-Instructions for programmatically reading and writing these instances can be found [here](https://github.com/metadatacenter/cedar-docs/wiki/Processing-CEDAR-Template-Instances). 
+Example projects that programmatically create CEDAR instances can be found [here](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-Template,-Element,-and-Field-Instances). 
 
 The CEDAR Repository Model specifies the structure of the three core CEDAR structural artifacts: _templates_, _elements_, and _fields_. (A paper describing this model can be found [here](https://metadatacenter.org/open-repository-model-acquiring-knowledge-about-scientific-experiments); a full specification of the model is available [here](https://metadatacenter.org/tools-training/outreach/cedar-template-model).) These three artifacts are represented using JSON Schema. The structure of the JSON instance derived from each artifact is constrained by the artifact's JSON Schema specification. The three corresponding instance types are _template instances_, _element instances_, and _field instances_.
 
