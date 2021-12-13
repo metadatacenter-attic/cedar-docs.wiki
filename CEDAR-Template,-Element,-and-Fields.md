@@ -112,7 +112,28 @@ The following fields within these JSON Schema field definitions should be custom
 
 As mentioned above, if a field stores its value in a JSON-LD `@value` field then the `property` field specification outlined above is appropriate. If, however, the field stores IRI-based values then a JSON-LD `@id` field is used and the `properties` field specification and the associated `requiredValues` must be updated to reflect this.
 
-Full details about CEDAR field specification can be found in the Representing Template Fields section of the [CEDAR Template Model](https://more.metadatacenter.org/tools-training/outreach/cedar-template-model).
+So, instead of the `@value` property specification:
+
+<pre>
+"properties": {
+    "@type": { "oneOf": [ {"type": "string", "format": "uri" }, { "type": "array", "minItems": 1, "items": { "type": "string", "format": "uri" }, "uniqueItems": true} ] },
+    "@value": { "type": [ "string", "null" ] }, "rdfs:label": { "type": [ "string", "null" ] }
+  },
+</pre>
+
+we will have a `@id` property specification as follows:
+
+<pre>
+"properties": {
+    "@type": { "oneOf": [ { "type": "string", "format": "uri" }, { "type": "array", "minItems": 1, "items": { "type": "string", "format": "uri" }, "uniqueItems": true } ] },
+    "rdfs:label": {"type": [ "string", "null" ] },
+    "@id": { "type": "string", "format": "uri" }
+ },
+</pre>
+
+Note that an `rdfs:label` field is also required to store a user-friendly value in instances.
+
+The `_ui` and `_valueConstrainats` fields may also need to be customized for different field types or when additional constraints are placed on field values. Full details about these fields can be found in the "Representing User Interface Rendering Specifications" and "Expressing Field Value Constraints" sections, respectively, of the [CEDAR Template Model](https://more.metadatacenter.org/tools-training/outreach/cedar-template-model). A full specification of CEDAR template fields can be found in the Representing Template Fields section of this document.
 
 ## Creating Templates
 
