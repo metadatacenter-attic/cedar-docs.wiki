@@ -262,8 +262,10 @@ Again, the top-level fields `properties` and `@context` contain boilerplate defi
     
 ### Creating Elements
 
-With minor differences, elements follow the exact same structure as templates. The two differences are: (1) `@type` is defined as `https://repo.metadatacenter.org/core/TemplateElement, and (2) the `_ui` field does not have pagination.
+Elements follow the exact same structure as templates. In an element,  the `@type` is defined as `https://repo.metadatacenter.org/core/TemplateElement, and the `_ui` field does not have pagination. Otherwise, they are identical.
 
 ### Validating Templates, Elements and Fields with CEDAR's REST APIs
+
+
 
 ### Uploading Templates, Elements and Fields with CEDAR's REST APIs
