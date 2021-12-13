@@ -188,7 +188,7 @@ Here, for example, is a study template specification with a "Study Name" field n
         "pav:lastUpdatedOn": { "type": "object", "properties": { "@type": {  "type": "string",  "enum": ["xsd:dateTime"]}}},
         "oslc:modifiedBy": { "type": "object", "properties": { "@type": {  "type": "string",  "enum": ["@id"]}} },
         "skos:notation": { "type": "object", "properties": { "@type": { "type": "string", "enum": ["xsd:string"]}}},
-        "<b>Study Name</b>": { "enum": [ "https://schema.metadatacenter.org/properties/2bf5c18f-df51-4d0c-849f-c4c13608bab5"] }
+        "<b>Study Name</b>": { "enum": [ "<b>https://schema.metadatacenter.org/properties/2bf5c18f-df51-4d0c-849f-c4c13608bab5</b>"] }
       },
       "required": [ "xsd", "pav", "schema", "oslc", "schema:isBasedOn", "schema:name", "schema:description", "pav:createdOn", "pav:createdBy", "pav:lastUpdatedOn", "oslc:modifiedBy" ],
       "additionalProperties": false
