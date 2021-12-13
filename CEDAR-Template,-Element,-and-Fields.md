@@ -55,7 +55,7 @@ While this representation looks quite complex, it follows a simple pattern, with
 <td>schema:schemaVersion, pav:version, bibo:status, schema:name, schema:description, skos:prefLabel, and schema:identifier are CEDAR-defined fields that describe the field itself.</td> 
 </tr>
 
-<tr><td>UI and Value Constraints</td>
+<tr><td>UI and Value Constraint Fields</td>
 <td>_ui and _valueConstraints are also CEDAR-defined fields, which describe the user interface rendering and constraints placed on field values, respectively.</td>
 </tr>
 
