@@ -214,7 +214,11 @@ Example template schema:
       "pav:version": "0.0.1", "bibo:status": "bibo:draft",
       "schema:identifier": "",
     
-      "_ui": {  "pages": [], "order": [], "propertyLabels": {}, "propertyDescriptions": {} },
+      "_ui": {  "pages": [], 
+                "<b>order</b>": ["Study Name"], 
+                "<b>propertyLabels</b>": { "Study Name": "Study Name" }, 
+                "<b>propertyDescriptions</b>": { "Study Name": "Study Name" } 
+      },
     
       "@id": null, "pav:createdOn": null, "pav:createdBy": null, "pav:lastUpdatedOn": null, "oslc:modifiedBy": null
     }
