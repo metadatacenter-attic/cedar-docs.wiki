@@ -88,7 +88,7 @@ The top-level `@context` field contains boilerplate definitions that are is comm
 }
 </pre>
 
-These fields thus lend themselves to be generated programmatically using a templating mechanism with the overall structure of the JSON Schema field being pre-defined and specific customizations then made for individual fields. 
+These fields lend themselves to be generated programmatically using a templating mechanism with the overall structure of the JSON Schema field being pre-defined and specific customizations then made for individual fields. 
 
 The following fields within these JSON Schema field definitions should be customized: 
 
