@@ -155,7 +155,7 @@ we will have a `@id` property specification as follows:
 
 Note that an `rdfs:label` field is required here to store a user-friendly value in instances in addition to the IRI.
 
-The `_ui` and `_valueConstraints` fields may also need to be customized for different field types or when additional constraints are placed on field values. Full details about these fields can be found in the "Representing User Interface Rendering Specifications" and "Expressing Field Value Constraints" sections, respectively, of the [CEDAR Template Model](https://more.metadatacenter.org/tools-training/outreach/cedar-template-model). A full specification of CEDAR template fields can be found in the Representing Template Fields section of this document.
+The `_ui` and `_valueConstraints` fields may also need to be customized for different field types or when additional constraints are placed on field values. Full details about these fields can be found in the "Representing User Interface Rendering Specifications" and "Expressing Field Value Constraints" sections, respectively, of the [CEDAR Template Model](https://more.metadatacenter.org/tools-training/outreach/cedar-template-model). A full specification of CEDAR template fields can be found in the "Representing Template Fields" section of this document.
 
 ## Creating Templates
 
