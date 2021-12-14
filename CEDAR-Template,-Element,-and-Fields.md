@@ -284,7 +284,7 @@ curl -H "Content-Type: application/json" -H "Authorization: apiKey <KEY>"  -H "A
 
 Three REST end-points are available to create templates, elements, and fields. The `https://resource.metadatacenter.org/templates` route can be used to create templates; elements can be created using the `https://resource.metadatacenter.org/elements` route; and fields can be created using the `https://resource.metadatacenter.org/fields` route.
 
- Swagger-generated documentation for the CEDAR instance REST APIs can be found [here](https://resource.metadatacenter.org/api/#/Template32Instances).)
+Swagger-generated documentation for the CEDAR template REST routes can be found [here](https://resource.metadatacenter.org/api/#/Templates); element routes [here](https://resource.metadatacenter.org/api/#/Template32Elements), and field routes [here](https://resource.metadatacenter.org/api/#/Template32Elements).
 
 For example, assuming we have an instance in a file called `MyTemplate.json`, here is an example `curl` invocation of the call to create a new template:
 
