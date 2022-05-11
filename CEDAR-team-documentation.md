@@ -5,7 +5,7 @@ Documentation for CEDAR team members.
 
 ## Team collaboration tools
 (Links are to our team's accounts.)
-* [Waffle](https://waffle.io/metadatacenter/cedar-project) Used for tracking all CEDAR development tasks.
+* [ZenHub](https://app.zenhub.com/workspaces/cedar-project-56cb88f7058479ba5b2fc375/board?repos=52025545,44196962,70191887,167904261,50546522,89640874,52623362,34915164,37497624,37734894,50542504,176319476,34915092,50546651,158441172,93083205,56286254,69499697,66564750,73212885,80469574,70201853,82958866,59515602,52831704,161711911,54140143,96344139,50546981,72670434,157763271,62244194,53078057,62416561,189290492,189102875) Used for tracking all CEDAR development tasks.
 * [GitHub Developer Wiki](https://github.com/metadatacenter/cedar-docs/wiki) Developer-centric CEDAR wiki.
 * [Box](https://stanfordmedicine.app.box.com/files) Used for discussions, meeting minutes and document exchange
 * [Google Drive](https://drive.google.com/drive/folders/0B8JBS0Fj-RWHZVRXUHBNWnNqdWc) Used for document authoring; completed documents are transferred to Box, public documents are made visible to all via Google Drive.
