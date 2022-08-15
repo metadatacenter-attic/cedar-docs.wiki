@@ -271,7 +271,7 @@ Elements follow the exact same structure as templates. In an element,  the `@typ
 
 The `https://resource.metadatacenter.org/command/` route can be used to validate templates, elements, and fields. A parameter called `resource_type` is used to indicate the artifact type. This value can be `template`, `element`, or `field` to specify one of the three artifact types. 
 
-Here is an example `curl` invocation to validate a template contains in a file called `MyTemplate.json`:
+Here is an example `curl` invocation to validate a template contained in a file called `MyTemplate.json`:
 
 ```
 curl -H "Content-Type: application/json" -H "Authorization: apiKey <KEY>"  -H "Accept: application/json" 
