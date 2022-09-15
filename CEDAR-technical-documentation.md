@@ -101,8 +101,5 @@ Interoperation with RDF and Linked Open Data is a core CEDAR goal.
 
 ## Collaborating and Related Websites
 
-* [CEDAR](http://www.metadatacenter.org)
-* [BioPortal](http://bioportal.bioontology.org)
-* [Immport](https://immport.niaid.nih.gov)
-* [ISA Tools](http://isatab.sourceforge.net)
-* [Stanford University Libraries](http://library.stanford.edu/)
+* [CEDAR](https://www.metadatacenter.org)
+* [BioPortal](https://bioportal.bioontology.org)
