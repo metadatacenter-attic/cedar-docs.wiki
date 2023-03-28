@@ -6,7 +6,7 @@
 * [Processing CEDAR Metadata Instances](https://github.com/metadatacenter/cedar-docs/wiki/Processing-CEDAR-Template-Instances). Examples of how JSON Schema-based code generation tools can be used to read and write CEDAR metadata instances.
 
 ## User Guides
-* [CEDAR User Guide](https://metadatacenter.github.io/cedar-manual/). (_In progress_) This is the main user guide for the CEDAR system.
+* [CEDAR User Guide](https://metadatacenter.readthedocs.io/en/latest/user-overview/). (_In progress_) This is the main user guide for the CEDAR system.
 * [CEDAR Value Recommender](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-Value-Recommender). This short guide describes the steps to enable recommendations for templates and use them to quickly and accurately create new metadata.
 
 ## Other Documentation
