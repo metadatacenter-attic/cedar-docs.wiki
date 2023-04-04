@@ -21,13 +21,11 @@ General-purpose links to the tools that we use for developing our system.
 
 ### Team collaboration tools
 
-(Links are to our the general site. See the Team page for links to our accounts.)
+(Links are to our general site. See the Team page for links to our accounts.)
 * [ZenHub](https://zenhub.com/). Used for tracking all CEDAR development tasks.
 * [GitHub Developer Wiki](https://github.com/). Developer-centric CEDAR wiki.
-* [Box](https://box.com/). Used for discussions, meeting minutes and document exchange
 * [Google Drive](https://drive.google.com/). Used for document authoring; completed documents are transferred to Box, public documents are made visible to all via Google Drive.
 * [Slack](https://slack.com/). Used for development discussions
-* [Basecamp](https://basecamp.com/). Used for communication with external collaborators.
 
 ### Development Stack
 #### IDEs
