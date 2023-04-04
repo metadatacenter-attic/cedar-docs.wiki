@@ -55,15 +55,7 @@ General-purpose links to the tools that we use for developing our system.
 
 Publicly available documentation about the project. 
 
-* [Metadatacenter Developer Documentation](http://metadatacenter.github.io/). Main GitHub entry point for developer documentation
 * [CEDAR Git Workflow](https://github.com/metadatacenter/cedar-docs/wiki/CEDAR-Git-workflow). The CEDAR development team uses the Git-Flow model
-
-### Code
-
-* GitHub repositories (note more repositories are available than listed here)
- * [cedar-docs](https://github.com/metadatacenter/cedar-docs): Configuration and development-related documents.
- * [cedar-template-editor](https://github.com/metadatacenter/cedar-template-editor): A Web application for creating and filling in Metadata Templates
- * [cedar-template-server](https://github.com/metadatacenter/cedar-template-server): CEDAR server to manage Metadata Templates, Metadata Template Elements, and Metadata Template Instances
 
 ### Issues
 
