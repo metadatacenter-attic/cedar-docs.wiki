@@ -12,8 +12,8 @@
 ## Other Documentation
 * [BioPortal API documentation](http://data.bioontology.org/documentation). CEDAR uses BioPortal for all terminology services.
 * [CEDAR Project Proposal](http://metadatacenter.org/tools-training/outreach/cedar-proposal-text)
-* [CEDAR architecture diagram](https://github.com/metadatacenter/cedar-docs/blob/develop/diagrams/cedar_architecture/CEDAR%20Architecture.pdf)
-* [CEDAR Revision History](https://github.com/metadatacenter/cedar-project/releases)
+* [CEDAR Architecture Diagram](https://github.com/metadatacenter/cedar-docs/blob/develop/diagrams/cedar_architecture/CEDAR%20Architecture.pdf)
+* [CEDAR Release Notes](https://github.com/metadatacenter/cedar-project/releases)
 
 ## Tools
 
